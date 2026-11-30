@@ -9,7 +9,7 @@
     },
     "usgcc-aliens-12-31-2026": {
       "anchor": 0.03,
-      "last_seen": 1795979146.62041,
+      "last_seen": 1796001481.6749148,
       "last_ask": 0.02,
       "last_bid": 0.01,
       "stat_edge_active": false
@@ -23,9 +23,9 @@
     },
     "ccrc-sptfy-1-artst-glbl-yr-2026-badbun": {
       "anchor": 0.96,
-      "last_seen": 1795949874.8920543,
-      "last_ask": 0.98,
-      "last_bid": 0.97,
+      "last_seen": 1796001481.83414,
+      "last_ask": 0.99,
+      "last_bid": 0.98,
       "stat_edge_active": false
     },
     "ipcc-2026ipos-stripe": {
@@ -37,7 +37,7 @@
     },
     "ccrc-sptfy-1-artst-glbl-yr-2026-drake": {
       "anchor": 0.04,
-      "last_seen": 1795979147.632625,
+      "last_seen": 1796001483.9262173,
       "last_ask": 0.02,
       "last_bid": 0.01,
       "stat_edge_active": false
@@ -86,7 +86,7 @@
     },
     "ipcc-2026ipos-openai": {
       "anchor": 0.02,
-      "last_seen": 1795901395.2395794,
+      "last_seen": 1796001481.9334345,
       "last_ask": 0.02,
       "last_bid": 0.01,
       "stat_edge_active": false
@@ -100,7 +100,7 @@
     },
     "ipcc-2026ipos-ledger": {
       "anchor": 0.03,
-      "last_seen": 1795919712.472513,
+      "last_seen": 1796001482.6233563,
       "last_ask": 0.02,
       "last_bid": 0.01,
       "stat_edge_active": false
@@ -114,16 +114,16 @@
     },
     "ipcc-2026ipos-epic-games": {
       "anchor": 0.04,
-      "last_seen": 1795919712.7675972,
+      "last_seen": 1796001483.443887,
       "last_ask": 0.02,
       "last_bid": 0.01,
       "stat_edge_active": false
     },
     "ipcc-2026ipos-discord": {
       "anchor": 0.03,
-      "last_seen": 1795919712.8573728,
-      "last_ask": 0.04,
-      "last_bid": 0.03,
+      "last_seen": 1796001483.8105595,
+      "last_ask": 0.06,
+      "last_bid": 0.02,
       "stat_edge_active": false
     },
     "ipcc-2026ipos-databricks": {
@@ -173,20 +173,6 @@
       "last_seen": 1795481776.58308,
       "last_ask": 0.03,
       "last_bid": 0.02,
-      "stat_edge_active": false
-    },
-    "tec-nfl-droy-2027-02-11-w-dilthi": {
-      "anchor": 0.03,
-      "last_seen": 1795387730.8494248,
-      "last_ask": 0.03,
-      "last_bid": 0.01,
-      "stat_edge_active": false
-    },
-    "tec-nfl-droy-2027-02-11-w-davbai": {
-      "anchor": 0.53,
-      "last_seen": 1795387731.2024553,
-      "last_ask": 0.53,
-      "last_bid": 0.52,
       "stat_edge_active": false
     },
     "tec-nfl-droy-2027-02-11-w-caldow": {
@@ -551,6 +537,48 @@
       "last_seen": 1795979148.270674,
       "last_ask": 0.91,
       "last_bid": 0.9,
+      "stat_edge_active": false
+    },
+    "tec-nfl-afcsouth-2027-01-10-w-hou": {
+      "anchor": 0.07,
+      "last_seen": 1796001482.0414956,
+      "last_ask": 0.07,
+      "last_bid": 0.06,
+      "stat_edge_active": false
+    },
+    "tec-nfl-afcnorth-2027-01-10-w-pit": {
+      "anchor": 0.09,
+      "last_seen": 1796001482.3922536,
+      "last_ask": 0.09,
+      "last_bid": 0.07,
+      "stat_edge_active": false
+    },
+    "tec-nfl-afcnorth-2027-01-10-w-cle": {
+      "anchor": 0.11,
+      "last_seen": 1796001482.8806717,
+      "last_ask": 0.11,
+      "last_bid": 0.1,
+      "stat_edge_active": false
+    },
+    "tec-nfl-afcnorth-2027-01-10-w-cin": {
+      "anchor": 0.81,
+      "last_seen": 1796001483.2234085,
+      "last_ask": 0.81,
+      "last_bid": 0.8,
+      "stat_edge_active": false
+    },
+    "tec-nfl-afceast-2027-01-10-w-ne": {
+      "anchor": 0.02,
+      "last_seen": 1796001483.904258,
+      "last_ask": 0.02,
+      "last_bid": 0.01,
+      "stat_edge_active": false
+    },
+    "tec-nfl-afceast-2027-01-10-w-buf": {
+      "anchor": 0.99,
+      "last_seen": 1796001484.152541,
+      "last_ask": 0.99,
+      "last_bid": 0.98,
       "stat_edge_active": false
     }
   },
@@ -1071,7 +1099,7 @@
     "usgcc-aliens-12-31-2026"
   ],
   "initialized": true,
-  "last_digest": 1795979149.848967,
+  "last_digest": 1796001485.4502063,
   "training_samples": {
     "tec-mls-winner-2026-11-07-rsl": {
       "category": "sports",
@@ -2287,9 +2315,63 @@
       "result": null,
       "last_check": 0,
       "settled_at": 0
+    },
+    "tec-nfl-afcsouth-2027-01-10-w-hou": {
+      "category": "sports",
+      "p": 0.065,
+      "first_seen": 1796001482.041486,
+      "end_ts": 1800849600.0,
+      "result": null,
+      "last_check": 0,
+      "settled_at": 0
+    },
+    "tec-nfl-afcnorth-2027-01-10-w-pit": {
+      "category": "sports",
+      "p": 0.08,
+      "first_seen": 1796001482.3922436,
+      "end_ts": 1800849600.0,
+      "result": null,
+      "last_check": 0,
+      "settled_at": 0
+    },
+    "tec-nfl-afcnorth-2027-01-10-w-cle": {
+      "category": "sports",
+      "p": 0.105,
+      "first_seen": 1796001482.8806624,
+      "end_ts": 1800849600.0,
+      "result": null,
+      "last_check": 0,
+      "settled_at": 0
+    },
+    "tec-nfl-afcnorth-2027-01-10-w-cin": {
+      "category": "sports",
+      "p": 0.805,
+      "first_seen": 1796001483.2233999,
+      "end_ts": 1800849600.0,
+      "result": null,
+      "last_check": 0,
+      "settled_at": 0
+    },
+    "tec-nfl-afceast-2027-01-10-w-ne": {
+      "category": "sports",
+      "p": 0.015,
+      "first_seen": 1796001483.9042485,
+      "end_ts": 1800849600.0,
+      "result": null,
+      "last_check": 0,
+      "settled_at": 0
+    },
+    "tec-nfl-afceast-2027-01-10-w-buf": {
+      "category": "sports",
+      "p": 0.985,
+      "first_seen": 1796001484.152533,
+      "end_ts": 1800849600.0,
+      "result": null,
+      "last_check": 0,
+      "settled_at": 0
     }
   },
-  "upgrade_cursor": 44,
+  "upgrade_cursor": 45,
   "upgrade_price_history": {
     "ipcc-2026ipos-stripe": [
       {
@@ -2299,11 +2381,6 @@
       }
     ],
     "usgcc-aliens-12-31-2026": [
-      {
-        "t": 1795901394.4963715,
-        "ask": 0.02,
-        "bid": 0.01
-      },
       {
         "t": 1795919712.2782593,
         "ask": 0.02,
@@ -2316,6 +2393,11 @@
       },
       {
         "t": 1795979146.2968183,
+        "ask": 0.02,
+        "bid": 0.01
+      },
+      {
+        "t": 1796001481.3357425,
         "ask": 0.02,
         "bid": 0.01
       }
@@ -2348,11 +2430,6 @@
     ],
     "ccrc-sptfy-1-artst-glbl-yr-2026-badbun": [
       {
-        "t": 1795874036.1897688,
-        "ask": 0.99,
-        "bid": 0.98
-      },
-      {
         "t": 1795919712.2782593,
         "ask": 0.98,
         "bid": 0.97
@@ -2361,6 +2438,11 @@
         "t": 1795949872.9203575,
         "ask": 0.98,
         "bid": 0.97
+      },
+      {
+        "t": 1796001481.3357425,
+        "ask": 0.99,
+        "bid": 0.98
       }
     ],
     "ipcc-2026ipos-ripple-labs": [
@@ -2429,12 +2511,7 @@
     ],
     "ipcc-2026ipos-openai": [
       {
-        "t": 1795822105.927015,
-        "ask": 0.02,
-        "bid": 0.01
-      },
-      {
-        "t": 1795901394.4963715,
+        "t": 1796001481.3357425,
         "ask": 0.02,
         "bid": 0.01
       }
@@ -2460,11 +2537,6 @@
     ],
     "ccrc-sptfy-1-artst-glbl-yr-2026-drake": [
       {
-        "t": 1795901394.4963715,
-        "ask": 0.02,
-        "bid": 0.01
-      },
-      {
         "t": 1795949872.9203575,
         "ask": 0.02,
         "bid": 0.01
@@ -2473,11 +2545,21 @@
         "t": 1795979146.2968183,
         "ask": 0.02,
         "bid": 0.01
+      },
+      {
+        "t": 1796001481.3357425,
+        "ask": 0.02,
+        "bid": 0.01
       }
     ],
     "ipcc-2026ipos-ledger": [
       {
         "t": 1795919712.2782593,
+        "ask": 0.02,
+        "bid": 0.01
+      },
+      {
+        "t": 1796001481.3357425,
         "ask": 0.02,
         "bid": 0.01
       }
@@ -2496,26 +2578,26 @@
     ],
     "ipcc-2026ipos-epic-games": [
       {
-        "t": 1795841690.712858,
+        "t": 1795919712.2782593,
         "ask": 0.02,
         "bid": 0.01
       },
       {
-        "t": 1795919712.2782593,
+        "t": 1796001481.3357425,
         "ask": 0.02,
         "bid": 0.01
       }
     ],
     "ipcc-2026ipos-discord": [
       {
-        "t": 1795841690.712858,
-        "ask": 0.03,
-        "bid": 0.02
-      },
-      {
         "t": 1795919712.2782593,
         "ask": 0.04,
         "bid": 0.03
+      },
+      {
+        "t": 1796001481.3357425,
+        "ask": 0.06,
+        "bid": 0.02
       }
     ],
     "tec-nfl-oroy-2027-02-11-w-denbos": [
@@ -3409,6 +3491,48 @@
         "ask": 0.91,
         "bid": 0.9
       }
+    ],
+    "tec-nfl-afcsouth-2027-01-10-w-hou": [
+      {
+        "t": 1796001481.3357425,
+        "ask": 0.07,
+        "bid": 0.06
+      }
+    ],
+    "tec-nfl-afcnorth-2027-01-10-w-pit": [
+      {
+        "t": 1796001481.3357425,
+        "ask": 0.09,
+        "bid": 0.07
+      }
+    ],
+    "tec-nfl-afcnorth-2027-01-10-w-cle": [
+      {
+        "t": 1796001481.3357425,
+        "ask": 0.11,
+        "bid": 0.1
+      }
+    ],
+    "tec-nfl-afcnorth-2027-01-10-w-cin": [
+      {
+        "t": 1796001481.3357425,
+        "ask": 0.81,
+        "bid": 0.8
+      }
+    ],
+    "tec-nfl-afceast-2027-01-10-w-ne": [
+      {
+        "t": 1796001481.3357425,
+        "ask": 0.02,
+        "bid": 0.01
+      }
+    ],
+    "tec-nfl-afceast-2027-01-10-w-buf": [
+      {
+        "t": 1796001481.3357425,
+        "ask": 0.99,
+        "bid": 0.98
+      }
     ]
   },
   "v3_research_records": {
@@ -3522,9 +3646,14 @@
           "day": 20786,
           "bid": 0.01,
           "ask": 0.02
+        },
+        {
+          "day": 20787,
+          "bid": 0.01,
+          "ask": 0.02
         }
       ],
-      "last_seen": 1795979146.2968183,
+      "last_seen": 1796001481.3357425,
       "last_bid": 0.01,
       "last_ask": 0.02
     },
@@ -3608,9 +3737,14 @@
           "day": 20786,
           "bid": 0.01,
           "ask": 0.02
+        },
+        {
+          "day": 20787,
+          "bid": 0.01,
+          "ask": 0.02
         }
       ],
-      "last_seen": 1795979146.2968183,
+      "last_seen": 1796001481.3357425,
       "last_bid": 0.01,
       "last_ask": 0.02
     },
@@ -3671,9 +3805,14 @@
           "day": 20786,
           "bid": 0.01,
           "ask": 0.02
+        },
+        {
+          "day": 20787,
+          "bid": 0.01,
+          "ask": 0.02
         }
       ],
-      "last_seen": 1795919712.2782593,
+      "last_seen": 1796001481.3357425,
       "last_bid": 0.01,
       "last_ask": 0.02
     },
@@ -3772,9 +3911,14 @@
           "day": 20786,
           "bid": 0.01,
           "ask": 0.02
+        },
+        {
+          "day": 20787,
+          "bid": 0.01,
+          "ask": 0.02
         }
       ],
-      "last_seen": 1795919712.2782593,
+      "last_seen": 1796001481.3357425,
       "last_bid": 0.01,
       "last_ask": 0.02
     },
@@ -3835,11 +3979,16 @@
           "day": 20786,
           "bid": 0.03,
           "ask": 0.04
+        },
+        {
+          "day": 20787,
+          "bid": 0.02,
+          "ask": 0.06
         }
       ],
-      "last_seen": 1795919712.2782593,
-      "last_bid": 0.03,
-      "last_ask": 0.04
+      "last_seen": 1796001481.3357425,
+      "last_bid": 0.02,
+      "last_ask": 0.06
     },
     "tec-nfl-oroy-2027-02-11-w-denbos": {
       "first_seen": 1795112001.2051296,
@@ -3921,11 +4070,16 @@
           "day": 20786,
           "bid": 0.97,
           "ask": 0.98
+        },
+        {
+          "day": 20787,
+          "bid": 0.98,
+          "ask": 0.99
         }
       ],
-      "last_seen": 1795949872.9203575,
-      "last_bid": 0.97,
-      "last_ask": 0.98
+      "last_seen": 1796001481.3357425,
+      "last_bid": 0.98,
+      "last_ask": 0.99
     },
     "ipcc-2026ipos-deel": {
       "first_seen": 1795112001.2051296,
@@ -4956,9 +5110,14 @@
           "day": 20785,
           "bid": 0.01,
           "ask": 0.02
+        },
+        {
+          "day": 20787,
+          "bid": 0.01,
+          "ask": 0.02
         }
       ],
-      "last_seen": 1795901394.4963715,
+      "last_seen": 1796001481.3357425,
       "last_bid": 0.01,
       "last_ask": 0.02
     },
@@ -6665,6 +6824,114 @@
       "last_seen": 1795979146.2968183,
       "last_bid": 0.9,
       "last_ask": 0.91
+    },
+    "tec-nfl-afcsouth-2027-01-10-w-hou": {
+      "first_seen": 1796001481.3357425,
+      "first_bid": 0.06,
+      "first_ask": 0.07,
+      "category": "sports",
+      "contract": "AFC South Division Winner \u2014 12-5-0 \u2014 Houston",
+      "end_date": "2027-01-25T04:00:00Z",
+      "daily": [
+        {
+          "day": 20787,
+          "bid": 0.06,
+          "ask": 0.07
+        }
+      ],
+      "last_seen": 1796001481.3357425,
+      "last_bid": 0.06,
+      "last_ask": 0.07
+    },
+    "tec-nfl-afcnorth-2027-01-10-w-pit": {
+      "first_seen": 1796001481.3357425,
+      "first_bid": 0.07,
+      "first_ask": 0.09,
+      "category": "sports",
+      "contract": "AFC North Division Winner \u2014 10-7-0 \u2014 Pittsburgh",
+      "end_date": "2027-01-25T04:00:00Z",
+      "daily": [
+        {
+          "day": 20787,
+          "bid": 0.07,
+          "ask": 0.09
+        }
+      ],
+      "last_seen": 1796001481.3357425,
+      "last_bid": 0.07,
+      "last_ask": 0.09
+    },
+    "tec-nfl-afcnorth-2027-01-10-w-cle": {
+      "first_seen": 1796001481.3357425,
+      "first_bid": 0.1,
+      "first_ask": 0.11,
+      "category": "sports",
+      "contract": "AFC North Division Winner \u2014 5-12-0 \u2014 Cleveland",
+      "end_date": "2027-01-25T04:00:00Z",
+      "daily": [
+        {
+          "day": 20787,
+          "bid": 0.1,
+          "ask": 0.11
+        }
+      ],
+      "last_seen": 1796001481.3357425,
+      "last_bid": 0.1,
+      "last_ask": 0.11
+    },
+    "tec-nfl-afcnorth-2027-01-10-w-cin": {
+      "first_seen": 1796001481.3357425,
+      "first_bid": 0.8,
+      "first_ask": 0.81,
+      "category": "sports",
+      "contract": "AFC North Division Winner \u2014 6-11-0 \u2014 Cincinnati",
+      "end_date": "2027-01-25T04:00:00Z",
+      "daily": [
+        {
+          "day": 20787,
+          "bid": 0.8,
+          "ask": 0.81
+        }
+      ],
+      "last_seen": 1796001481.3357425,
+      "last_bid": 0.8,
+      "last_ask": 0.81
+    },
+    "tec-nfl-afceast-2027-01-10-w-ne": {
+      "first_seen": 1796001481.3357425,
+      "first_bid": 0.01,
+      "first_ask": 0.02,
+      "category": "sports",
+      "contract": "AFC East Division Winner \u2014 14-3-0 \u2014 New England",
+      "end_date": "2027-01-25T04:00:00Z",
+      "daily": [
+        {
+          "day": 20787,
+          "bid": 0.01,
+          "ask": 0.02
+        }
+      ],
+      "last_seen": 1796001481.3357425,
+      "last_bid": 0.01,
+      "last_ask": 0.02
+    },
+    "tec-nfl-afceast-2027-01-10-w-buf": {
+      "first_seen": 1796001481.3357425,
+      "first_bid": 0.98,
+      "first_ask": 0.99,
+      "category": "sports",
+      "contract": "AFC East Division Winner \u2014 12-5-0 \u2014 Buffalo",
+      "end_date": "2027-01-25T04:00:00Z",
+      "daily": [
+        {
+          "day": 20787,
+          "bid": 0.98,
+          "ask": 0.99
+        }
+      ],
+      "last_seen": 1796001481.3357425,
+      "last_bid": 0.98,
+      "last_ask": 0.99
     }
   },
   "v31_archive": {
@@ -9841,114 +10108,6 @@
   },
   "v31_queue": [
     {
-      "slug": "aec-cbb-bella-murst-2025-12-06",
-      "category": "sports",
-      "event": "q:bellarmine vs. murray state:2025-12-07",
-      "startDate": "2025-12-05T23:00:05Z",
-      "endDate": "2025-12-07T15:00:00Z",
-      "question": "Bellarmine vs. Murray State",
-      "attempts": 0
-    },
-    {
-      "slug": "aec-cbb-lou-ind-2025-12-06",
-      "category": "sports",
-      "event": "q:louisville vs. indiana:2025-12-07",
-      "startDate": "2025-12-05T23:00:05Z",
-      "endDate": "2025-12-07T14:15:00Z",
-      "question": "Louisville vs. Indiana",
-      "attempts": 0
-    },
-    {
-      "slug": "aec-cbb-idaho-sdkst-2025-12-06",
-      "category": "sports",
-      "event": "q:idaho vs. south dakota state:2025-12-07",
-      "startDate": "2025-12-05T23:00:05Z",
-      "endDate": "2025-12-07T15:00:00Z",
-      "question": "Idaho vs. South Dakota State",
-      "attempts": 0
-    },
-    {
-      "slug": "aec-cbb-mary-iowa-2025-12-06",
-      "category": "sports",
-      "event": "q:maryland vs. iowa:2025-12-07",
-      "startDate": "2025-12-05T23:00:05Z",
-      "endDate": "2025-12-07T16:00:00Z",
-      "question": "Maryland vs. Iowa",
-      "attempts": 0
-    },
-    {
-      "slug": "aec-cbb-frest-ark-2025-12-06",
-      "category": "sports",
-      "event": "q:fresno state vs. arkansas:2025-12-07",
-      "startDate": "2025-12-05T23:00:05Z",
-      "endDate": "2025-12-07T16:00:00Z",
-      "question": "Fresno State vs. Arkansas",
-      "attempts": 0
-    },
-    {
-      "slug": "aec-cbb-ncat-ncc-2025-12-06",
-      "category": "sports",
-      "event": "q:north carolina a&t vs. north carolina central:2025-12-07",
-      "startDate": "2025-12-05T23:00:06Z",
-      "endDate": "2025-12-07T16:00:00Z",
-      "question": "North Carolina A&T vs. North Carolina Central",
-      "attempts": 0
-    },
-    {
-      "slug": "aec-cbb-pacfc-cah-2025-12-06",
-      "category": "sports",
-      "event": "q:pacific vs. california:2025-12-07",
-      "startDate": "2025-12-05T23:00:06Z",
-      "endDate": "2025-12-07T17:00:00Z",
-      "question": "Pacific vs. California",
-      "attempts": 0
-    },
-    {
-      "slug": "aec-cbb-sutah-oregst-2025-12-06",
-      "category": "sports",
-      "event": "q:southern utah vs. oregon state:2025-12-07",
-      "startDate": "2025-12-05T23:00:06Z",
-      "endDate": "2025-12-07T17:00:00Z",
-      "question": "Southern Utah vs. Oregon State",
-      "attempts": 0
-    },
-    {
-      "slug": "aec-cbb-neom-portst-2025-12-06",
-      "category": "sports",
-      "event": "q:omaha vs. portland state:2025-12-07",
-      "startDate": "2025-12-05T23:00:06Z",
-      "endDate": "2025-12-07T17:00:00Z",
-      "question": "Omaha vs. Portland State",
-      "attempts": 0
-    },
-    {
-      "slug": "aec-cbb-houbap-no-2025-12-06",
-      "category": "sports",
-      "event": "q:houston christian vs. new orleans:2025-12-07",
-      "startDate": "2025-12-05T23:00:06Z",
-      "endDate": "2025-12-07T18:00:00Z",
-      "question": "Houston Christian vs. New Orleans",
-      "attempts": 0
-    },
-    {
-      "slug": "aec-cbb-stjoe-templ-2025-12-06",
-      "category": "sports",
-      "event": "q:saint joseph's vs. temple:2025-12-07",
-      "startDate": "2025-12-05T23:00:06Z",
-      "endDate": "2025-12-07T16:30:00Z",
-      "question": "Saint Joseph's vs. Temple",
-      "attempts": 0
-    },
-    {
-      "slug": "aec-cbb-albny-colmb-2025-12-06",
-      "category": "sports",
-      "event": "q:albany vs. columbia:2025-12-07",
-      "startDate": "2025-12-05T23:00:06Z",
-      "endDate": "2025-12-07T17:30:00Z",
-      "question": "Albany vs. Columbia",
-      "attempts": 0
-    },
-    {
       "slug": "aec-cbb-ncw-loulaf-2025-12-06",
       "category": "sports",
       "event": "q:uncw vs. louisiana-lafayette:2025-12-07",
@@ -12405,7 +12564,19 @@
     "aec-cbb-norfst-jmad-2025-12-06": "no_safe_early_quote:short_market_duration",
     "aec-cbb-gmsn-vtech-2025-12-06": "no_safe_early_quote:short_market_duration",
     "aec-cbb-nmxst-abchr-2025-12-06": "no_safe_early_quote:short_market_duration",
-    "aec-cbb-akron-tulane-2025-12-06": "no_safe_early_quote:short_market_duration"
+    "aec-cbb-akron-tulane-2025-12-06": "no_safe_early_quote:short_market_duration",
+    "aec-cbb-bella-murst-2025-12-06": "no_safe_early_quote:short_market_duration",
+    "aec-cbb-lou-ind-2025-12-06": "no_safe_early_quote:short_market_duration",
+    "aec-cbb-idaho-sdkst-2025-12-06": "no_safe_early_quote:short_market_duration",
+    "aec-cbb-mary-iowa-2025-12-06": "no_safe_early_quote:short_market_duration",
+    "aec-cbb-frest-ark-2025-12-06": "no_safe_early_quote:short_market_duration",
+    "aec-cbb-ncat-ncc-2025-12-06": "no_safe_early_quote:short_market_duration",
+    "aec-cbb-pacfc-cah-2025-12-06": "no_safe_early_quote:short_market_duration",
+    "aec-cbb-sutah-oregst-2025-12-06": "no_safe_early_quote:short_market_duration",
+    "aec-cbb-neom-portst-2025-12-06": "no_safe_early_quote:short_market_duration",
+    "aec-cbb-houbap-no-2025-12-06": "no_safe_early_quote:short_market_duration",
+    "aec-cbb-stjoe-templ-2025-12-06": "no_safe_early_quote:short_market_duration",
+    "aec-cbb-albny-colmb-2025-12-06": "no_safe_early_quote:short_market_duration"
   },
   "v31_offset": 400,
   "v31_last_list": 1795822101.2468183,
