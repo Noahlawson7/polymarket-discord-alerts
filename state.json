@@ -37,8 +37,8 @@
     },
     "ipcc-2026ipos-remote": {
       "anchor": 0.02,
-      "last_seen": 1796207013.9690642,
-      "last_ask": 0.02,
+      "last_seen": 1796302019.4280171,
+      "last_ask": 0.05,
       "last_bid": 0.01,
       "stat_edge_active": false
     },
@@ -51,8 +51,8 @@
     },
     "ipcc-2026ipos-mistral-ai": {
       "anchor": 0.02,
-      "last_seen": 1795735370.655089,
-      "last_ask": 0.02,
+      "last_seen": 1796302020.280254,
+      "last_ask": 0.03,
       "last_bid": 0.01,
       "stat_edge_active": false
     },
@@ -110,20 +110,6 @@
       "last_seen": 1795822107.1615367,
       "last_ask": 0.02,
       "last_bid": 0.01,
-      "stat_edge_active": false
-    },
-    "tec-nfl-dpoy-2027-02-11-w-andgin": {
-      "anchor": 0.02,
-      "last_seen": 1795647726.0534704,
-      "last_ask": 0.02,
-      "last_bid": 0.01,
-      "stat_edge_active": false
-    },
-    "tec-nfl-coty-2027-02-11-w-todmon": {
-      "anchor": 0.28,
-      "last_seen": 1795668981.92172,
-      "last_ask": 0.28,
-      "last_bid": 0.27,
       "stat_edge_active": false
     },
     "tec-nfl-coty-2027-02-11-w-liacoe": {
@@ -531,6 +517,27 @@
       "last_ask": 0.11,
       "last_bid": 0.101,
       "stat_edge_active": false
+    },
+    "ipcc-2026ipos-vanta": {
+      "anchor": 0.03,
+      "last_seen": 1796302018.3837347,
+      "last_ask": 0.03,
+      "last_bid": 0.01,
+      "stat_edge_active": false
+    },
+    "aachc-ufc-heavyw-2026-12-31-champ-joshok": {
+      "anchor": 0.02,
+      "last_seen": 1796302018.6435611,
+      "last_ask": 0.02,
+      "last_bid": 0.01,
+      "stat_edge_active": false
+    },
+    "aachc-ufc-heavyw-2026-12-31-champ-cirgan": {
+      "anchor": 0.99,
+      "last_seen": 1796302019.5559914,
+      "last_ask": 0.99,
+      "last_bid": 0.97,
+      "stat_edge_active": false
     }
   },
   "seen_slugs": [
@@ -646,19 +653,28 @@
     "arankc-atp-2026-12-31-no1-valvac",
     "arankc-wta-2026-12-31-no1-amaani",
     "arankc-wta-2026-12-31-no1-arysab",
+    "arankc-wta-2026-12-31-no1-barkre",
     "arankc-wta-2026-12-31-no1-cocgau",
     "arankc-wta-2026-12-31-no1-ekaale",
+    "arankc-wta-2026-12-31-no1-eleryb",
     "arankc-wta-2026-12-31-no1-elisvi",
     "arankc-wta-2026-12-31-no1-emmnav",
     "arankc-wta-2026-12-31-no1-emmrad",
     "arankc-wta-2026-12-31-no1-igaswi",
     "arankc-wta-2026-12-31-no1-ivajov",
     "arankc-wta-2026-12-31-no1-jaspao",
+    "arankc-wta-2026-12-31-no1-jelost",
     "arankc-wta-2026-12-31-no1-jespeg",
+    "arankc-wta-2026-12-31-no1-karmuc",
     "arankc-wta-2026-12-31-no1-leyfer",
     "arankc-wta-2026-12-31-no1-madkey",
+    "arankc-wta-2026-12-31-no1-majchw",
     "arankc-wta-2026-12-31-no1-markos",
+    "arankc-wta-2026-12-31-no1-marsak",
+    "arankc-wta-2026-12-31-no1-mirand",
     "arankc-wta-2026-12-31-no1-naoosa",
+    "arankc-wta-2026-12-31-no1-paubad",
+    "arankc-wta-2026-12-31-no1-qinzhe",
     "arankc-wta-2026-12-31-no1-vicmbo",
     "ccrc-sptfy-1-artst-glbl-yr-2026-badbun",
     "ccrc-sptfy-1-artst-glbl-yr-2026-beyonc",
@@ -715,6 +731,7 @@
     "tec-mls-winner-2026-11-07-sje",
     "tec-mls-winner-2026-11-07-stl",
     "tec-mls-winner-2026-11-07-vwh",
+    "tec-nba-champ-2027-06-18-w-was",
     "tec-nfl-afcchamp-2027-01-31-w-balrav",
     "tec-nfl-afcchamp-2027-01-31-w-bufbil",
     "tec-nfl-afcchamp-2027-01-31-w-cinben",
@@ -1053,7 +1070,7 @@
     "usgcc-aliens-12-31-2026"
   ],
   "initialized": true,
-  "last_digest": 1796207015.6707602,
+  "last_digest": 1796302022.3918164,
   "training_samples": {
     "tec-mls-winner-2026-11-07-rsl": {
       "category": "sports",
@@ -2476,9 +2493,27 @@
       "result": null,
       "last_check": 0,
       "settled_at": 0
+    },
+    "aachc-ufc-heavyw-2026-12-31-champ-joshok": {
+      "category": "sports",
+      "p": 0.015,
+      "first_seen": 1796302018.6435494,
+      "end_ts": 1799985600.0,
+      "result": null,
+      "last_check": 0,
+      "settled_at": 0
+    },
+    "aachc-ufc-heavyw-2026-12-31-champ-cirgan": {
+      "category": "sports",
+      "p": 0.98,
+      "first_seen": 1796302019.5559824,
+      "end_ts": 1799985600.0,
+      "result": null,
+      "last_check": 0,
+      "settled_at": 0
     }
   },
-  "upgrade_cursor": 49,
+  "upgrade_cursor": 50,
   "upgrade_price_history": {
     "ipcc-2026ipos-stripe": [
       {
@@ -2572,8 +2607,8 @@
     ],
     "ipcc-2026ipos-remote": [
       {
-        "t": 1796207013.6821945,
-        "ask": 0.02,
+        "t": 1796302017.840258,
+        "ask": 0.05,
         "bid": 0.01
       }
     ],
@@ -2600,8 +2635,8 @@
     ],
     "ipcc-2026ipos-mistral-ai": [
       {
-        "t": 1795735369.2529879,
-        "ask": 0.02,
+        "t": 1796302017.840258,
+        "ask": 0.03,
         "bid": 0.01
       }
     ],
@@ -2798,9 +2833,9 @@
     ],
     "ipcc-2026ipos-vanta": [
       {
-        "t": 1795481776.134039,
+        "t": 1796302017.840258,
         "ask": 0.03,
-        "bid": 0.02
+        "bid": 0.01
       }
     ],
     "tec-nfl-opoy-2027-02-11-w-kenwal": [
@@ -3746,6 +3781,20 @@
         "ask": 0.11,
         "bid": 0.101
       }
+    ],
+    "aachc-ufc-heavyw-2026-12-31-champ-joshok": [
+      {
+        "t": 1796302017.840258,
+        "ask": 0.02,
+        "bid": 0.01
+      }
+    ],
+    "aachc-ufc-heavyw-2026-12-31-champ-cirgan": [
+      {
+        "t": 1796302017.840258,
+        "ask": 0.99,
+        "bid": 0.97
+      }
     ]
   },
   "v3_research_records": {
@@ -3791,11 +3840,16 @@
           "day": 20783,
           "bid": 0.01,
           "ask": 0.02
+        },
+        {
+          "day": 20790,
+          "bid": 0.01,
+          "ask": 0.03
         }
       ],
-      "last_seen": 1795735369.2529879,
+      "last_seen": 1796302017.840258,
       "last_bid": 0.01,
-      "last_ask": 0.02
+      "last_ask": 0.03
     },
     "usgcc-aliens-12-31-2026": {
       "first_seen": 1795112001.2051296,
@@ -4937,10 +4991,15 @@
           "day": 20781,
           "bid": 0.02,
           "ask": 0.03
+        },
+        {
+          "day": 20790,
+          "bid": 0.01,
+          "ask": 0.03
         }
       ],
-      "last_seen": 1795481776.134039,
-      "last_bid": 0.02,
+      "last_seen": 1796302017.840258,
+      "last_bid": 0.01,
       "last_ask": 0.03
     },
     "ipcc-2026ipos-stripe": {
@@ -5297,11 +5356,16 @@
           "day": 20789,
           "bid": 0.01,
           "ask": 0.02
+        },
+        {
+          "day": 20790,
+          "bid": 0.01,
+          "ask": 0.05
         }
       ],
-      "last_seen": 1796207013.6821945,
+      "last_seen": 1796302017.840258,
       "last_bid": 0.01,
-      "last_ask": 0.02
+      "last_ask": 0.05
     },
     "ipcc-2026ipos-ramp": {
       "first_seen": 1795131495.580954,
@@ -7559,6 +7623,42 @@
       "last_seen": 1796207013.6821945,
       "last_bid": 0.101,
       "last_ask": 0.11
+    },
+    "aachc-ufc-heavyw-2026-12-31-champ-joshok": {
+      "first_seen": 1796302017.840258,
+      "first_bid": 0.01,
+      "first_ask": 0.02,
+      "category": "sports",
+      "contract": "UFC Heavyweight Champion on Dec 31, 2026 \u2014 Josh Hokit",
+      "end_date": "2027-01-15T04:00:00Z",
+      "daily": [
+        {
+          "day": 20790,
+          "bid": 0.01,
+          "ask": 0.02
+        }
+      ],
+      "last_seen": 1796302017.840258,
+      "last_bid": 0.01,
+      "last_ask": 0.02
+    },
+    "aachc-ufc-heavyw-2026-12-31-champ-cirgan": {
+      "first_seen": 1796302017.840258,
+      "first_bid": 0.97,
+      "first_ask": 0.99,
+      "category": "sports",
+      "contract": "UFC Heavyweight Champion on Dec 31, 2026 \u2014 Ciryl Gane",
+      "end_date": "2027-01-15T04:00:00Z",
+      "daily": [
+        {
+          "day": 20790,
+          "bid": 0.97,
+          "ask": 0.99
+        }
+      ],
+      "last_seen": 1796302017.840258,
+      "last_bid": 0.97,
+      "last_ask": 0.99
     }
   },
   "v31_archive": {
@@ -10731,117 +10831,79 @@
       "observation_method": "initial_window",
       "delay_days": 0.042,
       "listed_end_buffer_days": 7.0
+    },
+    "aec-nba-ind-bos-2025-12-22": {
+      "category": "sports",
+      "event": "q:indiana vs. boston:2025-12-24",
+      "p": 0.1655,
+      "ask": 0.17,
+      "bid": 0.161,
+      "y": 0,
+      "t": 1766361600,
+      "end": 1766536200.0,
+      "source": "us_settlement_and_early_book_history",
+      "observation_method": "initial_window",
+      "delay_days": 1.958,
+      "listed_end_buffer_days": 2.021
+    },
+    "aec-nhl-van-phi-2025-12-22": {
+      "category": "sports",
+      "event": "q:van canucks vs. phi flyers:2025-12-24",
+      "p": 0.45,
+      "ask": 0.459,
+      "bid": 0.441,
+      "y": 0,
+      "t": 1766361600,
+      "end": 1766536200.0,
+      "source": "us_settlement_and_early_book_history",
+      "observation_method": "initial_window",
+      "delay_days": 1.958,
+      "listed_end_buffer_days": 2.021
+    },
+    "aec-nba-dal-no-2025-12-22": {
+      "category": "sports",
+      "event": "q:dallas vs. new orleans:2025-12-24",
+      "p": 0.5155,
+      "ask": 0.53,
+      "bid": 0.501,
+      "y": 0,
+      "t": 1766275200,
+      "end": 1766538000.0,
+      "source": "us_settlement_and_early_book_history",
+      "observation_method": "initial_window",
+      "delay_days": 0.958,
+      "listed_end_buffer_days": 3.042
+    },
+    "aec-nfl-bal-gb-2025-12-27": {
+      "category": "sports",
+      "event": "q:baltimore vs. green bay:2025-12-29",
+      "p": 0.375,
+      "ask": 0.38,
+      "bid": 0.37,
+      "y": 1,
+      "t": 1766188800,
+      "end": 1766970000.0,
+      "source": "us_settlement_and_early_book_history",
+      "observation_method": "initial_window",
+      "delay_days": 0.0,
+      "listed_end_buffer_days": 9.042
+    },
+    "aec-nba-uta-den-2025-12-22": {
+      "category": "sports",
+      "event": "q:utah vs. denver:2025-12-24",
+      "p": 0.1295,
+      "ask": 0.138,
+      "bid": 0.121,
+      "y": 0,
+      "t": 1766361600,
+      "end": 1766541600.0,
+      "source": "us_settlement_and_early_book_history",
+      "observation_method": "initial_window",
+      "delay_days": 1.917,
+      "listed_end_buffer_days": 2.083
     }
   },
   "v31_queue": [
-    {
-      "slug": "aec-cbb-airf-navy-2025-12-07",
-      "category": "sports",
-      "event": "q:air force vs. navy:2025-12-08",
-      "startDate": "2025-12-05T23:00:08Z",
-      "endDate": "2025-12-08T12:00:00Z",
-      "question": "Air Force vs. Navy",
-      "attempts": 0
-    },
-    {
-      "slug": "aec-cbb-fair-merri-2025-12-07",
-      "category": "sports",
-      "event": "q:fairfield vs. merrimack college:2025-12-08",
-      "startDate": "2025-12-05T23:00:08Z",
-      "endDate": "2025-12-08T13:00:00Z",
-      "question": "Fairfield vs. Merrimack College",
-      "attempts": 0
-    },
-    {
-      "slug": "aec-cbb-ucirv-ndkst-2025-12-21",
-      "category": "sports",
-      "event": "q:uc irvine vs. north dakota state:2025-12-23",
-      "startDate": "2025-12-20T00:00:06Z",
-      "endDate": "2025-12-23T00:00:00Z",
-      "question": "UC Irvine vs. North Dakota State",
-      "attempts": 0
-    },
-    {
-      "slug": "aec-cbb-idaho-calpol-2025-12-21",
-      "category": "sports",
-      "event": "q:idaho vs. cal poly:2025-12-23",
-      "startDate": "2025-12-20T00:00:06Z",
-      "endDate": "2025-12-23T00:00:00Z",
-      "question": "Idaho vs. Cal Poly",
-      "attempts": 0
-    },
-    {
-      "slug": "aec-cbb-nichls-pacfc-2025-12-21",
-      "category": "sports",
-      "event": "q:nicholls vs. pacific:2025-12-23",
-      "startDate": "2025-12-20T00:00:06Z",
-      "endDate": "2025-12-23T00:00:00Z",
-      "question": "Nicholls vs. Pacific",
-      "attempts": 0
-    },
-    {
-      "slug": "aec-nba-ind-bos-2025-12-22",
-      "category": "sports",
-      "event": "q:indiana vs. boston:2025-12-24",
-      "startDate": "2025-12-20T01:00:01Z",
-      "endDate": "2025-12-24T00:30:00Z",
-      "question": "Indiana vs. Boston",
-      "attempts": 0
-    },
-    {
-      "slug": "aec-nhl-van-phi-2025-12-22",
-      "category": "sports",
-      "event": "q:van canucks vs. phi flyers:2025-12-24",
-      "startDate": "2025-12-20T01:00:02Z",
-      "endDate": "2025-12-24T00:30:00Z",
-      "question": "VAN Canucks vs. PHI Flyers",
-      "attempts": 0
-    },
-    {
-      "slug": "aec-nba-dal-no-2025-12-22",
-      "category": "sports",
-      "event": "q:dallas vs. new orleans:2025-12-24",
-      "startDate": "2025-12-20T01:00:01Z",
-      "endDate": "2025-12-24T01:00:00Z",
-      "question": "Dallas vs. New Orleans",
-      "attempts": 0
-    },
-    {
-      "slug": "aec-cbb-ndak-nebr-2025-12-21",
-      "category": "sports",
-      "event": "q:north dakota vs. nebraska:2025-12-23",
-      "startDate": "2025-12-20T01:00:06Z",
-      "endDate": "2025-12-23T01:00:00Z",
-      "question": "North Dakota vs. Nebraska",
-      "attempts": 0
-    },
-    {
-      "slug": "aec-nfl-bal-gb-2025-12-27",
-      "category": "sports",
-      "event": "q:baltimore vs. green bay:2025-12-29",
-      "startDate": "2025-12-20T01:00:00Z",
-      "endDate": "2025-12-29T01:00:00Z",
-      "question": "Baltimore vs. Green Bay",
-      "attempts": 0
-    },
-    {
-      "slug": "aec-cbb-norfst-utep-2025-12-21",
-      "category": "sports",
-      "event": "q:norfolk state vs. utep:2025-12-23",
-      "startDate": "2025-12-20T02:00:06Z",
-      "endDate": "2025-12-23T02:00:00Z",
-      "question": "Norfolk State vs. UTEP",
-      "attempts": 0
-    },
-    {
-      "slug": "aec-nba-uta-den-2025-12-22",
-      "category": "sports",
-      "event": "q:utah vs. denver:2025-12-24",
-      "startDate": "2025-12-20T02:00:01Z",
-      "endDate": "2025-12-24T02:00:00Z",
-      "question": "Utah vs. Denver",
-      "attempts": 0
-    },
     {
       "slug": "aec-nba-det-por-2025-12-22",
       "category": "sports",
@@ -13719,7 +13781,14 @@
     "aec-cbb-flatl-flgc-2025-12-07": "no_safe_early_quote:short_market_duration",
     "aec-cbb-utahst-charlt-2025-12-07": "no_safe_early_quote:short_market_duration",
     "aec-cbb-csunr-ucirv-2025-12-06": "no_safe_early_quote:short_market_duration",
-    "aec-cbb-okl-arzst-2025-12-06": "no_safe_early_quote:short_market_duration"
+    "aec-cbb-okl-arzst-2025-12-06": "no_safe_early_quote:short_market_duration",
+    "aec-cbb-airf-navy-2025-12-07": "no_safe_early_quote:short_market_duration",
+    "aec-cbb-fair-merri-2025-12-07": "no_safe_early_quote:short_market_duration",
+    "aec-cbb-ucirv-ndkst-2025-12-21": "no_safe_early_quote:short_market_duration",
+    "aec-cbb-idaho-calpol-2025-12-21": "no_safe_early_quote:short_market_duration",
+    "aec-cbb-nichls-pacfc-2025-12-21": "no_safe_early_quote:short_market_duration",
+    "aec-cbb-ndak-nebr-2025-12-21": "no_safe_early_quote:short_market_duration",
+    "aec-cbb-norfst-utep-2025-12-21": "no_safe_early_quote:short_market_duration"
   },
   "v31_offset": 500,
   "v31_last_list": 1796080653.1141243,
