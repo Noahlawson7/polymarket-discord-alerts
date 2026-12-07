@@ -2,7 +2,7 @@
   "observations": {
     "usgcc-aliens-12-31-2026": {
       "anchor": 0.03,
-      "last_seen": 1796605955.4955502,
+      "last_seen": 1796637165.0118427,
       "last_ask": 0.02,
       "last_bid": 0.01,
       "stat_edge_active": false
@@ -22,10 +22,10 @@
       "stat_edge_active": false
     },
     "ipcc-openai-2027-06-30": {
-      "anchor": 0.48,
-      "last_seen": 1796584193.922995,
-      "last_ask": 0.49,
-      "last_bid": 0.48,
+      "anchor": 0.97,
+      "last_seen": 1796637166.3999703,
+      "last_ask": 0.97,
+      "last_bid": 0.96,
       "stat_edge_active": false
     },
     "ipcc-2026ipos-revolut": {
@@ -65,21 +65,21 @@
     },
     "ipcc-2026ipos-epic-games": {
       "anchor": 0.04,
-      "last_seen": 1796605955.946314,
+      "last_seen": 1796637165.1615696,
       "last_ask": 0.02,
       "last_bid": 0.01,
       "stat_edge_active": false
     },
     "ipcc-2026ipos-discord": {
       "anchor": 0.03,
-      "last_seen": 1796605955.9925373,
+      "last_seen": 1796637165.3024375,
       "last_ask": 0.02,
       "last_bid": 0.01,
       "stat_edge_active": false
     },
     "ipcc-2026ipos-databricks": {
       "anchor": 0.02,
-      "last_seen": 1796584192.898053,
+      "last_seen": 1796637165.5843883,
       "last_ask": 0.02,
       "last_bid": 0.01,
       "stat_edge_active": false
@@ -100,44 +100,9 @@
     },
     "ipcc-openai-2026-12-31": {
       "anchor": 0.03,
-      "last_seen": 1796584194.1110663,
+      "last_seen": 1796637166.5463579,
       "last_ask": 0.03,
       "last_bid": 0.02,
-      "stat_edge_active": false
-    },
-    "tec-nfl-afcsouth-2027-01-10-w-hou": {
-      "anchor": 0.07,
-      "last_seen": 1796001482.0414956,
-      "last_ask": 0.07,
-      "last_bid": 0.06,
-      "stat_edge_active": false
-    },
-    "tec-nfl-afcnorth-2027-01-10-w-pit": {
-      "anchor": 0.09,
-      "last_seen": 1796001482.3922536,
-      "last_ask": 0.09,
-      "last_bid": 0.07,
-      "stat_edge_active": false
-    },
-    "tec-nfl-afcnorth-2027-01-10-w-cle": {
-      "anchor": 0.11,
-      "last_seen": 1796001482.8806717,
-      "last_ask": 0.11,
-      "last_bid": 0.1,
-      "stat_edge_active": false
-    },
-    "tec-nfl-afcnorth-2027-01-10-w-cin": {
-      "anchor": 0.81,
-      "last_seen": 1796001483.2234085,
-      "last_ask": 0.81,
-      "last_bid": 0.8,
-      "stat_edge_active": false
-    },
-    "tec-nfl-afceast-2027-01-10-w-ne": {
-      "anchor": 0.02,
-      "last_seen": 1796001483.904258,
-      "last_ask": 0.02,
-      "last_bid": 0.01,
       "stat_edge_active": false
     },
     "tec-nfl-afceast-2027-01-10-w-buf": {
@@ -310,14 +275,14 @@
     },
     "ipcc-2026ipos-celonis": {
       "anchor": 0.02,
-      "last_seen": 1796584193.1544435,
+      "last_seen": 1796637165.726496,
       "last_ask": 0.02,
       "last_bid": 0.01,
       "stat_edge_active": false
     },
     "ipcc-2026ipos-anduril": {
       "anchor": 0.02,
-      "last_seen": 1796584193.7540314,
+      "last_seen": 1796637166.2610412,
       "last_ask": 0.02,
       "last_bid": 0.01,
       "stat_edge_active": false
@@ -423,6 +388,20 @@
     "tec-nfl-opoy-2027-02-11-w-calwil": {
       "anchor": 0.02,
       "last_seen": 1796605955.9244766,
+      "last_ask": 0.02,
+      "last_bid": 0.01,
+      "stat_edge_active": false
+    },
+    "tec-nfl-nfcwest-2027-01-10-w-sf": {
+      "anchor": 0.99,
+      "last_seen": 1796637166.3291285,
+      "last_ask": 0.99,
+      "last_bid": 0.98,
+      "stat_edge_active": false
+    },
+    "tec-nfl-nfcwest-2027-01-10-w-sea": {
+      "anchor": 0.02,
+      "last_seen": 1796637166.472749,
       "last_ask": 0.02,
       "last_bid": 0.01,
       "stat_edge_active": false
@@ -964,7 +943,7 @@
     "usgcc-aliens-12-31-2026"
   ],
   "initialized": true,
-  "last_digest": 1796605956.8163605,
+  "last_digest": 1796637168.0970428,
   "training_samples": {
     "tec-mls-winner-2026-11-07-rsl": {
       "category": "sports",
@@ -2488,7 +2467,7 @@
       "settled_at": 0
     }
   },
-  "upgrade_cursor": 60,
+  "upgrade_cursor": 61,
   "upgrade_price_history": {
     "ipcc-2026ipos-stripe": [
       {
@@ -2498,11 +2477,6 @@
       }
     ],
     "usgcc-aliens-12-31-2026": [
-      {
-        "t": 1796525193.9898953,
-        "ask": 0.02,
-        "bid": 0.01
-      },
       {
         "t": 1796554703.091382,
         "ask": 0.02,
@@ -2515,6 +2489,11 @@
       },
       {
         "t": 1796605955.4485772,
+        "ask": 0.02,
+        "bid": 0.01
+      },
+      {
+        "t": 1796637164.8768559,
         "ask": 0.02,
         "bid": 0.01
       }
@@ -2718,6 +2697,11 @@
         "t": 1796605955.4485772,
         "ask": 0.02,
         "bid": 0.01
+      },
+      {
+        "t": 1796637164.8768559,
+        "ask": 0.02,
+        "bid": 0.01
       }
     ],
     "ipcc-2026ipos-discord": [
@@ -2728,6 +2712,11 @@
       },
       {
         "t": 1796605955.4485772,
+        "ask": 0.02,
+        "bid": 0.01
+      },
+      {
+        "t": 1796637164.8768559,
         "ask": 0.02,
         "bid": 0.01
       }
@@ -2758,34 +2747,34 @@
     ],
     "ipcc-2026ipos-databricks": [
       {
-        "t": 1796506804.1910636,
-        "ask": 0.02,
-        "bid": 0.01
-      },
-      {
         "t": 1796554703.091382,
         "ask": 0.02,
         "bid": 0.01
       },
       {
         "t": 1796584192.8504717,
+        "ask": 0.02,
+        "bid": 0.01
+      },
+      {
+        "t": 1796637164.8768559,
         "ask": 0.02,
         "bid": 0.01
       }
     ],
     "ipcc-2026ipos-celonis": [
       {
-        "t": 1796506804.1910636,
-        "ask": 0.02,
-        "bid": 0.01
-      },
-      {
         "t": 1796554703.091382,
         "ask": 0.02,
         "bid": 0.01
       },
       {
         "t": 1796584192.8504717,
+        "ask": 0.02,
+        "bid": 0.01
+      },
+      {
+        "t": 1796637164.8768559,
         "ask": 0.02,
         "bid": 0.01
       }
@@ -2830,46 +2819,36 @@
     ],
     "ipcc-2026ipos-anduril": [
       {
-        "t": 1796506804.1910636,
-        "ask": 0.02,
-        "bid": 0.01
-      },
-      {
-        "t": 1796525193.9898953,
-        "ask": 0.02,
-        "bid": 0.01
-      },
-      {
         "t": 1796584192.8504717,
+        "ask": 0.02,
+        "bid": 0.01
+      },
+      {
+        "t": 1796637164.8768559,
         "ask": 0.02,
         "bid": 0.01
       }
     ],
     "ipcc-openai-2027-06-30": [
       {
-        "t": 1796506804.1910636,
-        "ask": 0.49,
-        "bid": 0.48
-      },
-      {
-        "t": 1796525193.9898953,
-        "ask": 0.49,
-        "bid": 0.48
-      },
-      {
         "t": 1796584192.8504717,
         "ask": 0.49,
         "bid": 0.48
+      },
+      {
+        "t": 1796637164.8768559,
+        "ask": 0.97,
+        "bid": 0.96
       }
     ],
     "ipcc-openai-2026-12-31": [
       {
-        "t": 1796525193.9898953,
+        "t": 1796584192.8504717,
         "ask": 0.03,
         "bid": 0.02
       },
       {
-        "t": 1796584192.8504717,
+        "t": 1796637164.8768559,
         "ask": 0.03,
         "bid": 0.02
       }
@@ -2954,16 +2933,16 @@
     ],
     "tec-nfl-nfcwest-2027-01-10-w-sf": [
       {
-        "t": 1795180450.038912,
-        "ask": 0.86,
-        "bid": 0.85
+        "t": 1796637164.8768559,
+        "ask": 0.99,
+        "bid": 0.98
       }
     ],
     "tec-nfl-nfcwest-2027-01-10-w-sea": [
       {
-        "t": 1795180450.038912,
-        "ask": 0.08,
-        "bid": 0.07
+        "t": 1796637164.8768559,
+        "ask": 0.02,
+        "bid": 0.01
       }
     ],
     "tec-nfl-nfcwest-2027-01-10-w-lar": [
@@ -4103,7 +4082,7 @@
           "ask": 0.02
         }
       ],
-      "last_seen": 1796605955.4485772,
+      "last_seen": 1796637164.8768559,
       "last_bid": 0.01,
       "last_ask": 0.02
     },
@@ -4423,7 +4402,7 @@
           "ask": 0.02
         }
       ],
-      "last_seen": 1796605955.4485772,
+      "last_seen": 1796637164.8768559,
       "last_bid": 0.01,
       "last_ask": 0.02
     },
@@ -4511,7 +4490,7 @@
           "ask": 0.02
         }
       ],
-      "last_seen": 1796605955.4485772,
+      "last_seen": 1796637164.8768559,
       "last_bid": 0.01,
       "last_ask": 0.02
     },
@@ -4736,9 +4715,14 @@
           "day": 20793,
           "bid": 0.01,
           "ask": 0.02
+        },
+        {
+          "day": 20794,
+          "bid": 0.01,
+          "ask": 0.02
         }
       ],
-      "last_seen": 1796584192.8504717,
+      "last_seen": 1796637164.8768559,
       "last_bid": 0.01,
       "last_ask": 0.02
     },
@@ -4832,9 +4816,14 @@
           "day": 20793,
           "bid": 0.01,
           "ask": 0.02
+        },
+        {
+          "day": 20794,
+          "bid": 0.01,
+          "ask": 0.02
         }
       ],
-      "last_seen": 1796584192.8504717,
+      "last_seen": 1796637164.8768559,
       "last_bid": 0.01,
       "last_ask": 0.02
     },
@@ -5082,9 +5071,14 @@
           "day": 20793,
           "bid": 0.01,
           "ask": 0.02
+        },
+        {
+          "day": 20794,
+          "bid": 0.01,
+          "ask": 0.02
         }
       ],
-      "last_seen": 1796584192.8504717,
+      "last_seen": 1796637164.8768559,
       "last_bid": 0.01,
       "last_ask": 0.02
     },
@@ -5170,11 +5164,16 @@
           "day": 20793,
           "bid": 0.48,
           "ask": 0.49
+        },
+        {
+          "day": 20794,
+          "bid": 0.96,
+          "ask": 0.97
         }
       ],
-      "last_seen": 1796584192.8504717,
-      "last_bid": 0.48,
-      "last_ask": 0.49
+      "last_seen": 1796637164.8768559,
+      "last_bid": 0.96,
+      "last_ask": 0.97
     },
     "ipcc-openai-2026-12-31": {
       "first_seen": 1795112058.7720532,
@@ -5258,9 +5257,14 @@
           "day": 20793,
           "bid": 0.02,
           "ask": 0.03
+        },
+        {
+          "day": 20794,
+          "bid": 0.02,
+          "ask": 0.03
         }
       ],
-      "last_seen": 1796584192.8504717,
+      "last_seen": 1796637164.8768559,
       "last_bid": 0.02,
       "last_ask": 0.03
     },
@@ -5954,11 +5958,16 @@
           "day": 20777,
           "bid": 0.85,
           "ask": 0.86
+        },
+        {
+          "day": 20794,
+          "bid": 0.98,
+          "ask": 0.99
         }
       ],
-      "last_seen": 1795180450.038912,
-      "last_bid": 0.85,
-      "last_ask": 0.86
+      "last_seen": 1796637164.8768559,
+      "last_bid": 0.98,
+      "last_ask": 0.99
     },
     "tec-nfl-nfcwest-2027-01-10-w-sea": {
       "first_seen": 1795180450.038912,
@@ -5972,11 +5981,16 @@
           "day": 20777,
           "bid": 0.07,
           "ask": 0.08
+        },
+        {
+          "day": 20794,
+          "bid": 0.01,
+          "ask": 0.02
         }
       ],
-      "last_seen": 1795180450.038912,
-      "last_bid": 0.07,
-      "last_ask": 0.08
+      "last_seen": 1796637164.8768559,
+      "last_bid": 0.01,
+      "last_ask": 0.02
     },
     "tec-nfl-nfcwest-2027-01-10-w-lar": {
       "first_seen": 1795180450.038912,
@@ -12180,117 +12194,37 @@
       "observation_method": "initial_window",
       "delay_days": 0.875,
       "listed_end_buffer_days": 3.125
+    },
+    "aec-nba-cha-lal-2026-01-15": {
+      "category": "sports",
+      "event": "q:charlotte vs. los angeles l:2026-01-17",
+      "p": 0.361,
+      "ask": 0.379,
+      "bid": 0.343,
+      "y": 1,
+      "t": 1768348800,
+      "end": 1768620600.0,
+      "source": "us_settlement_and_early_book_history",
+      "observation_method": "initial_window",
+      "delay_days": 0.833,
+      "listed_end_buffer_days": 3.146
+    },
+    "aec-nfl-hou-ne-2026-01-18": {
+      "category": "sports",
+      "event": "q:houston vs. new england:2026-01-19",
+      "p": 0.394,
+      "ask": 0.399,
+      "bid": 0.389,
+      "y": 0,
+      "t": 1768348800,
+      "end": 1768852800.0,
+      "source": "us_settlement_and_early_book_history",
+      "observation_method": "initial_window",
+      "delay_days": 0.792,
+      "listed_end_buffer_days": 5.833
     }
   },
   "v31_queue": [
-    {
-      "slug": "aec-cbb-loymry-oregst-2026-01-14",
-      "category": "sports",
-      "event": "q:loyola marymount vs. oregon state:2026-01-16",
-      "startDate": "2026-01-13T03:00:06Z",
-      "endDate": "2026-01-16T03:00:00Z",
-      "question": "Loyola Marymount vs. Oregon State",
-      "attempts": 0
-    },
-    {
-      "slug": "aec-cbb-pacfc-sanclr-2026-01-14",
-      "category": "sports",
-      "event": "q:pacific vs. santa clara:2026-01-16",
-      "startDate": "2026-01-13T03:00:06Z",
-      "endDate": "2026-01-16T03:00:00Z",
-      "question": "Pacific vs. Santa Clara",
-      "attempts": 0
-    },
-    {
-      "slug": "aec-cbb-nevada-utahst-2026-01-14",
-      "category": "sports",
-      "event": "q:nevada vs. utah state:2026-01-16",
-      "startDate": "2026-01-13T03:00:06Z",
-      "endDate": "2026-01-16T03:00:00Z",
-      "question": "Nevada vs. Utah State",
-      "attempts": 0
-    },
-    {
-      "slug": "aec-nba-cha-lal-2026-01-15",
-      "category": "sports",
-      "event": "q:charlotte vs. los angeles l:2026-01-17",
-      "startDate": "2026-01-13T04:00:01Z",
-      "endDate": "2026-01-17T03:30:00Z",
-      "question": "Charlotte vs. Los Angeles L",
-      "attempts": 0
-    },
-    {
-      "slug": "aec-cbb-arzst-arz-2026-01-14",
-      "category": "sports",
-      "event": "q:arizona state vs. arizona:2026-01-16",
-      "startDate": "2026-01-13T04:00:06Z",
-      "endDate": "2026-01-16T03:30:00Z",
-      "question": "Arizona State vs. Arizona",
-      "attempts": 0
-    },
-    {
-      "slug": "aec-cbb-mich-wash-2026-01-14",
-      "category": "sports",
-      "event": "q:michigan vs. washington:2026-01-16",
-      "startDate": "2026-01-13T04:00:06Z",
-      "endDate": "2026-01-16T03:30:00Z",
-      "question": "Michigan vs. Washington",
-      "attempts": 0
-    },
-    {
-      "slug": "aec-cbb-tcu-byu-2026-01-14",
-      "category": "sports",
-      "event": "q:tcu vs. byu:2026-01-16",
-      "startDate": "2026-01-13T04:00:06Z",
-      "endDate": "2026-01-16T04:00:00Z",
-      "question": "TCU vs. BYU",
-      "attempts": 0
-    },
-    {
-      "slug": "aec-cbb-duke-cah-2026-01-14",
-      "category": "sports",
-      "event": "q:duke vs. california:2026-01-16",
-      "startDate": "2026-01-13T04:00:06Z",
-      "endDate": "2026-01-16T04:00:00Z",
-      "question": "Duke vs. California",
-      "attempts": 0
-    },
-    {
-      "slug": "aec-nfl-hou-ne-2026-01-18",
-      "category": "sports",
-      "event": "q:houston vs. new england:2026-01-19",
-      "startDate": "2026-01-13T05:00:00Z",
-      "endDate": "2026-01-19T20:00:00Z",
-      "question": "Houston vs. New England",
-      "attempts": 0
-    },
-    {
-      "slug": "aec-cbb-umbc-bryant-2026-01-15",
-      "category": "sports",
-      "event": "q:umbc vs. bryant:2026-01-16",
-      "startDate": "2026-01-13T23:00:06Z",
-      "endDate": "2026-01-16T23:00:00Z",
-      "question": "UMBC vs. Bryant",
-      "attempts": 0
-    },
-    {
-      "slug": "aec-cbb-nmxst-librty-2026-01-15",
-      "category": "sports",
-      "event": "q:new mexico state vs. liberty:2026-01-16",
-      "startDate": "2026-01-13T23:00:06Z",
-      "endDate": "2026-01-16T23:00:00Z",
-      "question": "New Mexico State vs. Liberty",
-      "attempts": 0
-    },
-    {
-      "slug": "aec-cbb-njit-maslow-2026-01-15",
-      "category": "sports",
-      "event": "q:njit vs. massachusetts-lowell:2026-01-16",
-      "startDate": "2026-01-13T23:00:06Z",
-      "endDate": "2026-01-16T23:00:00Z",
-      "question": "NJIT vs. Massachusetts-Lowell",
-      "attempts": 0
-    },
     {
       "slug": "aec-cbb-merc-vamil-2026-01-15",
       "category": "sports",
@@ -14960,7 +14894,17 @@
     "aec-cbb-ncar-stan-2026-01-14": "no_safe_early_quote:short_market_duration",
     "aec-cbb-vand-tx-2026-01-14": "no_safe_early_quote:short_market_duration",
     "aec-cbb-utah-txtech-2026-01-14": "no_safe_early_quote:short_market_duration",
-    "aec-nhl-tor-veg-2026-01-15": "no_safe_early_quote:early_spread_above_10c"
+    "aec-nhl-tor-veg-2026-01-15": "no_safe_early_quote:early_spread_above_10c",
+    "aec-cbb-loymry-oregst-2026-01-14": "no_safe_early_quote:short_market_duration",
+    "aec-cbb-pacfc-sanclr-2026-01-14": "no_safe_early_quote:short_market_duration",
+    "aec-cbb-nevada-utahst-2026-01-14": "no_safe_early_quote:short_market_duration",
+    "aec-cbb-arzst-arz-2026-01-14": "no_safe_early_quote:short_market_duration",
+    "aec-cbb-mich-wash-2026-01-14": "no_safe_early_quote:short_market_duration",
+    "aec-cbb-tcu-byu-2026-01-14": "no_safe_early_quote:short_market_duration",
+    "aec-cbb-duke-cah-2026-01-14": "no_safe_early_quote:short_market_duration",
+    "aec-cbb-umbc-bryant-2026-01-15": "no_safe_early_quote:short_market_duration",
+    "aec-cbb-nmxst-librty-2026-01-15": "no_safe_early_quote:short_market_duration",
+    "aec-cbb-njit-maslow-2026-01-15": "no_safe_early_quote:short_market_duration"
   },
   "v31_offset": 500,
   "v31_last_list": 1796478772.568212,
