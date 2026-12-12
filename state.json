@@ -105,34 +105,6 @@
       "last_bid": 0.01,
       "stat_edge_active": false
     },
-    "aachc-ufc-bantamw-2026-12-31-champ-seaoma": {
-      "anchor": 0.02,
-      "last_seen": 1796428242.5240333,
-      "last_ask": 0.02,
-      "last_bid": 0.01,
-      "stat_edge_active": false
-    },
-    "aachc-ufc-bantamw-2026-12-31-champ-petyan": {
-      "anchor": 0.99,
-      "last_seen": 1796428242.7993612,
-      "last_ask": 0.99,
-      "last_bid": 0.96,
-      "stat_edge_active": false
-    },
-    "tec-nfl-oroy-2027-02-11-w-malfie": {
-      "anchor": 0.02,
-      "last_seen": 1796446195.2687862,
-      "last_ask": 0.02,
-      "last_bid": 0.01,
-      "stat_edge_active": false
-    },
-    "tec-nfl-oroy-2027-02-11-w-kccon": {
-      "anchor": 0.06,
-      "last_seen": 1796446195.9454312,
-      "last_ask": 0.06,
-      "last_bid": 0.05,
-      "stat_edge_active": false
-    },
     "tec-nfl-oroy-2027-02-11-w-joncol": {
       "anchor": 0.2,
       "last_seen": 1796478774.2971663,
@@ -408,9 +380,16 @@
     },
     "tec-nfl-mvp-2027-02-11-w-bropur": {
       "anchor": 0.63,
-      "last_seen": 1797008774.8480043,
+      "last_seen": 1797065024.8901498,
       "last_ask": 0.63,
       "last_bid": 0.62,
+      "stat_edge_active": false
+    },
+    "tec-nfl-droy-2027-02-11-w-sonsty": {
+      "anchor": 0.02,
+      "last_seen": 1797065026.7185647,
+      "last_ask": 0.02,
+      "last_bid": 0.01,
       "stat_edge_active": false
     }
   },
@@ -605,6 +584,10 @@
     "tec-mls-winner-2026-11-07-sje",
     "tec-mls-winner-2026-11-07-stl",
     "tec-mls-winner-2026-11-07-vwh",
+    "tec-nba-champ-2027-06-18-w-mem",
+    "tec-nba-champ-2027-06-18-w-mia",
+    "tec-nba-champ-2027-06-18-w-mil",
+    "tec-nba-champ-2027-06-18-w-min",
     "tec-nba-champ-2027-06-18-w-nop",
     "tec-nba-champ-2027-06-18-w-nyk",
     "tec-nba-champ-2027-06-18-w-okc",
@@ -955,7 +938,7 @@
     "usgcc-aliens-12-31-2026"
   ],
   "initialized": true,
-  "last_digest": 1797008776.8358054,
+  "last_digest": 1797065028.1670103,
   "training_samples": {
     "tec-mls-winner-2026-11-07-rsl": {
       "category": "sports",
@@ -2506,7 +2489,7 @@
       "settled_at": 0
     }
   },
-  "upgrade_cursor": 69,
+  "upgrade_cursor": 70,
   "upgrade_price_history": {
     "ipcc-2026ipos-stripe": [
       {
@@ -3163,13 +3146,18 @@
         "t": 1797008772.2022355,
         "ask": 0.63,
         "bid": 0.62
+      },
+      {
+        "t": 1797065024.4945889,
+        "ask": 0.63,
+        "bid": 0.62
       }
     ],
     "tec-nfl-droy-2027-02-11-w-sonsty": [
       {
-        "t": 1795369314.913449,
-        "ask": 0.08,
-        "bid": 0.07
+        "t": 1797065024.4945889,
+        "ask": 0.02,
+        "bid": 0.01
       }
     ],
     "tec-nfl-droy-2027-02-11-w-mandel": [
@@ -6940,9 +6928,14 @@
           "day": 20798,
           "bid": 0.62,
           "ask": 0.63
+        },
+        {
+          "day": 20799,
+          "bid": 0.62,
+          "ask": 0.63
         }
       ],
-      "last_seen": 1797008772.2022355,
+      "last_seen": 1797065024.4945889,
       "last_bid": 0.62,
       "last_ask": 0.63
     },
@@ -6958,11 +6951,16 @@
           "day": 20779,
           "bid": 0.07,
           "ask": 0.08
+        },
+        {
+          "day": 20799,
+          "bid": 0.01,
+          "ask": 0.02
         }
       ],
-      "last_seen": 1795369314.913449,
-      "last_bid": 0.07,
-      "last_ask": 0.08
+      "last_seen": 1797065024.4945889,
+      "last_bid": 0.01,
+      "last_ask": 0.02
     },
     "tec-nfl-droy-2027-02-11-w-mandel": {
       "first_seen": 1795369314.913449,
@@ -12869,117 +12867,149 @@
       "observation_method": "initial_window",
       "delay_days": 0.042,
       "listed_end_buffer_days": 4.792
+    },
+    "aec-cbb-coppst-stjoe-2025-12-09": {
+      "category": "sports",
+      "event": "q:coppin state vs. saint joseph's:2025-12-10",
+      "p": 0.5,
+      "ask": 0.5,
+      "bid": 0.5,
+      "y": 0,
+      "t": 1764979200,
+      "end": 1765393200.0,
+      "source": "us_settlement_and_early_book_history",
+      "observation_method": "initial_window",
+      "delay_days": 0.042,
+      "listed_end_buffer_days": 4.792
+    },
+    "aec-cbb-ill-ohiost-2025-12-09": {
+      "category": "sports",
+      "event": "q:illinois vs. ohio state:2025-12-10",
+      "p": 0.5,
+      "ask": 0.5,
+      "bid": 0.5,
+      "y": 1,
+      "t": 1764979200,
+      "end": 1765395000.0,
+      "source": "us_settlement_and_early_book_history",
+      "observation_method": "initial_window",
+      "delay_days": 0.042,
+      "listed_end_buffer_days": 4.812
+    },
+    "aec-cbb-sdkst-ballst-2025-12-09": {
+      "category": "sports",
+      "event": "q:south dakota state vs. ball state:2025-12-10",
+      "p": 0.5,
+      "ask": 0.5,
+      "bid": 0.5,
+      "y": 1,
+      "t": 1764979200,
+      "end": 1765393200.0,
+      "source": "us_settlement_and_early_book_history",
+      "observation_method": "initial_window",
+      "delay_days": 0.042,
+      "listed_end_buffer_days": 4.792
+    },
+    "aec-cbb-ncc-uk-2025-12-09": {
+      "category": "sports",
+      "event": "q:north carolina central vs. kentucky:2025-12-10",
+      "p": 0.5,
+      "ask": 0.5,
+      "bid": 0.5,
+      "y": 0,
+      "t": 1764979200,
+      "end": 1765393200.0,
+      "source": "us_settlement_and_early_book_history",
+      "observation_method": "initial_window",
+      "delay_days": 0.042,
+      "listed_end_buffer_days": 4.792
+    },
+    "aec-cbb-buck-rider-2025-12-09": {
+      "category": "sports",
+      "event": "q:bucknell vs. rider:2025-12-10",
+      "p": 0.5,
+      "ask": 0.5,
+      "bid": 0.5,
+      "y": 1,
+      "t": 1764979200,
+      "end": 1765393200.0,
+      "source": "us_settlement_and_early_book_history",
+      "observation_method": "initial_window",
+      "delay_days": 0.042,
+      "listed_end_buffer_days": 4.792
+    },
+    "aec-cbb-narz-arzst-2025-12-09": {
+      "category": "sports",
+      "event": "q:northern arizona vs. arizona state:2025-12-10",
+      "p": 0.5,
+      "ask": 0.5,
+      "bid": 0.5,
+      "y": 0,
+      "t": 1764979200,
+      "end": 1765400400.0,
+      "source": "us_settlement_and_early_book_history",
+      "observation_method": "initial_window",
+      "delay_days": 0.042,
+      "listed_end_buffer_days": 4.875
+    },
+    "aec-cbb-colmb-stbr-2025-12-09": {
+      "category": "sports",
+      "event": "q:columbia vs. stony brook:2025-12-10",
+      "p": 0.5,
+      "ask": 0.5,
+      "bid": 0.5,
+      "y": 0,
+      "t": 1764979200,
+      "end": 1765393200.0,
+      "source": "us_settlement_and_early_book_history",
+      "observation_method": "initial_window",
+      "delay_days": 0.042,
+      "listed_end_buffer_days": 4.792
+    },
+    "aec-cbb-loymd-vamil-2025-12-09": {
+      "category": "sports",
+      "event": "q:loyola maryland vs. vmi:2025-12-10",
+      "p": 0.5,
+      "ask": 0.5,
+      "bid": 0.5,
+      "y": 0,
+      "t": 1764979200,
+      "end": 1765389600.0,
+      "source": "us_settlement_and_early_book_history",
+      "observation_method": "initial_window",
+      "delay_days": 0.042,
+      "listed_end_buffer_days": 4.75
+    },
+    "aec-cbb-brown-prov-2025-12-09": {
+      "category": "sports",
+      "event": "q:brown vs. providence:2025-12-10",
+      "p": 0.5,
+      "ask": 0.5,
+      "bid": 0.5,
+      "y": 0,
+      "t": 1764979200,
+      "end": 1765395000.0,
+      "source": "us_settlement_and_early_book_history",
+      "observation_method": "initial_window",
+      "delay_days": 0.042,
+      "listed_end_buffer_days": 4.812
+    },
+    "aec-cbb-sdak-wyom-2025-12-09": {
+      "category": "sports",
+      "event": "q:south dakota vs. wyoming:2025-12-10",
+      "p": 0.5,
+      "ask": 0.5,
+      "bid": 0.5,
+      "y": 0,
+      "t": 1764979200,
+      "end": 1765398600.0,
+      "source": "us_settlement_and_early_book_history",
+      "observation_method": "initial_window",
+      "delay_days": 0.042,
+      "listed_end_buffer_days": 4.854
     }
   },
   "v31_queue": [
-    {
-      "slug": "aec-cbb-nevada-washst-2025-12-07",
-      "category": "sports",
-      "event": "q:nevada vs. washington state:2025-12-08",
-      "startDate": "2025-12-05T23:00:09Z",
-      "endDate": "2025-12-08T17:00:00Z",
-      "question": "Nevada vs. Washington State",
-      "attempts": 0
-    },
-    {
-      "slug": "aec-cbb-nfl-gnzg-2025-12-07",
-      "category": "sports",
-      "event": "q:north florida vs. gonzaga:2025-12-08",
-      "startDate": "2025-12-05T23:00:09Z",
-      "endDate": "2025-12-08T21:00:00Z",
-      "question": "North Florida vs. Gonzaga",
-      "attempts": 0
-    },
-    {
-      "slug": "aec-cbb-coppst-stjoe-2025-12-09",
-      "category": "sports",
-      "event": "q:coppin state vs. saint joseph's:2025-12-10",
-      "startDate": "2025-12-05T23:00:10Z",
-      "endDate": "2025-12-10T19:00:00Z",
-      "question": "Coppin State vs. Saint Joseph's",
-      "attempts": 0
-    },
-    {
-      "slug": "aec-cbb-ill-ohiost-2025-12-09",
-      "category": "sports",
-      "event": "q:illinois vs. ohio state:2025-12-10",
-      "startDate": "2025-12-05T23:00:10Z",
-      "endDate": "2025-12-10T19:30:00Z",
-      "question": "Illinois vs. Ohio State",
-      "attempts": 0
-    },
-    {
-      "slug": "aec-cbb-sdkst-ballst-2025-12-09",
-      "category": "sports",
-      "event": "q:south dakota state vs. ball state:2025-12-10",
-      "startDate": "2025-12-05T23:00:10Z",
-      "endDate": "2025-12-10T19:00:00Z",
-      "question": "South Dakota State vs. Ball State",
-      "attempts": 0
-    },
-    {
-      "slug": "aec-cbb-ncc-uk-2025-12-09",
-      "category": "sports",
-      "event": "q:north carolina central vs. kentucky:2025-12-10",
-      "startDate": "2025-12-05T23:00:10Z",
-      "endDate": "2025-12-10T19:00:00Z",
-      "question": "North Carolina Central vs. Kentucky",
-      "attempts": 0
-    },
-    {
-      "slug": "aec-cbb-buck-rider-2025-12-09",
-      "category": "sports",
-      "event": "q:bucknell vs. rider:2025-12-10",
-      "startDate": "2025-12-05T23:00:10Z",
-      "endDate": "2025-12-10T19:00:00Z",
-      "question": "Bucknell vs. Rider",
-      "attempts": 0
-    },
-    {
-      "slug": "aec-cbb-narz-arzst-2025-12-09",
-      "category": "sports",
-      "event": "q:northern arizona vs. arizona state:2025-12-10",
-      "startDate": "2025-12-05T23:00:10Z",
-      "endDate": "2025-12-10T21:00:00Z",
-      "question": "Northern Arizona vs. Arizona State",
-      "attempts": 0
-    },
-    {
-      "slug": "aec-cbb-colmb-stbr-2025-12-09",
-      "category": "sports",
-      "event": "q:columbia vs. stony brook:2025-12-10",
-      "startDate": "2025-12-05T23:00:10Z",
-      "endDate": "2025-12-10T19:00:00Z",
-      "question": "Columbia vs. Stony Brook",
-      "attempts": 0
-    },
-    {
-      "slug": "aec-cbb-loymd-vamil-2025-12-09",
-      "category": "sports",
-      "event": "q:loyola maryland vs. vmi:2025-12-10",
-      "startDate": "2025-12-05T23:00:10Z",
-      "endDate": "2025-12-10T18:00:00Z",
-      "question": "Loyola Maryland vs. VMI",
-      "attempts": 0
-    },
-    {
-      "slug": "aec-cbb-brown-prov-2025-12-09",
-      "category": "sports",
-      "event": "q:brown vs. providence:2025-12-10",
-      "startDate": "2025-12-05T23:00:10Z",
-      "endDate": "2025-12-10T19:30:00Z",
-      "question": "Brown vs. Providence",
-      "attempts": 0
-    },
-    {
-      "slug": "aec-cbb-sdak-wyom-2025-12-09",
-      "category": "sports",
-      "event": "q:south dakota vs. wyoming:2025-12-10",
-      "startDate": "2025-12-05T23:00:10Z",
-      "endDate": "2025-12-10T20:30:00Z",
-      "question": "South Dakota vs. Wyoming",
-      "attempts": 0
-    },
     {
       "slug": "aec-cbb-pennst-ind-2025-12-09",
       "category": "sports",
@@ -15666,7 +15696,9 @@
     "aec-cbb-gb-wrght-2025-12-07": "no_safe_early_quote:short_market_duration",
     "aec-cbb-alaam-lipsc-2025-12-07": "no_safe_early_quote:short_market_duration",
     "aec-cbb-cornel-samf-2025-12-07": "no_safe_early_quote:short_market_duration",
-    "aec-cbb-creigh-nebr-2025-12-07": "no_safe_early_quote:short_market_duration"
+    "aec-cbb-creigh-nebr-2025-12-07": "no_safe_early_quote:short_market_duration",
+    "aec-cbb-nevada-washst-2025-12-07": "no_safe_early_quote:short_market_duration",
+    "aec-cbb-nfl-gnzg-2025-12-07": "no_safe_early_quote:short_market_duration"
   },
   "v31_offset": 500,
   "v31_last_list": 1796718641.8270419,
