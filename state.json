@@ -8,10 +8,10 @@
       "stat_edge_active": false
     },
     "ipcc-openai-2027-06-30": {
-      "anchor": 0.62,
-      "last_seen": 1797122223.409959,
-      "last_ask": 0.62,
-      "last_bid": 0.61,
+      "anchor": 0.68,
+      "last_seen": 1797284674.6107347,
+      "last_ask": 0.68,
+      "last_bid": 0.67,
       "stat_edge_active": false
     },
     "ipcc-2026ipos-revolut": {
@@ -103,13 +103,6 @@
       "last_seen": 1796686137.0088527,
       "last_ask": 0.99,
       "last_bid": 0.98,
-      "stat_edge_active": false
-    },
-    "tec-nfl-nfcwest-2027-01-10-w-sea": {
-      "anchor": 0.02,
-      "last_seen": 1796637166.472749,
-      "last_ask": 0.02,
-      "last_bid": 0.01,
       "stat_edge_active": false
     },
     "tec-nfl-nfcsouth-2027-01-10-w-tb": {
@@ -349,6 +342,13 @@
       "last_ask": 0.05,
       "last_bid": 0.04,
       "stat_edge_active": false
+    },
+    "tec-nfl-dpoy-2027-02-11-w-jefsim": {
+      "anchor": 0.24,
+      "last_seen": 1797284676.8918426,
+      "last_ask": 0.24,
+      "last_bid": 0.23,
+      "stat_edge_active": false
     }
   },
   "seen_slugs": [
@@ -542,6 +542,7 @@
     "tec-mls-winner-2026-11-07-sje",
     "tec-mls-winner-2026-11-07-stl",
     "tec-mls-winner-2026-11-07-vwh",
+    "tec-nba-champ-2027-06-18-w-atl",
     "tec-nba-champ-2027-06-18-w-bkn",
     "tec-nba-champ-2027-06-18-w-bos",
     "tec-nba-champ-2027-06-18-w-cha",
@@ -909,7 +910,7 @@
     "usgcc-aliens-12-31-2026"
   ],
   "initialized": true,
-  "last_digest": 1797223581.6300213,
+  "last_digest": 1797284678.0189383,
   "training_samples": {
     "tec-mls-winner-2026-11-07-rsl": {
       "category": "sports",
@@ -2460,7 +2461,7 @@
       "settled_at": 0
     }
   },
-  "upgrade_cursor": 73,
+  "upgrade_cursor": 74,
   "upgrade_price_history": {
     "ipcc-2026ipos-stripe": [
       {
@@ -2734,9 +2735,9 @@
     ],
     "ipcc-openai-2027-06-30": [
       {
-        "t": 1797122220.498133,
-        "ask": 0.62,
-        "bid": 0.61
+        "t": 1797284673.5708628,
+        "ask": 0.68,
+        "bid": 0.67
       }
     ],
     "ipcc-openai-2026-12-31": [
@@ -3246,9 +3247,9 @@
     ],
     "tec-nfl-dpoy-2027-02-11-w-jefsim": [
       {
-        "t": 1795553668.0664644,
+        "t": 1797284673.5708628,
         "ask": 0.24,
-        "bid": 0.2
+        "bid": 0.23
       }
     ],
     "ccrc-sptfy-1-artst-glbl-yr-2026-sabcar": [
@@ -5263,11 +5264,16 @@
           "day": 20800,
           "bid": 0.61,
           "ask": 0.62
+        },
+        {
+          "day": 20801,
+          "bid": 0.67,
+          "ask": 0.68
         }
       ],
-      "last_seen": 1797122220.498133,
-      "last_bid": 0.61,
-      "last_ask": 0.62
+      "last_seen": 1797284673.5708628,
+      "last_bid": 0.67,
+      "last_ask": 0.68
     },
     "ipcc-openai-2026-12-31": {
       "first_seen": 1795112058.7720532,
@@ -7237,10 +7243,15 @@
           "day": 20781,
           "bid": 0.2,
           "ask": 0.24
+        },
+        {
+          "day": 20801,
+          "bid": 0.23,
+          "ask": 0.24
         }
       ],
-      "last_seen": 1795553668.0664644,
-      "last_bid": 0.2,
+      "last_seen": 1797284673.5708628,
+      "last_bid": 0.23,
       "last_ask": 0.24
     },
     "ccrc-sptfy-1-artst-glbl-yr-2026-sabcar": {
@@ -13517,117 +13528,163 @@
       "observation_method": "initial_window",
       "delay_days": 0.042,
       "listed_end_buffer_days": 5.917
+    },
+    "aec-cbb-duq-boise-2025-12-10": {
+      "category": "sports",
+      "event": "q:duquesne vs. boise state:2025-12-11",
+      "p": 0.5,
+      "ask": 0.5,
+      "bid": 0.5,
+      "y": 0,
+      "t": 1764979200,
+      "end": 1765486800.0,
+      "source": "us_settlement_and_early_book_history",
+      "observation_method": "initial_window",
+      "delay_days": 0.042,
+      "listed_end_buffer_days": 5.875
+    },
+    "aec-cbb-applst-ecar-2025-12-11": {
+      "category": "sports",
+      "event": "q:appalachian state vs. east carolina:2025-12-12",
+      "p": 0.5,
+      "ask": 0.5,
+      "bid": 0.5,
+      "y": 1,
+      "t": 1764979200,
+      "end": 1765566000.0,
+      "source": "us_settlement_and_early_book_history",
+      "observation_method": "initial_window",
+      "delay_days": 0.042,
+      "listed_end_buffer_days": 6.792
+    },
+    "aec-cbb-wisc-nebr-2025-12-10": {
+      "category": "sports",
+      "event": "q:wisconsin vs. nebraska:2025-12-12",
+      "p": 0.5,
+      "ask": 0.5,
+      "bid": 0.5,
+      "y": 0,
+      "t": 1764979200,
+      "end": 1765504800.0,
+      "source": "us_settlement_and_early_book_history",
+      "observation_method": "initial_window",
+      "delay_days": 0.042,
+      "listed_end_buffer_days": 6.083
+    },
+    "aec-cbb-frest-csunr-2025-12-10": {
+      "category": "sports",
+      "event": "q:fresno state vs. csun:2025-12-11",
+      "p": 0.5,
+      "ask": 0.5,
+      "bid": 0.5,
+      "y": 0,
+      "t": 1764979200,
+      "end": 1765490400.0,
+      "source": "us_settlement_and_early_book_history",
+      "observation_method": "initial_window",
+      "delay_days": 0.042,
+      "listed_end_buffer_days": 5.917
+    },
+    "aec-cbb-wcar-vtech-2025-12-11": {
+      "category": "sports",
+      "event": "q:western carolina vs. virginia tech:2025-12-12",
+      "p": 0.5,
+      "ask": 0.5,
+      "bid": 0.5,
+      "y": 0,
+      "t": 1764979200,
+      "end": 1765566000.0,
+      "source": "us_settlement_and_early_book_history",
+      "observation_method": "initial_window",
+      "delay_days": 0.042,
+      "listed_end_buffer_days": 6.792
+    },
+    "aec-cbb-gb-iupui-2025-12-11": {
+      "category": "sports",
+      "event": "q:green bay vs. iu indy:2025-12-12",
+      "p": 0.5,
+      "ask": 0.5,
+      "bid": 0.5,
+      "y": 1,
+      "t": 1764979200,
+      "end": 1765564200.0,
+      "source": "us_settlement_and_early_book_history",
+      "observation_method": "initial_window",
+      "delay_days": 0.042,
+      "listed_end_buffer_days": 6.771
+    },
+    "aec-cbb-idhst-utahv-2025-12-10": {
+      "category": "sports",
+      "event": "q:idaho state vs. utah valley:2025-12-11",
+      "p": 0.5,
+      "ask": 0.5,
+      "bid": 0.5,
+      "y": 0,
+      "t": 1764979200,
+      "end": 1765483200.0,
+      "source": "us_settlement_and_early_book_history",
+      "observation_method": "initial_window",
+      "delay_days": 0.042,
+      "listed_end_buffer_days": 5.833
+    },
+    "aec-cbb-south-txst-2025-12-10": {
+      "category": "sports",
+      "event": "q:southern vs. texas state:2025-12-11",
+      "p": 0.5,
+      "ask": 0.5,
+      "bid": 0.5,
+      "y": 0,
+      "t": 1764979200,
+      "end": 1765485000.0,
+      "source": "us_settlement_and_early_book_history",
+      "observation_method": "initial_window",
+      "delay_days": 0.042,
+      "listed_end_buffer_days": 5.854
+    },
+    "aec-nhl-dal-min-2025-12-12": {
+      "category": "sports",
+      "event": "q:stars vs. wild:2025-12-13",
+      "p": 0.5,
+      "ask": 0.5,
+      "bid": 0.5,
+      "y": 0,
+      "t": 1764979200,
+      "end": 1765587600.0,
+      "source": "us_settlement_and_early_book_history",
+      "observation_method": "initial_window",
+      "delay_days": 0.0,
+      "listed_end_buffer_days": 7.042
+    },
+    "aec-nhl-bos-wpg-2025-12-12": {
+      "category": "sports",
+      "event": "q:bruins vs. jets:2025-12-13",
+      "p": 0.5,
+      "ask": 0.5,
+      "bid": 0.5,
+      "y": 1,
+      "t": 1764979200,
+      "end": 1765587600.0,
+      "source": "us_settlement_and_early_book_history",
+      "observation_method": "initial_window",
+      "delay_days": 0.0,
+      "listed_end_buffer_days": 7.042
+    },
+    "aec-nhl-stl-nsh-2025-12-12": {
+      "category": "sports",
+      "event": "q:blues vs. predators:2025-12-13",
+      "p": 0.5,
+      "ask": 0.5,
+      "bid": 0.5,
+      "y": 0,
+      "t": 1764979200,
+      "end": 1765587600.0,
+      "source": "us_settlement_and_early_book_history",
+      "observation_method": "initial_window",
+      "delay_days": 0.0,
+      "listed_end_buffer_days": 7.042
     }
   },
   "v31_queue": [
-    {
-      "slug": "aec-cbb-duq-boise-2025-12-10",
-      "category": "sports",
-      "event": "q:duquesne vs. boise state:2025-12-11",
-      "startDate": "2025-12-05T23:00:12Z",
-      "endDate": "2025-12-11T21:00:00Z",
-      "question": "Duquesne vs. Boise State",
-      "attempts": 0
-    },
-    {
-      "slug": "aec-cbb-applst-ecar-2025-12-11",
-      "category": "sports",
-      "event": "q:appalachian state vs. east carolina:2025-12-12",
-      "startDate": "2025-12-05T23:00:12Z",
-      "endDate": "2025-12-12T19:00:00Z",
-      "question": "Appalachian State vs. East Carolina",
-      "attempts": 0
-    },
-    {
-      "slug": "aec-cbb-wisc-nebr-2025-12-10",
-      "category": "sports",
-      "event": "q:wisconsin vs. nebraska:2025-12-12",
-      "startDate": "2025-12-05T23:00:12Z",
-      "endDate": "2025-12-12T02:00:00Z",
-      "question": "Wisconsin vs. Nebraska",
-      "attempts": 0
-    },
-    {
-      "slug": "aec-cbb-frest-csunr-2025-12-10",
-      "category": "sports",
-      "event": "q:fresno state vs. csun:2025-12-11",
-      "startDate": "2025-12-05T23:00:12Z",
-      "endDate": "2025-12-11T22:00:00Z",
-      "question": "Fresno State vs. CSUN",
-      "attempts": 0
-    },
-    {
-      "slug": "aec-cbb-wcar-vtech-2025-12-11",
-      "category": "sports",
-      "event": "q:western carolina vs. virginia tech:2025-12-12",
-      "startDate": "2025-12-05T23:00:12Z",
-      "endDate": "2025-12-12T19:00:00Z",
-      "question": "Western Carolina vs. Virginia Tech",
-      "attempts": 0
-    },
-    {
-      "slug": "aec-cbb-gb-iupui-2025-12-11",
-      "category": "sports",
-      "event": "q:green bay vs. iu indy:2025-12-12",
-      "startDate": "2025-12-05T23:00:12Z",
-      "endDate": "2025-12-12T18:30:00Z",
-      "question": "Green Bay vs. IU Indy",
-      "attempts": 0
-    },
-    {
-      "slug": "aec-cbb-idhst-utahv-2025-12-10",
-      "category": "sports",
-      "event": "q:idaho state vs. utah valley:2025-12-11",
-      "startDate": "2025-12-05T23:00:12Z",
-      "endDate": "2025-12-11T20:00:00Z",
-      "question": "Idaho State vs. Utah Valley",
-      "attempts": 0
-    },
-    {
-      "slug": "aec-cbb-south-txst-2025-12-10",
-      "category": "sports",
-      "event": "q:southern vs. texas state:2025-12-11",
-      "startDate": "2025-12-05T23:00:12Z",
-      "endDate": "2025-12-11T20:30:00Z",
-      "question": "Southern vs. Texas State",
-      "attempts": 0
-    },
-    {
-      "slug": "aec-nhl-dal-min-2025-12-12",
-      "category": "sports",
-      "event": "q:stars vs. wild:2025-12-13",
-      "startDate": "2025-12-06T00:00:01Z",
-      "endDate": "2025-12-13T01:00:00Z",
-      "question": "Stars vs. Wild",
-      "attempts": 0
-    },
-    {
-      "slug": "aec-nhl-bos-wpg-2025-12-12",
-      "category": "sports",
-      "event": "q:bruins vs. jets:2025-12-13",
-      "startDate": "2025-12-06T00:00:02Z",
-      "endDate": "2025-12-13T01:00:00Z",
-      "question": "Bruins vs. Jets",
-      "attempts": 0
-    },
-    {
-      "slug": "aec-nba-sac-ind-2025-12-08",
-      "category": "sports",
-      "event": "q:kings vs. pacers:2025-12-10",
-      "startDate": "2025-12-06T00:00:00Z",
-      "endDate": "2025-12-10T00:00:00Z",
-      "question": "Kings vs. Pacers",
-      "attempts": 0
-    },
-    {
-      "slug": "aec-nhl-stl-nsh-2025-12-12",
-      "category": "sports",
-      "event": "q:blues vs. predators:2025-12-13",
-      "startDate": "2025-12-06T00:00:02Z",
-      "endDate": "2025-12-13T01:00:00Z",
-      "question": "Blues vs. Predators",
-      "attempts": 0
-    },
     {
       "slug": "aec-nhl-det-edm-2025-12-12",
       "category": "sports",
@@ -16784,7 +16841,8 @@
     "aec-cbb-cornel-samf-2025-12-07": "no_safe_early_quote:short_market_duration",
     "aec-cbb-creigh-nebr-2025-12-07": "no_safe_early_quote:short_market_duration",
     "aec-cbb-nevada-washst-2025-12-07": "no_safe_early_quote:short_market_duration",
-    "aec-cbb-nfl-gnzg-2025-12-07": "no_safe_early_quote:short_market_duration"
+    "aec-cbb-nfl-gnzg-2025-12-07": "no_safe_early_quote:short_market_duration",
+    "aec-nba-sac-ind-2025-12-08": "no_safe_early_quote:insufficient_later_history"
   },
   "v31_offset": 600,
   "v31_last_list": 1797169978.4700303,
