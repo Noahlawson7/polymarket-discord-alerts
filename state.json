@@ -98,41 +98,6 @@
       "last_bid": 0.01,
       "stat_edge_active": false
     },
-    "tec-nfl-opoy-2027-02-11-w-jaxsmi": {
-      "anchor": 0.32,
-      "last_seen": 1796584193.106836,
-      "last_ask": 0.32,
-      "last_bid": 0.31,
-      "stat_edge_active": false
-    },
-    "tec-nfl-opoy-2027-02-11-w-javwil": {
-      "anchor": 0.02,
-      "last_seen": 1796584193.1922302,
-      "last_ask": 0.02,
-      "last_bid": 0.01,
-      "stat_edge_active": false
-    },
-    "tec-nfl-opoy-2027-02-11-w-jahgib": {
-      "anchor": 0.65,
-      "last_seen": 1796584193.885755,
-      "last_ask": 0.65,
-      "last_bid": 0.64,
-      "stat_edge_active": false
-    },
-    "tec-nfl-opoy-2027-02-11-w-chrmcc": {
-      "anchor": 0.02,
-      "last_seen": 1796605955.7901013,
-      "last_ask": 0.02,
-      "last_bid": 0.01,
-      "stat_edge_active": false
-    },
-    "tec-nfl-opoy-2027-02-11-w-calwil": {
-      "anchor": 0.02,
-      "last_seen": 1796605955.9244766,
-      "last_ask": 0.02,
-      "last_bid": 0.01,
-      "stat_edge_active": false
-    },
     "tec-nfl-nfcwest-2027-01-10-w-sf": {
       "anchor": 0.99,
       "last_seen": 1796686137.0088527,
@@ -377,6 +342,13 @@
       "last_ask": 0.1,
       "last_bid": 0.09,
       "stat_edge_active": false
+    },
+    "tec-nfl-dpoy-2027-02-11-w-tjwatt": {
+      "anchor": 0.05,
+      "last_seen": 1797223578.7715764,
+      "last_ask": 0.05,
+      "last_bid": 0.04,
+      "stat_edge_active": false
     }
   },
   "seen_slugs": [
@@ -570,6 +542,19 @@
     "tec-mls-winner-2026-11-07-sje",
     "tec-mls-winner-2026-11-07-stl",
     "tec-mls-winner-2026-11-07-vwh",
+    "tec-nba-champ-2027-06-18-w-bkn",
+    "tec-nba-champ-2027-06-18-w-bos",
+    "tec-nba-champ-2027-06-18-w-cha",
+    "tec-nba-champ-2027-06-18-w-chi",
+    "tec-nba-champ-2027-06-18-w-cle",
+    "tec-nba-champ-2027-06-18-w-dal",
+    "tec-nba-champ-2027-06-18-w-den",
+    "tec-nba-champ-2027-06-18-w-det",
+    "tec-nba-champ-2027-06-18-w-gsw",
+    "tec-nba-champ-2027-06-18-w-hou",
+    "tec-nba-champ-2027-06-18-w-ind",
+    "tec-nba-champ-2027-06-18-w-lac",
+    "tec-nba-champ-2027-06-18-w-lal",
     "tec-nba-champ-2027-06-18-w-mem",
     "tec-nba-champ-2027-06-18-w-mia",
     "tec-nba-champ-2027-06-18-w-mil",
@@ -924,7 +909,7 @@
     "usgcc-aliens-12-31-2026"
   ],
   "initialized": true,
-  "last_digest": 1797169986.4081986,
+  "last_digest": 1797223581.6300213,
   "training_samples": {
     "tec-mls-winner-2026-11-07-rsl": {
       "category": "sports",
@@ -2475,7 +2460,7 @@
       "settled_at": 0
     }
   },
-  "upgrade_cursor": 72,
+  "upgrade_cursor": 73,
   "upgrade_price_history": {
     "ipcc-2026ipos-stripe": [
       {
@@ -3228,14 +3213,9 @@
     ],
     "tec-nfl-dpoy-2027-02-11-w-tjwatt": [
       {
-        "t": 1795439578.2111416,
-        "ask": 0.02,
-        "bid": 0.01
-      },
-      {
-        "t": 1795481776.134039,
-        "ask": 0.02,
-        "bid": 0.01
+        "t": 1797223577.932679,
+        "ask": 0.05,
+        "bid": 0.04
       }
     ],
     "tec-nfl-dpoy-2027-02-11-w-nikbon": [
@@ -7180,11 +7160,16 @@
           "day": 20781,
           "bid": 0.01,
           "ask": 0.02
+        },
+        {
+          "day": 20801,
+          "bid": 0.04,
+          "ask": 0.05
         }
       ],
-      "last_seen": 1795481776.134039,
-      "last_bid": 0.01,
-      "last_ask": 0.02
+      "last_seen": 1797223577.932679,
+      "last_bid": 0.04,
+      "last_ask": 0.05
     },
     "tec-nfl-dpoy-2027-02-11-w-nikbon": {
       "first_seen": 1795481776.134039,
@@ -13364,117 +13349,177 @@
       "observation_method": "initial_window",
       "delay_days": 0.042,
       "listed_end_buffer_days": 5.833
+    },
+    "aec-cbb-tmrt-sill-2025-12-10": {
+      "category": "sports",
+      "event": "q:ut martin vs. southern illinois:2025-12-11",
+      "p": 0.5,
+      "ask": 0.5,
+      "bid": 0.5,
+      "y": 0,
+      "t": 1764979200,
+      "end": 1765483200.0,
+      "source": "us_settlement_and_early_book_history",
+      "observation_method": "initial_window",
+      "delay_days": 0.042,
+      "listed_end_buffer_days": 5.833
+    },
+    "aec-cbb-merri-prnce-2025-12-10": {
+      "category": "sports",
+      "event": "q:merrimack college vs. princeton:2025-12-11",
+      "p": 0.5,
+      "ask": 0.5,
+      "bid": 0.5,
+      "y": 1,
+      "t": 1764979200,
+      "end": 1765490400.0,
+      "source": "us_settlement_and_early_book_history",
+      "observation_method": "initial_window",
+      "delay_days": 0.042,
+      "listed_end_buffer_days": 5.917
+    },
+    "aec-cbb-fairdk-fordm-2025-12-10": {
+      "category": "sports",
+      "event": "q:fairleigh dickinson vs. fordham:2025-12-11",
+      "p": 0.5,
+      "ask": 0.5,
+      "bid": 0.5,
+      "y": 0,
+      "t": 1764979200,
+      "end": 1765479600.0,
+      "source": "us_settlement_and_early_book_history",
+      "observation_method": "initial_window",
+      "delay_days": 0.042,
+      "listed_end_buffer_days": 5.792
+    },
+    "aec-cbb-maine-bostu-2025-12-10": {
+      "category": "sports",
+      "event": "q:maine vs. boston:2025-12-11",
+      "p": 0.5,
+      "ask": 0.5,
+      "bid": 0.5,
+      "y": 1,
+      "t": 1764979200,
+      "end": 1765479600.0,
+      "source": "us_settlement_and_early_book_history",
+      "observation_method": "initial_window",
+      "delay_days": 0.042,
+      "listed_end_buffer_days": 5.792
+    },
+    "aec-cbb-del-geows-2025-12-10": {
+      "category": "sports",
+      "event": "q:delaware vs. george washington:2025-12-11",
+      "p": 0.5,
+      "ask": 0.5,
+      "bid": 0.5,
+      "y": 1,
+      "t": 1764979200,
+      "end": 1765479600.0,
+      "source": "us_settlement_and_early_book_history",
+      "observation_method": "initial_window",
+      "delay_days": 0.042,
+      "listed_end_buffer_days": 5.792
+    },
+    "aec-cbb-miaoh-ncashe-2025-12-10": {
+      "category": "sports",
+      "event": "q:miami (oh) vs. unc asheville:2025-12-11",
+      "p": 0.5,
+      "ask": 0.5,
+      "bid": 0.5,
+      "y": 1,
+      "t": 1764979200,
+      "end": 1765494000.0,
+      "source": "us_settlement_and_early_book_history",
+      "observation_method": "initial_window",
+      "delay_days": 0.042,
+      "listed_end_buffer_days": 5.958
+    },
+    "aec-cbb-bryant-iona-2025-12-10": {
+      "category": "sports",
+      "event": "q:bryant vs. iona:2025-12-11",
+      "p": 0.5,
+      "ask": 0.5,
+      "bid": 0.5,
+      "y": 0,
+      "t": 1764979200,
+      "end": 1765479600.0,
+      "source": "us_settlement_and_early_book_history",
+      "observation_method": "initial_window",
+      "delay_days": 0.042,
+      "listed_end_buffer_days": 5.792
+    },
+    "aec-cbb-nmx-vcu-2025-12-10": {
+      "category": "sports",
+      "event": "q:new mexico vs. vcu:2025-12-11",
+      "p": 0.5,
+      "ask": 0.5,
+      "bid": 0.5,
+      "y": 1,
+      "t": 1764979200,
+      "end": 1765479600.0,
+      "source": "us_settlement_and_early_book_history",
+      "observation_method": "initial_window",
+      "delay_days": 0.042,
+      "listed_end_buffer_days": 5.792
+    },
+    "aec-cbb-minnst-pur-2025-12-10": {
+      "category": "sports",
+      "event": "q:minnesota vs. purdue:2025-12-11",
+      "p": 0.5,
+      "ask": 0.5,
+      "bid": 0.5,
+      "y": 0,
+      "t": 1764979200,
+      "end": 1765479600.0,
+      "source": "us_settlement_and_early_book_history",
+      "observation_method": "initial_window",
+      "delay_days": 0.042,
+      "listed_end_buffer_days": 5.792
+    },
+    "aec-cbb-ekent-eill-2025-12-10": {
+      "category": "sports",
+      "event": "q:eastern kentucky vs. eastern illinois:2025-12-11",
+      "p": 0.5,
+      "ask": 0.5,
+      "bid": 0.5,
+      "y": 1,
+      "t": 1764979200,
+      "end": 1765483200.0,
+      "source": "us_settlement_and_early_book_history",
+      "observation_method": "initial_window",
+      "delay_days": 0.042,
+      "listed_end_buffer_days": 5.833
+    },
+    "aec-cbb-emich-ipfw-2025-12-10": {
+      "category": "sports",
+      "event": "q:eastern michigan vs. purdue fort wayne:2025-12-11",
+      "p": 0.5,
+      "ask": 0.5,
+      "bid": 0.5,
+      "y": 0,
+      "t": 1764979200,
+      "end": 1765483200.0,
+      "source": "us_settlement_and_early_book_history",
+      "observation_method": "initial_window",
+      "delay_days": 0.042,
+      "listed_end_buffer_days": 5.833
+    },
+    "aec-cbb-lamar-sdst-2025-12-10": {
+      "category": "sports",
+      "event": "q:lamar vs. san diego state:2025-12-11",
+      "p": 0.5,
+      "ask": 0.5,
+      "bid": 0.5,
+      "y": 0,
+      "t": 1764979200,
+      "end": 1765490400.0,
+      "source": "us_settlement_and_early_book_history",
+      "observation_method": "initial_window",
+      "delay_days": 0.042,
+      "listed_end_buffer_days": 5.917
     }
   },
   "v31_queue": [
-    {
-      "slug": "aec-cbb-tmrt-sill-2025-12-10",
-      "category": "sports",
-      "event": "q:ut martin vs. southern illinois:2025-12-11",
-      "startDate": "2025-12-05T23:00:11Z",
-      "endDate": "2025-12-11T20:00:00Z",
-      "question": "UT Martin vs. Southern Illinois",
-      "attempts": 0
-    },
-    {
-      "slug": "aec-cbb-merri-prnce-2025-12-10",
-      "category": "sports",
-      "event": "q:merrimack college vs. princeton:2025-12-11",
-      "startDate": "2025-12-05T23:00:11Z",
-      "endDate": "2025-12-11T22:00:00Z",
-      "question": "Merrimack College vs. Princeton",
-      "attempts": 0
-    },
-    {
-      "slug": "aec-cbb-fairdk-fordm-2025-12-10",
-      "category": "sports",
-      "event": "q:fairleigh dickinson vs. fordham:2025-12-11",
-      "startDate": "2025-12-05T23:00:11Z",
-      "endDate": "2025-12-11T19:00:00Z",
-      "question": "Fairleigh Dickinson vs. Fordham",
-      "attempts": 0
-    },
-    {
-      "slug": "aec-cbb-maine-bostu-2025-12-10",
-      "category": "sports",
-      "event": "q:maine vs. boston:2025-12-11",
-      "startDate": "2025-12-05T23:00:11Z",
-      "endDate": "2025-12-11T19:00:00Z",
-      "question": "Maine vs. Boston",
-      "attempts": 0
-    },
-    {
-      "slug": "aec-cbb-del-geows-2025-12-10",
-      "category": "sports",
-      "event": "q:delaware vs. george washington:2025-12-11",
-      "startDate": "2025-12-05T23:00:11Z",
-      "endDate": "2025-12-11T19:00:00Z",
-      "question": "Delaware vs. George Washington",
-      "attempts": 0
-    },
-    {
-      "slug": "aec-cbb-miaoh-ncashe-2025-12-10",
-      "category": "sports",
-      "event": "q:miami (oh) vs. unc asheville:2025-12-11",
-      "startDate": "2025-12-05T23:00:11Z",
-      "endDate": "2025-12-11T23:00:00Z",
-      "question": "Miami (OH) vs. UNC Asheville",
-      "attempts": 0
-    },
-    {
-      "slug": "aec-cbb-bryant-iona-2025-12-10",
-      "category": "sports",
-      "event": "q:bryant vs. iona:2025-12-11",
-      "startDate": "2025-12-05T23:00:11Z",
-      "endDate": "2025-12-11T19:00:00Z",
-      "question": "Bryant vs. Iona",
-      "attempts": 0
-    },
-    {
-      "slug": "aec-cbb-nmx-vcu-2025-12-10",
-      "category": "sports",
-      "event": "q:new mexico vs. vcu:2025-12-11",
-      "startDate": "2025-12-05T23:00:11Z",
-      "endDate": "2025-12-11T19:00:00Z",
-      "question": "New Mexico vs. VCU",
-      "attempts": 0
-    },
-    {
-      "slug": "aec-cbb-minnst-pur-2025-12-10",
-      "category": "sports",
-      "event": "q:minnesota vs. purdue:2025-12-11",
-      "startDate": "2025-12-05T23:00:11Z",
-      "endDate": "2025-12-11T19:00:00Z",
-      "question": "Minnesota vs. Purdue",
-      "attempts": 0
-    },
-    {
-      "slug": "aec-cbb-ekent-eill-2025-12-10",
-      "category": "sports",
-      "event": "q:eastern kentucky vs. eastern illinois:2025-12-11",
-      "startDate": "2025-12-05T23:00:11Z",
-      "endDate": "2025-12-11T20:00:00Z",
-      "question": "Eastern Kentucky vs. Eastern Illinois",
-      "attempts": 0
-    },
-    {
-      "slug": "aec-cbb-emich-ipfw-2025-12-10",
-      "category": "sports",
-      "event": "q:eastern michigan vs. purdue fort wayne:2025-12-11",
-      "startDate": "2025-12-05T23:00:12Z",
-      "endDate": "2025-12-11T20:00:00Z",
-      "question": "Eastern Michigan vs. Purdue Fort Wayne",
-      "attempts": 0
-    },
-    {
-      "slug": "aec-cbb-lamar-sdst-2025-12-10",
-      "category": "sports",
-      "event": "q:lamar vs. san diego state:2025-12-11",
-      "startDate": "2025-12-05T23:00:12Z",
-      "endDate": "2025-12-11T22:00:00Z",
-      "question": "Lamar vs. San Diego State",
-      "attempts": 0
-    },
     {
       "slug": "aec-cbb-duq-boise-2025-12-10",
       "category": "sports",
