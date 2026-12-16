@@ -223,6 +223,13 @@
       "last_ask": 0.4,
       "last_bid": 0.39,
       "stat_edge_active": false
+    },
+    "tec-nfl-coty-2027-02-11-w-todmon": {
+      "anchor": 0.37,
+      "last_seen": 1797445169.1102061,
+      "last_ask": 0.37,
+      "last_bid": 0.36,
+      "stat_edge_active": false
     }
   },
   "seen_slugs": [
@@ -785,7 +792,7 @@
     "usgcc-aliens-12-31-2026"
   ],
   "initialized": true,
-  "last_digest": 1797406287.0316086,
+  "last_digest": 1797445171.0016918,
   "training_samples": {
     "tec-mls-winner-2026-11-07-rsl": {
       "category": "sports",
@@ -2336,7 +2343,7 @@
       "settled_at": 0
     }
   },
-  "upgrade_cursor": 76,
+  "upgrade_cursor": 77,
   "upgrade_price_history": {
     "ipcc-2026ipos-stripe": [
       {
@@ -3179,14 +3186,9 @@
     ],
     "tec-nfl-coty-2027-02-11-w-todmon": [
       {
-        "t": 1795647724.3136032,
-        "ask": 0.28,
-        "bid": 0.27
-      },
-      {
-        "t": 1795668981.4049284,
-        "ask": 0.28,
-        "bid": 0.27
+        "t": 1797445166.708556,
+        "ask": 0.37,
+        "bid": 0.36
       }
     ],
     "tec-nfl-coty-2027-02-11-w-liacoe": [
@@ -7271,11 +7273,16 @@
           "day": 20783,
           "bid": 0.27,
           "ask": 0.28
+        },
+        {
+          "day": 20803,
+          "bid": 0.36,
+          "ask": 0.37
         }
       ],
-      "last_seen": 1795668981.4049284,
-      "last_bid": 0.27,
-      "last_ask": 0.28
+      "last_seen": 1797445166.708556,
+      "last_bid": 0.36,
+      "last_ask": 0.37
     },
     "tec-nfl-coty-2027-02-11-w-liacoe": {
       "first_seen": 1795704480.5712943,
@@ -13834,117 +13841,177 @@
       "observation_method": "initial_window",
       "delay_days": 0.042,
       "listed_end_buffer_days": 3.958
+    },
+    "aec-nhl-min-wpg-2025-12-27": {
+      "category": "sports",
+      "event": "q:min wild vs. wpg jets:2025-12-29",
+      "p": 0.5005,
+      "ask": 0.51,
+      "bid": 0.491,
+      "y": 1,
+      "t": 1766620800,
+      "end": 1766966400.0,
+      "source": "us_settlement_and_early_book_history",
+      "observation_method": "initial_window",
+      "delay_days": 0.0,
+      "listed_end_buffer_days": 4.0
+    },
+    "aec-nba-pho-no-2025-12-27": {
+      "category": "sports",
+      "event": "q:phoenix vs. new orleans:2025-12-29",
+      "p": 0.625,
+      "ask": 0.639,
+      "bid": 0.611,
+      "y": 1,
+      "t": 1766707200,
+      "end": 1766966400.0,
+      "source": "us_settlement_and_early_book_history",
+      "observation_method": "initial_window",
+      "delay_days": 1.0,
+      "listed_end_buffer_days": 3.0
+    },
+    "aec-nhl-was-nj-2025-12-27": {
+      "category": "sports",
+      "event": "q:was capitals vs. nj devils:2025-12-29",
+      "p": 0.469,
+      "ask": 0.478,
+      "bid": 0.46,
+      "y": 1,
+      "t": 1766620800,
+      "end": 1766966400.0,
+      "source": "us_settlement_and_early_book_history",
+      "observation_method": "initial_window",
+      "delay_days": 0.0,
+      "listed_end_buffer_days": 4.0
+    },
+    "aec-nhl-det-car-2025-12-27": {
+      "category": "sports",
+      "event": "q:det red wings vs. car hurricanes:2025-12-29",
+      "p": 0.3505,
+      "ask": 0.36,
+      "bid": 0.341,
+      "y": 0,
+      "t": 1766620800,
+      "end": 1766966400.0,
+      "source": "us_settlement_and_early_book_history",
+      "observation_method": "initial_window",
+      "delay_days": 0.0,
+      "listed_end_buffer_days": 4.0
+    },
+    "aec-nhl-bos-buf-2025-12-27": {
+      "category": "sports",
+      "event": "q:bos bruins vs. buf sabres:2025-12-29",
+      "p": 0.43,
+      "ask": 0.439,
+      "bid": 0.421,
+      "y": 0,
+      "t": 1766620800,
+      "end": 1766966400.0,
+      "source": "us_settlement_and_early_book_history",
+      "observation_method": "initial_window",
+      "delay_days": 0.0,
+      "listed_end_buffer_days": 4.0
+    },
+    "aec-nba-den-orl-2025-12-27": {
+      "category": "sports",
+      "event": "q:denver vs. orlando:2025-12-29",
+      "p": 0.62,
+      "ask": 0.639,
+      "bid": 0.601,
+      "y": 0,
+      "t": 1766707200,
+      "end": 1766966400.0,
+      "source": "us_settlement_and_early_book_history",
+      "observation_method": "initial_window",
+      "delay_days": 1.0,
+      "listed_end_buffer_days": 3.0
+    },
+    "aec-nhl-ott-tor-2025-12-27": {
+      "category": "sports",
+      "event": "q:ott senators vs. tor maple leafs:2025-12-29",
+      "p": 0.5005,
+      "ask": 0.51,
+      "bid": 0.491,
+      "y": 0,
+      "t": 1766620800,
+      "end": 1766966400.0,
+      "source": "us_settlement_and_early_book_history",
+      "observation_method": "initial_window",
+      "delay_days": 0.0,
+      "listed_end_buffer_days": 4.0
+    },
+    "aec-nhl-tb-fla-2025-12-27": {
+      "category": "sports",
+      "event": "q:tb lightning vs. fla panthers:2025-12-29",
+      "p": 0.4805,
+      "ask": 0.489,
+      "bid": 0.472,
+      "y": 1,
+      "t": 1766620800,
+      "end": 1766966400.0,
+      "source": "us_settlement_and_early_book_history",
+      "observation_method": "initial_window",
+      "delay_days": 0.0,
+      "listed_end_buffer_days": 4.0
+    },
+    "aec-nba-bkn-min-2025-12-27": {
+      "category": "sports",
+      "event": "q:brooklyn vs. minnesota:2025-12-29",
+      "p": 0.2,
+      "ask": 0.219,
+      "bid": 0.181,
+      "y": 1,
+      "t": 1766707200,
+      "end": 1766970000.0,
+      "source": "us_settlement_and_early_book_history",
+      "observation_method": "initial_window",
+      "delay_days": 0.958,
+      "listed_end_buffer_days": 3.042
+    },
+    "aec-nba-cle-hou-2025-12-27": {
+      "category": "sports",
+      "event": "q:cleveland vs. houston:2025-12-29",
+      "p": 0.37,
+      "ask": 0.389,
+      "bid": 0.351,
+      "y": 0,
+      "t": 1766707200,
+      "end": 1766970000.0,
+      "source": "us_settlement_and_early_book_history",
+      "observation_method": "initial_window",
+      "delay_days": 0.958,
+      "listed_end_buffer_days": 3.042
+    },
+    "aec-nhl-chi-dal-2025-12-27": {
+      "category": "sports",
+      "event": "q:chi blackhawks vs. dal stars:2025-12-29",
+      "p": 0.2455,
+      "ask": 0.25,
+      "bid": 0.241,
+      "y": 1,
+      "t": 1766707200,
+      "end": 1766970000.0,
+      "source": "us_settlement_and_early_book_history",
+      "observation_method": "initial_window",
+      "delay_days": 0.958,
+      "listed_end_buffer_days": 3.042
+    },
+    "aec-nba-uta-sa-2025-12-27": {
+      "category": "sports",
+      "event": "q:utah vs. san antonio:2025-12-29",
+      "p": 0.13,
+      "ask": 0.149,
+      "bid": 0.111,
+      "y": 1,
+      "t": 1766707200,
+      "end": 1766970000.0,
+      "source": "us_settlement_and_early_book_history",
+      "observation_method": "initial_window",
+      "delay_days": 0.958,
+      "listed_end_buffer_days": 3.042
     }
   },
   "v31_queue": [
-    {
-      "slug": "aec-nhl-min-wpg-2025-12-27",
-      "category": "sports",
-      "event": "q:min wild vs. wpg jets:2025-12-29",
-      "startDate": "2025-12-25T00:00:01Z",
-      "endDate": "2025-12-29T00:00:00Z",
-      "question": "MIN Wild vs. WPG Jets",
-      "attempts": 0
-    },
-    {
-      "slug": "aec-nba-pho-no-2025-12-27",
-      "category": "sports",
-      "event": "q:phoenix vs. new orleans:2025-12-29",
-      "startDate": "2025-12-25T00:00:01Z",
-      "endDate": "2025-12-29T00:00:00Z",
-      "question": "Phoenix vs. New Orleans",
-      "attempts": 0
-    },
-    {
-      "slug": "aec-nhl-was-nj-2025-12-27",
-      "category": "sports",
-      "event": "q:was capitals vs. nj devils:2025-12-29",
-      "startDate": "2025-12-25T00:00:01Z",
-      "endDate": "2025-12-29T00:00:00Z",
-      "question": "WAS Capitals vs. NJ Devils",
-      "attempts": 0
-    },
-    {
-      "slug": "aec-nhl-det-car-2025-12-27",
-      "category": "sports",
-      "event": "q:det red wings vs. car hurricanes:2025-12-29",
-      "startDate": "2025-12-25T00:00:01Z",
-      "endDate": "2025-12-29T00:00:00Z",
-      "question": "DET Red Wings vs. CAR Hurricanes",
-      "attempts": 0
-    },
-    {
-      "slug": "aec-nhl-bos-buf-2025-12-27",
-      "category": "sports",
-      "event": "q:bos bruins vs. buf sabres:2025-12-29",
-      "startDate": "2025-12-25T00:00:01Z",
-      "endDate": "2025-12-29T00:00:00Z",
-      "question": "BOS Bruins vs. BUF Sabres",
-      "attempts": 0
-    },
-    {
-      "slug": "aec-nba-den-orl-2025-12-27",
-      "category": "sports",
-      "event": "q:denver vs. orlando:2025-12-29",
-      "startDate": "2025-12-25T00:00:01Z",
-      "endDate": "2025-12-29T00:00:00Z",
-      "question": "Denver vs. Orlando",
-      "attempts": 0
-    },
-    {
-      "slug": "aec-nhl-ott-tor-2025-12-27",
-      "category": "sports",
-      "event": "q:ott senators vs. tor maple leafs:2025-12-29",
-      "startDate": "2025-12-25T00:00:01Z",
-      "endDate": "2025-12-29T00:00:00Z",
-      "question": "OTT Senators vs. TOR Maple Leafs",
-      "attempts": 0
-    },
-    {
-      "slug": "aec-nhl-tb-fla-2025-12-27",
-      "category": "sports",
-      "event": "q:tb lightning vs. fla panthers:2025-12-29",
-      "startDate": "2025-12-25T00:00:01Z",
-      "endDate": "2025-12-29T00:00:00Z",
-      "question": "TB Lightning vs. FLA Panthers",
-      "attempts": 0
-    },
-    {
-      "slug": "aec-nba-bkn-min-2025-12-27",
-      "category": "sports",
-      "event": "q:brooklyn vs. minnesota:2025-12-29",
-      "startDate": "2025-12-25T01:00:02Z",
-      "endDate": "2025-12-29T01:00:00Z",
-      "question": "Brooklyn vs. Minnesota",
-      "attempts": 0
-    },
-    {
-      "slug": "aec-nba-cle-hou-2025-12-27",
-      "category": "sports",
-      "event": "q:cleveland vs. houston:2025-12-29",
-      "startDate": "2025-12-25T01:00:02Z",
-      "endDate": "2025-12-29T01:00:00Z",
-      "question": "Cleveland vs. Houston",
-      "attempts": 0
-    },
-    {
-      "slug": "aec-nhl-chi-dal-2025-12-27",
-      "category": "sports",
-      "event": "q:chi blackhawks vs. dal stars:2025-12-29",
-      "startDate": "2025-12-25T01:00:02Z",
-      "endDate": "2025-12-29T01:00:00Z",
-      "question": "CHI Blackhawks vs. DAL Stars",
-      "attempts": 0
-    },
-    {
-      "slug": "aec-nba-uta-sa-2025-12-27",
-      "category": "sports",
-      "event": "q:utah vs. san antonio:2025-12-29",
-      "startDate": "2025-12-25T01:00:02Z",
-      "endDate": "2025-12-29T01:00:00Z",
-      "question": "Utah vs. San Antonio",
-      "attempts": 0
-    },
     {
       "slug": "aec-nba-ny-atl-2025-12-27",
       "category": "sports",
