@@ -21,30 +21,9 @@
       "last_bid": 0.01,
       "stat_edge_active": false
     },
-    "ipcc-2026ipos-remote": {
-      "anchor": 0.02,
-      "last_seen": 1796890191.362508,
-      "last_ask": 0.02,
-      "last_bid": 0.01,
-      "stat_edge_active": false
-    },
-    "ipcc-2026ipos-openai": {
-      "anchor": 0.02,
-      "last_seen": 1796890192.1680665,
-      "last_ask": 0.02,
-      "last_bid": 0.01,
-      "stat_edge_active": false
-    },
     "ipcc-2026ipos-mistral-ai": {
       "anchor": 0.02,
       "last_seen": 1796952792.9416883,
-      "last_ask": 0.02,
-      "last_bid": 0.01,
-      "stat_edge_active": false
-    },
-    "ipcc-2026ipos-ledger": {
-      "anchor": 0.03,
-      "last_seen": 1796890192.8189886,
       "last_ask": 0.02,
       "last_bid": 0.01,
       "stat_edge_active": false
@@ -63,39 +42,11 @@
       "last_bid": 0.01,
       "stat_edge_active": false
     },
-    "ipcc-openai-2026-12-31": {
-      "anchor": 0.03,
-      "last_seen": 1796890189.7340024,
-      "last_ask": 0.02,
-      "last_bid": 0.01,
-      "stat_edge_active": false
-    },
-    "ipcc-2026ipos-vanta": {
-      "anchor": 0.03,
-      "last_seen": 1796890189.987093,
-      "last_ask": 0.02,
-      "last_bid": 0.01,
-      "stat_edge_active": false
-    },
     "ipcc-2026ipos-celonis": {
       "anchor": 0.02,
       "last_seen": 1796952794.986937,
       "last_ask": 0.02,
       "last_bid": 0.01,
-      "stat_edge_active": false
-    },
-    "tec-nfl-mvp-2027-02-11-w-josall": {
-      "anchor": 0.04,
-      "last_seen": 1796890190.4263275,
-      "last_ask": 0.04,
-      "last_bid": 0.03,
-      "stat_edge_active": false
-    },
-    "tec-nfl-mvp-2027-02-11-w-joebur": {
-      "anchor": 0.17,
-      "last_seen": 1796890191.208582,
-      "last_ask": 0.17,
-      "last_bid": 0.16,
       "stat_edge_active": false
     },
     "tec-nfl-mvp-2027-02-11-w-jaxsmi": {
@@ -229,6 +180,20 @@
       "last_seen": 1797488338.0484862,
       "last_ask": 0.04,
       "last_bid": 0.03,
+      "stat_edge_active": false
+    },
+    "tec-nfl-coty-2027-02-11-w-joebra": {
+      "anchor": 0.02,
+      "last_seen": 1797514287.3316214,
+      "last_ask": 0.02,
+      "last_bid": 0.01,
+      "stat_edge_active": false
+    },
+    "tec-nfl-coty-2027-02-11-w-benjoh": {
+      "anchor": 0.06,
+      "last_seen": 1797514289.4880917,
+      "last_ask": 0.06,
+      "last_bid": 0.05,
       "stat_edge_active": false
     }
   },
@@ -792,7 +757,7 @@
     "usgcc-aliens-12-31-2026"
   ],
   "initialized": true,
-  "last_digest": 1797466985.5663145,
+  "last_digest": 1797514290.929138,
   "training_samples": {
     "tec-mls-winner-2026-11-07-rsl": {
       "category": "sports",
@@ -2343,7 +2308,7 @@
       "settled_at": 0
     }
   },
-  "upgrade_cursor": 79,
+  "upgrade_cursor": 80,
   "upgrade_price_history": {
     "ipcc-2026ipos-stripe": [
       {
@@ -3233,7 +3198,7 @@
     ],
     "tec-nfl-coty-2027-02-11-w-joebra": [
       {
-        "t": 1795735369.2529879,
+        "t": 1797514286.940517,
         "ask": 0.02,
         "bid": 0.01
       }
@@ -3247,14 +3212,9 @@
     ],
     "tec-nfl-coty-2027-02-11-w-benjoh": [
       {
-        "t": 1795756413.1563802,
-        "ask": 0.07,
-        "bid": 0.06
-      },
-      {
-        "t": 1795792265.6711106,
-        "ask": 0.07,
-        "bid": 0.06
+        "t": 1797514286.940517,
+        "ask": 0.06,
+        "bid": 0.05
       }
     ],
     "tec-nfl-coty-2027-02-11-w-andrei": [
@@ -7410,9 +7370,14 @@
           "day": 20783,
           "bid": 0.01,
           "ask": 0.02
+        },
+        {
+          "day": 20804,
+          "bid": 0.01,
+          "ask": 0.02
         }
       ],
-      "last_seen": 1795735369.2529879,
+      "last_seen": 1797514286.940517,
       "last_bid": 0.01,
       "last_ask": 0.02
     },
@@ -7446,11 +7411,16 @@
           "day": 20784,
           "bid": 0.06,
           "ask": 0.07
+        },
+        {
+          "day": 20804,
+          "bid": 0.05,
+          "ask": 0.06
         }
       ],
-      "last_seen": 1795792265.6711106,
-      "last_bid": 0.06,
-      "last_ask": 0.07
+      "last_seen": 1797514286.940517,
+      "last_bid": 0.05,
+      "last_ask": 0.06
     },
     "tec-nfl-coty-2027-02-11-w-andrei": {
       "first_seen": 1795792265.6711106,
@@ -14271,117 +14241,121 @@
       "observation_method": "initial_window",
       "delay_days": 1.271,
       "listed_end_buffer_days": 4.854
+    },
+    "aec-cfb-ala-ind-2026-01-01": {
+      "category": "sports",
+      "event": "q:alabama vs. indiana:2026-01-02",
+      "p": 0.3105,
+      "ask": 0.319,
+      "bid": 0.302,
+      "y": 0,
+      "t": 1766793600,
+      "end": 1767387600.0,
+      "source": "us_settlement_and_early_book_history",
+      "observation_method": "initial_window",
+      "delay_days": 0.271,
+      "listed_end_buffer_days": 6.875
+    },
+    "aec-cfb-gas-applst-2025-12-29": {
+      "category": "sports",
+      "event": "q:georgia southern vs. appalachian state:2025-12-30",
+      "p": 0.731,
+      "ask": 0.742,
+      "bid": 0.72,
+      "y": 1,
+      "t": 1766793600,
+      "end": 1767121200.0,
+      "source": "us_settlement_and_early_book_history",
+      "observation_method": "initial_window",
+      "delay_days": 0.271,
+      "listed_end_buffer_days": 3.792
+    },
+    "aec-cfb-miss-ga-2026-01-01": {
+      "category": "sports",
+      "event": "q:ole miss vs. georgia:2026-01-03",
+      "p": 0.3115,
+      "ask": 0.319,
+      "bid": 0.304,
+      "y": 1,
+      "t": 1766793600,
+      "end": 1767402000.0,
+      "source": "us_settlement_and_early_book_history",
+      "observation_method": "initial_window",
+      "delay_days": 0.271,
+      "listed_end_buffer_days": 7.042
+    },
+    "aec-cfb-coast-loutch-2025-12-30": {
+      "category": "sports",
+      "event": "q:coastal carolina vs. louisiana tech:2025-12-31",
+      "p": 0.2565,
+      "ask": 0.267,
+      "bid": 0.246,
+      "y": 0,
+      "t": 1766793600,
+      "end": 1767207600.0,
+      "source": "us_settlement_and_early_book_history",
+      "observation_method": "initial_window",
+      "delay_days": 0.271,
+      "listed_end_buffer_days": 4.792
+    },
+    "aec-cfb-tenn-ill-2025-12-30": {
+      "category": "sports",
+      "event": "q:tennessee vs. illinois:2025-12-31",
+      "p": 0.563,
+      "ask": 0.568,
+      "bid": 0.558,
+      "y": 0,
+      "t": 1766793600,
+      "end": 1767220200.0,
+      "source": "us_settlement_and_early_book_history",
+      "observation_method": "initial_window",
+      "delay_days": 0.271,
+      "listed_end_buffer_days": 4.938
+    },
+    "aec-cfb-mich-tx-2025-12-31": {
+      "category": "sports",
+      "event": "q:michigan vs. texas:2026-01-01",
+      "p": 0.2465,
+      "ask": 0.256,
+      "bid": 0.237,
+      "y": 0,
+      "t": 1766793600,
+      "end": 1767297600.0,
+      "source": "us_settlement_and_early_book_history",
+      "observation_method": "initial_window",
+      "delay_days": 0.271,
+      "listed_end_buffer_days": 5.833
+    },
+    "aec-cfb-iowa-vand-2025-12-31": {
+      "category": "sports",
+      "event": "q:iowa vs. vanderbilt:2026-01-01",
+      "p": 0.353,
+      "ask": 0.356,
+      "bid": 0.35,
+      "y": 1,
+      "t": 1766793600,
+      "end": 1767286800.0,
+      "source": "us_settlement_and_early_book_history",
+      "observation_method": "initial_window",
+      "delay_days": 0.271,
+      "listed_end_buffer_days": 5.708
+    },
+    "aec-cfb-usc-tcu-2025-12-30": {
+      "category": "sports",
+      "event": "q:usc vs. tcu:2026-01-01",
+      "p": 0.687,
+      "ask": 0.697,
+      "bid": 0.677,
+      "y": 0,
+      "t": 1766793600,
+      "end": 1767232800.0,
+      "source": "us_settlement_and_early_book_history",
+      "observation_method": "initial_window",
+      "delay_days": 0.271,
+      "listed_end_buffer_days": 5.083
     }
   },
   "v31_queue": [
-    {
-      "slug": "aec-cfb-ala-ind-2026-01-01",
-      "category": "sports",
-      "event": "q:alabama vs. indiana:2026-01-02",
-      "startDate": "2025-12-26T17:30:00Z",
-      "endDate": "2026-01-02T21:00:00Z",
-      "question": "Alabama vs. Indiana",
-      "attempts": 0
-    },
-    {
-      "slug": "aec-cfb-gas-applst-2025-12-29",
-      "category": "sports",
-      "event": "q:georgia southern vs. appalachian state:2025-12-30",
-      "startDate": "2025-12-26T17:29:59Z",
-      "endDate": "2025-12-30T19:00:00Z",
-      "question": "Georgia Southern vs. Appalachian State",
-      "attempts": 0
-    },
-    {
-      "slug": "aec-cfb-miss-ga-2026-01-01",
-      "category": "sports",
-      "event": "q:ole miss vs. georgia:2026-01-03",
-      "startDate": "2025-12-26T17:30:00Z",
-      "endDate": "2026-01-03T01:00:00Z",
-      "question": "Ole Miss vs. Georgia",
-      "attempts": 0
-    },
-    {
-      "slug": "aec-cfb-coast-loutch-2025-12-30",
-      "category": "sports",
-      "event": "q:coastal carolina vs. louisiana tech:2025-12-31",
-      "startDate": "2025-12-26T17:29:59Z",
-      "endDate": "2025-12-31T19:00:00Z",
-      "question": "Coastal Carolina vs. Louisiana Tech",
-      "attempts": 0
-    },
-    {
-      "slug": "aec-cfb-tenn-ill-2025-12-30",
-      "category": "sports",
-      "event": "q:tennessee vs. illinois:2025-12-31",
-      "startDate": "2025-12-26T17:29:59Z",
-      "endDate": "2025-12-31T22:30:00Z",
-      "question": "Tennessee vs. Illinois",
-      "attempts": 0
-    },
-    {
-      "slug": "aec-cfb-mich-tx-2025-12-31",
-      "category": "sports",
-      "event": "q:michigan vs. texas:2026-01-01",
-      "startDate": "2025-12-26T17:29:59Z",
-      "endDate": "2026-01-01T20:00:00Z",
-      "question": "Michigan vs. Texas",
-      "attempts": 0
-    },
-    {
-      "slug": "aec-cfb-vir-missr-2025-12-27",
-      "category": "sports",
-      "event": "q:virginia vs. missouri:2025-12-29",
-      "startDate": "2025-12-26T17:29:59Z",
-      "endDate": "2025-12-29T00:30:00Z",
-      "question": "Virginia vs. Missouri",
-      "attempts": 0
-    },
-    {
-      "slug": "aec-cfb-cmich-nw-2025-12-26",
-      "category": "sports",
-      "event": "q:central michigan vs. northwestern:2025-12-27",
-      "startDate": "2025-12-26T17:29:59Z",
-      "endDate": "2025-12-27T13:00:00Z",
-      "question": "Central Michigan vs. Northwestern",
-      "attempts": 0
-    },
-    {
-      "slug": "aec-cfb-iowa-vand-2025-12-31",
-      "category": "sports",
-      "event": "q:iowa vs. vanderbilt:2026-01-01",
-      "startDate": "2025-12-26T17:29:59Z",
-      "endDate": "2026-01-01T17:00:00Z",
-      "question": "Iowa vs. Vanderbilt",
-      "attempts": 0
-    },
-    {
-      "slug": "aec-cfb-gtech-byu-2025-12-27",
-      "category": "sports",
-      "event": "q:georgia tech vs. byu:2025-12-28",
-      "startDate": "2025-12-26T17:29:59Z",
-      "endDate": "2025-12-28T20:30:00Z",
-      "question": "Georgia Tech vs. BYU",
-      "attempts": 0
-    },
-    {
-      "slug": "aec-cfb-usc-tcu-2025-12-30",
-      "category": "sports",
-      "event": "q:usc vs. tcu:2026-01-01",
-      "startDate": "2025-12-26T17:29:59Z",
-      "endDate": "2026-01-01T02:00:00Z",
-      "question": "USC vs. TCU",
-      "attempts": 0
-    },
-    {
-      "slug": "aec-cfb-miaoh-frest-2025-12-27",
-      "category": "sports",
-      "event": "q:miami (oh) vs. fresno state:2025-12-28",
-      "startDate": "2025-12-26T17:29:59Z",
-      "endDate": "2025-12-28T21:30:00Z",
-      "question": "Miami (OH) vs. Fresno State",
-      "attempts": 0
-    },
     {
       "slug": "aec-cfb-ore-txtech-2026-01-01",
       "category": "sports",
@@ -16451,6 +16425,906 @@
       "endDate": "2025-12-14T21:00:00Z",
       "question": "UC Davis vs. Oregon",
       "attempts": 0
+    },
+    {
+      "slug": "aec-cbb-stmry-loymry-2025-12-28",
+      "category": "sports",
+      "event": "q:saint mary's vs. loyola marymount:2025-12-30",
+      "startDate": "2025-12-27T00:00:05Z",
+      "endDate": "2025-12-30T00:00:00Z",
+      "question": "Saint Mary's vs. Loyola Marymount",
+      "attempts": 0
+    },
+    {
+      "slug": "aec-cfb-arz-smu-2026-01-02",
+      "category": "sports",
+      "event": "q:arizona vs. smu:2026-01-04",
+      "startDate": "2025-12-27T01:00:00Z",
+      "endDate": "2026-01-04T01:00:00Z",
+      "question": "Arizona vs. SMU",
+      "attempts": 0
+    },
+    {
+      "slug": "aec-cfb-wake-mspst-2026-01-02",
+      "category": "sports",
+      "event": "q:wake forest vs. mississippi state:2026-01-04",
+      "startDate": "2025-12-27T01:00:00Z",
+      "endDate": "2026-01-04T01:00:00Z",
+      "question": "Wake Forest vs. Mississippi State",
+      "attempts": 0
+    },
+    {
+      "slug": "aec-nba-gs-bkn-2025-12-29",
+      "category": "sports",
+      "event": "q:golden state vs. brooklyn:2025-12-31",
+      "startDate": "2025-12-27T01:00:01Z",
+      "endDate": "2025-12-31T00:30:00Z",
+      "question": "Golden State vs. Brooklyn",
+      "attempts": 0
+    },
+    {
+      "slug": "aec-nhl-edm-wpg-2025-12-29",
+      "category": "sports",
+      "event": "q:edm oilers vs. wpg jets:2025-12-31",
+      "startDate": "2025-12-27T01:00:01Z",
+      "endDate": "2025-12-31T00:30:00Z",
+      "question": "EDM Oilers vs. WPG Jets",
+      "attempts": 0
+    },
+    {
+      "slug": "aec-nba-den-mia-2025-12-29",
+      "category": "sports",
+      "event": "q:denver vs. miami:2025-12-31",
+      "startDate": "2025-12-27T01:00:01Z",
+      "endDate": "2025-12-31T00:30:00Z",
+      "question": "Denver vs. Miami",
+      "attempts": 0
+    },
+    {
+      "slug": "aec-nhl-buf-stl-2025-12-29",
+      "category": "sports",
+      "event": "q:buf sabres vs. stl blues:2025-12-31",
+      "startDate": "2025-12-27T01:00:01Z",
+      "endDate": "2025-12-31T01:00:00Z",
+      "question": "BUF Sabres vs. STL Blues",
+      "attempts": 0
+    },
+    {
+      "slug": "aec-nba-orl-tor-2025-12-29",
+      "category": "sports",
+      "event": "q:orlando vs. toronto:2025-12-31",
+      "startDate": "2025-12-27T01:00:01Z",
+      "endDate": "2025-12-31T00:30:00Z",
+      "question": "Orlando vs. Toronto",
+      "attempts": 0
+    },
+    {
+      "slug": "aec-nba-min-chi-2025-12-29",
+      "category": "sports",
+      "event": "q:minnesota vs. chicago:2025-12-31",
+      "startDate": "2025-12-27T01:00:01Z",
+      "endDate": "2025-12-31T01:00:00Z",
+      "question": "Minnesota vs. Chicago",
+      "attempts": 0
+    },
+    {
+      "slug": "aec-nba-ind-hou-2025-12-29",
+      "category": "sports",
+      "event": "q:indiana vs. houston:2025-12-31",
+      "startDate": "2025-12-27T01:00:01Z",
+      "endDate": "2025-12-31T01:00:00Z",
+      "question": "Indiana vs. Houston",
+      "attempts": 0
+    },
+    {
+      "slug": "aec-nba-ny-no-2025-12-29",
+      "category": "sports",
+      "event": "q:new york vs. new orleans:2025-12-31",
+      "startDate": "2025-12-27T01:00:01Z",
+      "endDate": "2025-12-31T01:00:00Z",
+      "question": "New York vs. New Orleans",
+      "attempts": 0
+    },
+    {
+      "slug": "aec-nba-atl-okc-2025-12-29",
+      "category": "sports",
+      "event": "q:atlanta vs. oklahoma city:2025-12-31",
+      "startDate": "2025-12-27T01:00:01Z",
+      "endDate": "2025-12-31T01:00:00Z",
+      "question": "Atlanta vs. Oklahoma City",
+      "attempts": 0
+    },
+    {
+      "slug": "aec-nba-cle-sa-2025-12-29",
+      "category": "sports",
+      "event": "q:cleveland vs. san antonio:2025-12-31",
+      "startDate": "2025-12-27T01:00:02Z",
+      "endDate": "2025-12-31T01:00:00Z",
+      "question": "Cleveland vs. San Antonio",
+      "attempts": 0
+    },
+    {
+      "slug": "aec-cbb-neom-ore-2025-12-28",
+      "category": "sports",
+      "event": "q:omaha vs. oregon:2025-12-30",
+      "startDate": "2025-12-27T01:00:04Z",
+      "endDate": "2025-12-30T01:00:00Z",
+      "question": "Omaha vs. Oregon",
+      "attempts": 0
+    },
+    {
+      "slug": "aec-cbb-gnzg-pepp-2025-12-28",
+      "category": "sports",
+      "event": "q:gonzaga vs. pepperdine:2025-12-30",
+      "startDate": "2025-12-27T01:00:04Z",
+      "endDate": "2025-12-30T01:00:00Z",
+      "question": "Gonzaga vs. Pepperdine",
+      "attempts": 0
+    },
+    {
+      "slug": "aec-cbb-sf-sea-2025-12-28",
+      "category": "sports",
+      "event": "q:san francisco vs. seattle:2025-12-30",
+      "startDate": "2025-12-27T01:00:04Z",
+      "endDate": "2025-12-30T01:00:00Z",
+      "question": "San Francisco vs. Seattle",
+      "attempts": 0
+    },
+    {
+      "slug": "aec-nhl-nas-uta-2025-12-29",
+      "category": "sports",
+      "event": "q:nas predators vs. uta mammoth:2025-12-31",
+      "startDate": "2025-12-27T02:00:01Z",
+      "endDate": "2025-12-31T02:00:00Z",
+      "question": "NAS Predators vs. UTA Mammoth",
+      "attempts": 0
+    },
+    {
+      "slug": "aec-nhl-la-col-2025-12-29",
+      "category": "sports",
+      "event": "q:la kings vs. col avalanche:2025-12-31",
+      "startDate": "2025-12-27T02:00:02Z",
+      "endDate": "2025-12-31T02:00:00Z",
+      "question": "LA Kings vs. COL Avalanche",
+      "attempts": 0
+    },
+    {
+      "slug": "aec-nhl-bos-cgy-2025-12-29",
+      "category": "sports",
+      "event": "q:bos bruins vs. cgy flames:2025-12-31",
+      "startDate": "2025-12-27T02:00:02Z",
+      "endDate": "2025-12-31T02:00:00Z",
+      "question": "BOS Bruins vs. CGY Flames",
+      "attempts": 0
+    },
+    {
+      "slug": "aec-nhl-van-sea-2025-12-29",
+      "category": "sports",
+      "event": "q:van canucks vs. sea kraken:2025-12-31",
+      "startDate": "2025-12-27T03:00:01Z",
+      "endDate": "2025-12-31T03:00:00Z",
+      "question": "VAN Canucks vs. SEA Kraken",
+      "attempts": 0
+    },
+    {
+      "slug": "aec-nhl-min-veg-2025-12-29",
+      "category": "sports",
+      "event": "q:min wild vs. veg golden knights:2025-12-31",
+      "startDate": "2025-12-27T03:00:01Z",
+      "endDate": "2025-12-31T03:00:00Z",
+      "question": "MIN Wild vs. VEG Golden Knights",
+      "attempts": 0
+    },
+    {
+      "slug": "aec-nhl-sj-ana-2025-12-29",
+      "category": "sports",
+      "event": "q:sj sharks vs. ana ducks:2025-12-31",
+      "startDate": "2025-12-27T03:00:01Z",
+      "endDate": "2025-12-31T03:00:00Z",
+      "question": "SJ Sharks vs. ANA Ducks",
+      "attempts": 0
+    },
+    {
+      "slug": "aec-nba-dal-por-2025-12-29",
+      "category": "sports",
+      "event": "q:dallas vs. portland:2025-12-31",
+      "startDate": "2025-12-27T04:00:01Z",
+      "endDate": "2025-12-31T04:00:00Z",
+      "question": "Dallas vs. Portland",
+      "attempts": 0
+    },
+    {
+      "slug": "aec-nfl-no-atl-2026-01-04",
+      "category": "sports",
+      "event": "q:new orleans vs. atlanta:2026-01-05",
+      "startDate": "2025-12-27T05:00:00Z",
+      "endDate": "2026-01-05T05:00:00Z",
+      "question": "New Orleans vs. Atlanta",
+      "attempts": 0
+    },
+    {
+      "slug": "aec-nfl-nyj-buf-2026-01-04",
+      "category": "sports",
+      "event": "q:new york j vs. buffalo:2026-01-05",
+      "startDate": "2025-12-27T05:00:00Z",
+      "endDate": "2026-01-05T05:00:00Z",
+      "question": "New York J vs. Buffalo",
+      "attempts": 0
+    },
+    {
+      "slug": "aec-nfl-det-chi-2026-01-04",
+      "category": "sports",
+      "event": "q:detroit vs. chicago:2026-01-05",
+      "startDate": "2025-12-27T05:00:00Z",
+      "endDate": "2026-01-05T05:00:00Z",
+      "question": "Detroit vs. Chicago",
+      "attempts": 0
+    },
+    {
+      "slug": "aec-nfl-cle-cin-2026-01-04",
+      "category": "sports",
+      "event": "q:cleveland vs. cincinnati:2026-01-05",
+      "startDate": "2025-12-27T05:00:00Z",
+      "endDate": "2026-01-05T05:00:00Z",
+      "question": "Cleveland vs. Cincinnati",
+      "attempts": 0
+    },
+    {
+      "slug": "aec-nfl-lac-den-2026-01-04",
+      "category": "sports",
+      "event": "q:los angeles c vs. denver:2026-01-05",
+      "startDate": "2025-12-27T05:00:00Z",
+      "endDate": "2026-01-05T05:00:00Z",
+      "question": "Los Angeles C vs. Denver",
+      "attempts": 0
+    },
+    {
+      "slug": "aec-nfl-ind-hou-2026-01-04",
+      "category": "sports",
+      "event": "q:indianapolis vs. houston:2026-01-05",
+      "startDate": "2025-12-27T05:00:00Z",
+      "endDate": "2026-01-05T05:00:00Z",
+      "question": "Indianapolis vs. Houston",
+      "attempts": 0
+    },
+    {
+      "slug": "aec-nfl-ten-jax-2026-01-04",
+      "category": "sports",
+      "event": "q:tennessee vs. jacksonville:2026-01-05",
+      "startDate": "2025-12-27T05:00:01Z",
+      "endDate": "2026-01-05T05:00:00Z",
+      "question": "Tennessee vs. Jacksonville",
+      "attempts": 0
+    },
+    {
+      "slug": "aec-nfl-ari-lar-2026-01-04",
+      "category": "sports",
+      "event": "q:arizona vs. los angeles r:2026-01-05",
+      "startDate": "2025-12-27T05:00:01Z",
+      "endDate": "2026-01-05T05:00:00Z",
+      "question": "Arizona vs. Los Angeles R",
+      "attempts": 0
+    },
+    {
+      "slug": "aec-nfl-kc-lv-2026-01-04",
+      "category": "sports",
+      "event": "q:kansas city vs. las vegas:2026-01-05",
+      "startDate": "2025-12-27T05:00:01Z",
+      "endDate": "2026-01-05T05:00:00Z",
+      "question": "Kansas City vs. Las Vegas",
+      "attempts": 0
+    },
+    {
+      "slug": "aec-nfl-gb-min-2026-01-04",
+      "category": "sports",
+      "event": "q:green bay vs. minnesota:2026-01-05",
+      "startDate": "2025-12-27T05:00:01Z",
+      "endDate": "2026-01-05T05:00:00Z",
+      "question": "Green Bay vs. Minnesota",
+      "attempts": 0
+    },
+    {
+      "slug": "aec-nfl-mia-ne-2026-01-04",
+      "category": "sports",
+      "event": "q:miami vs. new england:2026-01-05",
+      "startDate": "2025-12-27T05:00:01Z",
+      "endDate": "2026-01-05T05:00:00Z",
+      "question": "Miami vs. New England",
+      "attempts": 0
+    },
+    {
+      "slug": "aec-nfl-dal-nyg-2026-01-04",
+      "category": "sports",
+      "event": "q:dallas vs. new york g:2026-01-05",
+      "startDate": "2025-12-27T05:00:01Z",
+      "endDate": "2026-01-05T05:00:00Z",
+      "question": "Dallas vs. New York G",
+      "attempts": 0
+    },
+    {
+      "slug": "aec-nfl-was-phi-2026-01-04",
+      "category": "sports",
+      "event": "q:washington vs. philadelphia:2026-01-05",
+      "startDate": "2025-12-27T05:00:01Z",
+      "endDate": "2026-01-05T05:00:00Z",
+      "question": "Washington vs. Philadelphia",
+      "attempts": 0
+    },
+    {
+      "slug": "aec-nfl-bal-pit-2026-01-04",
+      "category": "sports",
+      "event": "q:baltimore vs. pittsburgh:2026-01-05",
+      "startDate": "2025-12-27T05:00:01Z",
+      "endDate": "2026-01-05T05:00:00Z",
+      "question": "Baltimore vs. Pittsburgh",
+      "attempts": 0
+    },
+    {
+      "slug": "aec-nfl-sea-sf-2026-01-04",
+      "category": "sports",
+      "event": "q:seattle vs. san francisco:2026-01-05",
+      "startDate": "2025-12-27T05:00:01Z",
+      "endDate": "2026-01-05T05:00:00Z",
+      "question": "Seattle vs. San Francisco",
+      "attempts": 0
+    },
+    {
+      "slug": "aec-nfl-car-tb-2026-01-04",
+      "category": "sports",
+      "event": "q:carolina vs. tampa bay:2026-01-05",
+      "startDate": "2025-12-27T05:00:01Z",
+      "endDate": "2026-01-05T05:00:00Z",
+      "question": "Carolina vs. Tampa Bay",
+      "attempts": 0
+    },
+    {
+      "slug": "aec-cbb-ncc-pennst-2025-12-29",
+      "category": "sports",
+      "event": "q:north carolina central vs. penn state:2025-12-30",
+      "startDate": "2025-12-27T18:00:04Z",
+      "endDate": "2025-12-30T18:00:00Z",
+      "question": "North Carolina Central vs. Penn State",
+      "attempts": 0
+    },
+    {
+      "slug": "aec-cbb-msrst-del-2025-12-29",
+      "category": "sports",
+      "event": "q:missouri state vs. delaware:2025-12-30",
+      "startDate": "2025-12-27T19:00:07Z",
+      "endDate": "2025-12-30T19:00:00Z",
+      "question": "Missouri State vs. Delaware",
+      "attempts": 0
+    },
+    {
+      "slug": "aec-cbb-merri-sacred-2025-12-29",
+      "category": "sports",
+      "event": "q:merrimack college vs. sacred heart:2025-12-30",
+      "startDate": "2025-12-27T19:00:07Z",
+      "endDate": "2025-12-30T19:00:00Z",
+      "question": "Merrimack College vs. Sacred Heart",
+      "attempts": 0
+    },
+    {
+      "slug": "aec-cbb-south-ill-2025-12-29",
+      "category": "sports",
+      "event": "q:southern vs. illinois:2025-12-30",
+      "startDate": "2025-12-27T20:00:05Z",
+      "endDate": "2025-12-30T20:00:00Z",
+      "question": "Southern vs. Illinois",
+      "attempts": 0
+    },
+    {
+      "slug": "aec-cbb-marist-quin-2025-12-29",
+      "category": "sports",
+      "event": "q:marist vs. quinnipiac:2025-12-30",
+      "startDate": "2025-12-27T21:00:04Z",
+      "endDate": "2025-12-30T21:00:00Z",
+      "question": "Marist vs. Quinnipiac",
+      "attempts": 0
+    },
+    {
+      "slug": "aec-cbb-maslow-iowa-2025-12-29",
+      "category": "sports",
+      "event": "q:massachusetts-lowell vs. iowa:2025-12-30",
+      "startDate": "2025-12-27T22:00:05Z",
+      "endDate": "2025-12-30T22:00:00Z",
+      "question": "Massachusetts-Lowell vs. Iowa",
+      "attempts": 0
+    },
+    {
+      "slug": "aec-cbb-tows-wm-2025-12-29",
+      "category": "sports",
+      "event": "q:towson vs. william & mary:2025-12-30",
+      "startDate": "2025-12-27T22:00:05Z",
+      "endDate": "2025-12-30T22:00:00Z",
+      "question": "Towson vs. William & Mary",
+      "attempts": 0
+    },
+    {
+      "slug": "aec-cbb-umbc-coppst-2025-12-29",
+      "category": "sports",
+      "event": "q:umbc vs. coppin state:2025-12-30",
+      "startDate": "2025-12-27T23:00:05Z",
+      "endDate": "2025-12-30T23:00:00Z",
+      "question": "UMBC vs. Coppin State",
+      "attempts": 0
+    },
+    {
+      "slug": "aec-cbb-dart-fl-2025-12-29",
+      "category": "sports",
+      "event": "q:dartmouth vs. florida:2025-12-30",
+      "startDate": "2025-12-27T23:00:05Z",
+      "endDate": "2025-12-30T23:00:00Z",
+      "question": "Dartmouth vs. Florida",
+      "attempts": 0
+    },
+    {
+      "slug": "aec-nhl-nj-tor-2025-12-30",
+      "category": "sports",
+      "event": "q:nj devils vs. tor maple leafs:2026-01-01",
+      "startDate": "2025-12-28T00:00:02Z",
+      "endDate": "2026-01-01T00:00:00Z",
+      "question": "NJ Devils vs. TOR Maple Leafs",
+      "attempts": 0
+    },
+    {
+      "slug": "aec-nhl-mon-fla-2025-12-30",
+      "category": "sports",
+      "event": "q:mon canadiens vs. fla panthers:2026-01-01",
+      "startDate": "2025-12-28T00:00:02Z",
+      "endDate": "2026-01-01T00:00:00Z",
+      "question": "MON Canadiens vs. FLA Panthers",
+      "attempts": 0
+    },
+    {
+      "slug": "aec-nhl-car-pit-2025-12-30",
+      "category": "sports",
+      "event": "q:car hurricanes vs. pit penguins:2026-01-01",
+      "startDate": "2025-12-28T00:00:02Z",
+      "endDate": "2026-01-01T00:00:00Z",
+      "question": "CAR Hurricanes vs. PIT Penguins",
+      "attempts": 0
+    },
+    {
+      "slug": "aec-cbb-det-yngst-2025-12-29",
+      "category": "sports",
+      "event": "q:detroit vs. youngstown state:2025-12-30",
+      "startDate": "2025-12-28T00:00:05Z",
+      "endDate": "2025-12-30T23:30:00Z",
+      "question": "Detroit vs. Youngstown State",
+      "attempts": 0
+    },
+    {
+      "slug": "aec-cbb-drexel-char-2025-12-29",
+      "category": "sports",
+      "event": "q:drexel vs. charleston:2025-12-31",
+      "startDate": "2025-12-28T00:00:05Z",
+      "endDate": "2025-12-31T00:00:00Z",
+      "question": "Drexel vs. Charleston",
+      "attempts": 0
+    },
+    {
+      "slug": "aec-cbb-lipsc-cin-2025-12-29",
+      "category": "sports",
+      "event": "q:lipscomb vs. cincinnati:2025-12-31",
+      "startDate": "2025-12-28T00:00:05Z",
+      "endDate": "2025-12-31T00:00:00Z",
+      "question": "Lipscomb vs. Cincinnati",
+      "attempts": 0
+    },
+    {
+      "slug": "aec-cbb-iupui-clvst-2025-12-29",
+      "category": "sports",
+      "event": "q:iu indy vs. cleveland state:2025-12-31",
+      "startDate": "2025-12-28T00:00:05Z",
+      "endDate": "2025-12-31T00:00:00Z",
+      "question": "IU Indy vs. Cleveland State",
+      "attempts": 0
+    },
+    {
+      "slug": "aec-cbb-neast-elon-2025-12-29",
+      "category": "sports",
+      "event": "q:northeastern vs. elon:2025-12-31",
+      "startDate": "2025-12-28T00:00:05Z",
+      "endDate": "2025-12-31T00:00:00Z",
+      "question": "Northeastern vs. Elon",
+      "attempts": 0
+    },
+    {
+      "slug": "aec-cbb-stpete-fair-2025-12-29",
+      "category": "sports",
+      "event": "q:saint peter's vs. fairfield:2025-12-31",
+      "startDate": "2025-12-28T00:00:06Z",
+      "endDate": "2025-12-31T00:00:00Z",
+      "question": "Saint Peter's vs. Fairfield",
+      "attempts": 0
+    },
+    {
+      "slug": "aec-cbb-liub-ga-2025-12-29",
+      "category": "sports",
+      "event": "q:liu vs. georgia:2025-12-31",
+      "startDate": "2025-12-28T00:00:06Z",
+      "endDate": "2025-12-31T00:00:00Z",
+      "question": "LIU vs. Georgia",
+      "attempts": 0
+    },
+    {
+      "slug": "aec-cbb-stbr-hamp-2025-12-29",
+      "category": "sports",
+      "event": "q:stony brook vs. hampton:2025-12-31",
+      "startDate": "2025-12-28T00:00:06Z",
+      "endDate": "2025-12-31T00:00:00Z",
+      "question": "Stony Brook vs. Hampton",
+      "attempts": 0
+    },
+    {
+      "slug": "aec-cbb-camp-hofst-2025-12-29",
+      "category": "sports",
+      "event": "q:campbell vs. hofstra:2025-12-31",
+      "startDate": "2025-12-28T00:00:06Z",
+      "endDate": "2025-12-31T00:00:00Z",
+      "question": "Campbell vs. Hofstra",
+      "attempts": 0
+    },
+    {
+      "slug": "aec-cbb-belm-indst-2025-12-29",
+      "category": "sports",
+      "event": "q:belmont vs. indiana state:2025-12-31",
+      "startDate": "2025-12-28T00:00:06Z",
+      "endDate": "2025-12-31T00:00:00Z",
+      "question": "Belmont vs. Indiana State",
+      "attempts": 0
+    },
+    {
+      "slug": "aec-cbb-wkent-jaxst-2025-12-29",
+      "category": "sports",
+      "event": "q:western kentucky vs. jacksonville state:2025-12-31",
+      "startDate": "2025-12-28T00:00:06Z",
+      "endDate": "2025-12-31T00:00:00Z",
+      "question": "Western Kentucky vs. Jacksonville State",
+      "attempts": 0
+    },
+    {
+      "slug": "aec-cbb-mcnst-mich-2025-12-29",
+      "category": "sports",
+      "event": "q:mcneese state vs. michigan:2025-12-31",
+      "startDate": "2025-12-28T00:00:06Z",
+      "endDate": "2025-12-31T00:00:00Z",
+      "question": "McNeese State vs. Michigan",
+      "attempts": 0
+    },
+    {
+      "slug": "aec-cbb-cornel-mst-2025-12-29",
+      "category": "sports",
+      "event": "q:cornell vs. michigan state:2025-12-31",
+      "startDate": "2025-12-28T00:00:06Z",
+      "endDate": "2025-12-31T00:00:00Z",
+      "question": "Cornell vs. Michigan State",
+      "attempts": 0
+    },
+    {
+      "slug": "aec-cbb-iona-mstm-2025-12-29",
+      "category": "sports",
+      "event": "q:iona vs. mount st. mary's:2025-12-31",
+      "startDate": "2025-12-28T00:00:06Z",
+      "endDate": "2025-12-31T00:00:00Z",
+      "question": "Iona vs. Mount St. Mary's",
+      "attempts": 0
+    },
+    {
+      "slug": "aec-cbb-sill-murst-2025-12-29",
+      "category": "sports",
+      "event": "q:southern illinois vs. murray state:2025-12-31",
+      "startDate": "2025-12-28T00:00:06Z",
+      "endDate": "2025-12-31T00:00:00Z",
+      "question": "Southern Illinois vs. Murray State",
+      "attempts": 0
+    },
+    {
+      "slug": "aec-cbb-ncw-ncat-2025-12-29",
+      "category": "sports",
+      "event": "q:uncw vs. north carolina a&t:2025-12-31",
+      "startDate": "2025-12-28T00:00:06Z",
+      "endDate": "2025-12-31T00:00:00Z",
+      "question": "UNCW vs. North Carolina A&T",
+      "attempts": 0
+    },
+    {
+      "slug": "aec-cbb-kentst-pur-2025-12-29",
+      "category": "sports",
+      "event": "q:kent state vs. purdue:2025-12-31",
+      "startDate": "2025-12-28T00:00:06Z",
+      "endDate": "2025-12-31T00:00:00Z",
+      "question": "Kent State vs. Purdue",
+      "attempts": 0
+    },
+    {
+      "slug": "aec-cbb-manh-rider-2025-12-29",
+      "category": "sports",
+      "event": "q:manhattan vs. rider:2025-12-31",
+      "startDate": "2025-12-28T00:00:06Z",
+      "endDate": "2025-12-31T00:00:00Z",
+      "question": "Manhattan vs. Rider",
+      "attempts": 0
+    },
+    {
+      "slug": "aec-cbb-nkent-robms-2025-12-29",
+      "category": "sports",
+      "event": "q:northern kentucky vs. robert morris:2025-12-31",
+      "startDate": "2025-12-28T00:00:06Z",
+      "endDate": "2025-12-31T00:00:00Z",
+      "question": "Northern Kentucky vs. Robert Morris",
+      "attempts": 0
+    },
+    {
+      "slug": "aec-cbb-delst-rutger-2025-12-29",
+      "category": "sports",
+      "event": "q:delaware state vs. rutgers:2025-12-31",
+      "startDate": "2025-12-28T00:00:06Z",
+      "endDate": "2025-12-31T00:00:00Z",
+      "question": "Delaware State vs. Rutgers",
+      "attempts": 0
+    },
+    {
+      "slug": "aec-cbb-nhvn-vand-2025-12-29",
+      "category": "sports",
+      "event": "q:new haven vs. vanderbilt:2025-12-31",
+      "startDate": "2025-12-28T00:00:07Z",
+      "endDate": "2025-12-31T00:00:00Z",
+      "question": "New Haven vs. Vanderbilt",
+      "attempts": 0
+    },
+    {
+      "slug": "aec-cbb-oak-wrght-2025-12-29",
+      "category": "sports",
+      "event": "q:oakland vs. wright state:2025-12-31",
+      "startDate": "2025-12-28T00:00:07Z",
+      "endDate": "2025-12-31T00:00:00Z",
+      "question": "Oakland vs. Wright State",
+      "attempts": 0
+    },
+    {
+      "slug": "aec-nba-phi-mem-2025-12-30",
+      "category": "sports",
+      "event": "q:philadelphia vs. memphis:2026-01-01",
+      "startDate": "2025-12-28T01:00:04Z",
+      "endDate": "2026-01-01T01:00:00Z",
+      "question": "Philadelphia vs. Memphis",
+      "attempts": 0
+    },
+    {
+      "slug": "aec-cbb-utep-loutch-2025-12-29",
+      "category": "sports",
+      "event": "q:utep vs. louisiana tech:2025-12-31",
+      "startDate": "2025-12-28T01:00:07Z",
+      "endDate": "2025-12-31T00:30:00Z",
+      "question": "UTEP vs. Louisiana Tech",
+      "attempts": 0
+    },
+    {
+      "slug": "aec-cbb-alast-mspst-2025-12-29",
+      "category": "sports",
+      "event": "q:alabama state vs. mississippi state:2025-12-31",
+      "startDate": "2025-12-28T01:00:07Z",
+      "endDate": "2025-12-31T00:30:00Z",
+      "question": "Alabama State vs. Mississippi State",
+      "attempts": 0
+    },
+    {
+      "slug": "aec-cbb-lamar-nwst-2025-12-29",
+      "category": "sports",
+      "event": "q:lamar vs. northwestern state:2025-12-31",
+      "startDate": "2025-12-28T01:00:07Z",
+      "endDate": "2025-12-31T00:30:00Z",
+      "question": "Lamar vs. Northwestern State",
+      "attempts": 0
+    },
+    {
+      "slug": "aec-cbb-sfaus-txamc-2025-12-29",
+      "category": "sports",
+      "event": "q:stephen f. austin vs. east texas a&m:2025-12-31",
+      "startDate": "2025-12-28T01:00:07Z",
+      "endDate": "2025-12-31T00:30:00Z",
+      "question": "Stephen F. Austin vs. East Texas A&M",
+      "attempts": 0
+    },
+    {
+      "slug": "aec-cbb-no-utrgv-2025-12-29",
+      "category": "sports",
+      "event": "q:new orleans vs. texas-rio grande valley:2025-12-31",
+      "startDate": "2025-12-28T01:00:08Z",
+      "endDate": "2025-12-31T00:30:00Z",
+      "question": "New Orleans vs. Texas-Rio Grande Valley",
+      "attempts": 0
+    },
+    {
+      "slug": "aec-cbb-yale-ala-2025-12-29",
+      "category": "sports",
+      "event": "q:yale vs. alabama:2025-12-31",
+      "startDate": "2025-12-28T01:00:08Z",
+      "endDate": "2025-12-31T01:00:00Z",
+      "question": "Yale vs. Alabama",
+      "attempts": 0
+    },
+    {
+      "slug": "aec-cbb-jmad-ark-2025-12-29",
+      "category": "sports",
+      "event": "q:james madison vs. arkansas:2025-12-31",
+      "startDate": "2025-12-28T01:00:08Z",
+      "endDate": "2025-12-31T01:00:00Z",
+      "question": "James Madison vs. Arkansas",
+      "attempts": 0
+    },
+    {
+      "slug": "aec-cbb-evans-bradly-2025-12-29",
+      "category": "sports",
+      "event": "q:evansville vs. bradley:2025-12-31",
+      "startDate": "2025-12-28T01:00:08Z",
+      "endDate": "2025-12-31T01:00:00Z",
+      "question": "Evansville vs. Bradley",
+      "attempts": 0
+    },
+    {
+      "slug": "aec-cbb-mtnst-hou-2025-12-29",
+      "category": "sports",
+      "event": "q:middle tennessee vs. houston:2025-12-31",
+      "startDate": "2025-12-28T01:00:08Z",
+      "endDate": "2025-12-31T01:00:00Z",
+      "question": "Middle Tennessee vs. Houston",
+      "attempts": 0
+    },
+    {
+      "slug": "aec-cbb-houbap-iowast-2025-12-29",
+      "category": "sports",
+      "event": "q:houston christian vs. iowa state:2025-12-30",
+      "startDate": "2025-12-28T01:00:08Z",
+      "endDate": "2025-12-30T20:00:00Z",
+      "question": "Houston Christian vs. Iowa State",
+      "attempts": 0
+    },
+    {
+      "slug": "aec-cbb-soumis-lsu-2025-12-29",
+      "category": "sports",
+      "event": "q:southern miss vs. lsu:2025-12-31",
+      "startDate": "2025-12-28T01:00:08Z",
+      "endDate": "2025-12-31T01:00:00Z",
+      "question": "Southern Miss vs. LSU",
+      "attempts": 0
+    },
+    {
+      "slug": "aec-cbb-alcst-miss-2025-12-29",
+      "category": "sports",
+      "event": "q:alcorn state vs. ole miss:2025-12-31",
+      "startDate": "2025-12-28T01:00:08Z",
+      "endDate": "2025-12-31T01:00:00Z",
+      "question": "Alcorn State vs. Ole Miss",
+      "attempts": 0
+    },
+    {
+      "slug": "aec-cbb-valp-niowa-2025-12-29",
+      "category": "sports",
+      "event": "q:valparaiso vs. northern iowa:2025-12-31",
+      "startDate": "2025-12-28T01:00:08Z",
+      "endDate": "2025-12-31T01:00:00Z",
+      "question": "Valparaiso vs. Northern Iowa",
+      "attempts": 0
+    },
+    {
+      "slug": "aec-cbb-msvlst-okl-2025-12-29",
+      "category": "sports",
+      "event": "q:mississippi valley state vs. oklahoma:2025-12-31",
+      "startDate": "2025-12-28T01:00:08Z",
+      "endDate": "2025-12-31T01:00:00Z",
+      "question": "Mississippi Valley State vs. Oklahoma",
+      "attempts": 0
+    },
+    {
+      "slug": "aec-cbb-bcook-okst-2025-12-29",
+      "category": "sports",
+      "event": "q:bethune-cookman vs. oklahoma state:2025-12-31",
+      "startDate": "2025-12-28T01:00:08Z",
+      "endDate": "2025-12-31T01:00:00Z",
+      "question": "Bethune-Cookman vs. Oklahoma State",
+      "attempts": 0
+    },
+    {
+      "slug": "aec-cbb-jackst-tcu-2025-12-29",
+      "category": "sports",
+      "event": "q:jackson state vs. tcu:2025-12-31",
+      "startDate": "2025-12-28T01:00:08Z",
+      "endDate": "2025-12-31T01:00:00Z",
+      "question": "Jackson State vs. TCU",
+      "attempts": 0
+    },
+    {
+      "slug": "aec-cbb-tarl-txa-2025-12-29",
+      "category": "sports",
+      "event": "q:tarleton state vs. ut arlington:2025-12-31",
+      "startDate": "2025-12-28T01:00:08Z",
+      "endDate": "2025-12-31T01:00:00Z",
+      "question": "Tarleton State vs. UT Arlington",
+      "attempts": 0
+    },
+    {
+      "slug": "aec-cbb-pvam-txam-2025-12-29",
+      "category": "sports",
+      "event": "q:prairie view a&m vs. texas a&m:2025-12-31",
+      "startDate": "2025-12-28T01:00:08Z",
+      "endDate": "2025-12-31T01:00:00Z",
+      "question": "Prairie View A&M vs. Texas A&M",
+      "attempts": 0
+    },
+    {
+      "slug": "aec-cbb-cabap-utahv-2025-12-29",
+      "category": "sports",
+      "event": "q:california baptist vs. utah valley:2025-12-31",
+      "startDate": "2025-12-28T01:00:09Z",
+      "endDate": "2025-12-31T01:00:00Z",
+      "question": "California Baptist vs. Utah Valley",
+      "attempts": 0
+    },
+    {
+      "slug": "aec-cbb-ipfw-wbd-2025-12-29",
+      "category": "sports",
+      "event": "q:purdue fort wayne vs. milwaukee:2025-12-31",
+      "startDate": "2025-12-28T01:00:09Z",
+      "endDate": "2025-12-31T01:00:00Z",
+      "question": "Purdue Fort Wayne vs. Milwaukee",
+      "attempts": 0
+    },
+    {
+      "slug": "aec-nba-bos-uta-2025-12-30",
+      "category": "sports",
+      "event": "q:boston vs. utah:2026-01-01",
+      "startDate": "2025-12-28T02:00:01Z",
+      "endDate": "2026-01-01T02:00:00Z",
+      "question": "Boston vs. Utah",
+      "attempts": 0
+    },
+    {
+      "slug": "aec-nhl-nyi-chi-2025-12-30",
+      "category": "sports",
+      "event": "q:nyi islanders vs. chi blackhawks:2026-01-01",
+      "startDate": "2025-12-28T02:00:02Z",
+      "endDate": "2026-01-01T01:30:00Z",
+      "question": "NYI Islanders vs. CHI Blackhawks",
+      "attempts": 0
+    },
+    {
+      "slug": "aec-cbb-nichls-tamu-2025-12-29",
+      "category": "sports",
+      "event": "q:nicholls vs. texas a&m-corpus christi:2025-12-31",
+      "startDate": "2025-12-28T02:00:05Z",
+      "endDate": "2025-12-31T01:30:00Z",
+      "question": "Nicholls vs. Texas A&M-Corpus Christi",
+      "attempts": 0
+    },
+    {
+      "slug": "aec-cbb-sdkst-arz-2025-12-29",
+      "category": "sports",
+      "event": "q:south dakota state vs. arizona:2025-12-31",
+      "startDate": "2025-12-28T02:00:05Z",
+      "endDate": "2025-12-31T02:00:00Z",
+      "question": "South Dakota State vs. Arizona",
+      "attempts": 0
+    },
+    {
+      "slug": "aec-cbb-illst-drake-2025-12-29",
+      "category": "sports",
+      "event": "q:illinois state vs. drake:2025-12-31",
+      "startDate": "2025-12-28T02:00:05Z",
+      "endDate": "2025-12-31T02:00:00Z",
+      "question": "Illinois State vs. Drake",
+      "attempts": 0
+    },
+    {
+      "slug": "aec-cbb-sutah-dxst-2025-12-29",
+      "category": "sports",
+      "event": "q:southern utah vs. utah tech:2025-12-31",
+      "startDate": "2025-12-28T02:00:05Z",
+      "endDate": "2025-12-31T02:00:00Z",
+      "question": "Southern Utah vs. Utah Tech",
+      "attempts": 0
     }
   ],
   "v31_failed": {
@@ -16904,10 +17778,14 @@
     "aec-cbb-csunr-stan-2025-12-27": "no_safe_early_quote:short_market_duration",
     "aec-cfb-ntx-sdst-2025-12-27": "no_safe_early_quote:short_market_duration",
     "aec-cfb-nmx-minnst-2025-12-26": "no_safe_early_quote:short_market_duration",
-    "aec-cfb-lsu-hou-2025-12-27": "no_safe_early_quote:short_market_duration"
+    "aec-cfb-lsu-hou-2025-12-27": "no_safe_early_quote:short_market_duration",
+    "aec-cfb-vir-missr-2025-12-27": "no_safe_early_quote:short_market_duration",
+    "aec-cfb-cmich-nw-2025-12-26": "no_safe_early_quote:short_market_duration",
+    "aec-cfb-gtech-byu-2025-12-27": "no_safe_early_quote:short_market_duration",
+    "aec-cfb-miaoh-frest-2025-12-27": "no_safe_early_quote:short_market_duration"
   },
   "v31_offset": 600,
-  "v31_last_list": 1797169978.4700303,
+  "v31_last_list": 1797514282.58792,
   "v321_legacy_recheck_done": true,
   "v322_diagnostic_recheck_done": true,
   "v33_recovery_recheck_done": true,
@@ -16921,7 +17799,7 @@
       "exhausted": false
     },
     {
-      "offset": 1400,
+      "offset": 1500,
       "exhausted": false
     },
     {
@@ -16929,5 +17807,5 @@
       "exhausted": false
     }
   ],
-  "v33_next_lane": 2
+  "v33_next_lane": 3
 }
