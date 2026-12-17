@@ -63,13 +63,6 @@
       "last_bid": 0.01,
       "stat_edge_active": false
     },
-    "ipcc-2026ipos-databricks": {
-      "anchor": 0.02,
-      "last_seen": 1796842684.2920828,
-      "last_ask": 0.02,
-      "last_bid": 0.01,
-      "stat_edge_active": false
-    },
     "ipcc-openai-2026-12-31": {
       "anchor": 0.03,
       "last_seen": 1796890189.7340024,
@@ -89,20 +82,6 @@
       "last_seen": 1796952794.986937,
       "last_ask": 0.02,
       "last_bid": 0.01,
-      "stat_edge_active": false
-    },
-    "ipcc-2026ipos-anduril": {
-      "anchor": 0.02,
-      "last_seen": 1796842684.553921,
-      "last_ask": 0.02,
-      "last_bid": 0.01,
-      "stat_edge_active": false
-    },
-    "tec-nfl-mvp-2027-02-11-w-patmah": {
-      "anchor": 0.05,
-      "last_seen": 1796842684.3158753,
-      "last_ask": 0.05,
-      "last_bid": 0.04,
       "stat_edge_active": false
     },
     "tec-nfl-mvp-2027-02-11-w-josall": {
@@ -792,7 +771,7 @@
     "usgcc-aliens-12-31-2026"
   ],
   "initialized": true,
-  "last_digest": 1797445171.0016918,
+  "last_digest": 1797466985.5663145,
   "training_samples": {
     "tec-mls-winner-2026-11-07-rsl": {
       "category": "sports",
@@ -2343,7 +2322,7 @@
       "settled_at": 0
     }
   },
-  "upgrade_cursor": 77,
+  "upgrade_cursor": 78,
   "upgrade_price_history": {
     "ipcc-2026ipos-stripe": [
       {
@@ -14009,117 +13988,149 @@
       "observation_method": "initial_window",
       "delay_days": 0.958,
       "listed_end_buffer_days": 3.042
+    },
+    "aec-nba-ny-atl-2025-12-27": {
+      "category": "sports",
+      "event": "q:new york vs. atlanta:2025-12-29",
+      "p": 0.68,
+      "ask": 0.699,
+      "bid": 0.661,
+      "y": 1,
+      "t": 1766707200,
+      "end": 1766970000.0,
+      "source": "us_settlement_and_early_book_history",
+      "observation_method": "initial_window",
+      "delay_days": 0.958,
+      "listed_end_buffer_days": 3.042
+    },
+    "aec-nba-mil-chi-2025-12-27": {
+      "category": "sports",
+      "event": "q:milwaukee vs. chicago:2025-12-29",
+      "p": 0.37,
+      "ask": 0.389,
+      "bid": 0.351,
+      "y": 1,
+      "t": 1766707200,
+      "end": 1766970000.0,
+      "source": "us_settlement_and_early_book_history",
+      "observation_method": "initial_window",
+      "delay_days": 0.958,
+      "listed_end_buffer_days": 3.042
+    },
+    "aec-nba-ind-mia-2025-12-27": {
+      "category": "sports",
+      "event": "q:indiana vs. miami:2025-12-29",
+      "p": 0.28,
+      "ask": 0.299,
+      "bid": 0.261,
+      "y": 0,
+      "t": 1766707200,
+      "end": 1766970000.0,
+      "source": "us_settlement_and_early_book_history",
+      "observation_method": "initial_window",
+      "delay_days": 0.958,
+      "listed_end_buffer_days": 3.042
+    },
+    "aec-nhl-nas-stl-2025-12-27": {
+      "category": "sports",
+      "event": "q:nas predators vs. stl blues:2025-12-29",
+      "p": 0.495,
+      "ask": 0.509,
+      "bid": 0.481,
+      "y": 0,
+      "t": 1766707200,
+      "end": 1766970000.0,
+      "source": "us_settlement_and_early_book_history",
+      "observation_method": "initial_window",
+      "delay_days": 0.958,
+      "listed_end_buffer_days": 3.042
+    },
+    "aec-nhl-ana-la-2025-12-27": {
+      "category": "sports",
+      "event": "q:ana ducks vs. la kings:2025-12-29",
+      "p": 0.4255,
+      "ask": 0.43,
+      "bid": 0.421,
+      "y": 0,
+      "t": 1766707200,
+      "end": 1766973600.0,
+      "source": "us_settlement_and_early_book_history",
+      "observation_method": "initial_window",
+      "delay_days": 0.917,
+      "listed_end_buffer_days": 3.083
+    },
+    "aec-nhl-col-veg-2025-12-27": {
+      "category": "sports",
+      "event": "q:col avalanche vs. veg golden knights:2025-12-29",
+      "p": 0.578,
+      "ask": 0.589,
+      "bid": 0.567,
+      "y": 1,
+      "t": 1766707200,
+      "end": 1766977200.0,
+      "source": "us_settlement_and_early_book_history",
+      "observation_method": "initial_window",
+      "delay_days": 0.875,
+      "listed_end_buffer_days": 3.125
+    },
+    "aec-nhl-sj-van-2025-12-27": {
+      "category": "sports",
+      "event": "q:sj sharks vs. van canucks:2025-12-29",
+      "p": 0.432,
+      "ask": 0.454,
+      "bid": 0.41,
+      "y": 1,
+      "t": 1766707200,
+      "end": 1766977200.0,
+      "source": "us_settlement_and_early_book_history",
+      "observation_method": "initial_window",
+      "delay_days": 0.875,
+      "listed_end_buffer_days": 3.125
+    },
+    "aec-nhl-edm-cgy-2025-12-27": {
+      "category": "sports",
+      "event": "q:edm oilers vs. cgy flames:2025-12-29",
+      "p": 0.5405,
+      "ask": 0.55,
+      "bid": 0.531,
+      "y": 0,
+      "t": 1766707200,
+      "end": 1766977200.0,
+      "source": "us_settlement_and_early_book_history",
+      "observation_method": "initial_window",
+      "delay_days": 0.875,
+      "listed_end_buffer_days": 3.125
+    },
+    "aec-nba-gs-tor-2025-12-28": {
+      "category": "sports",
+      "event": "q:golden state vs. toronto:2025-12-29",
+      "p": 0.61,
+      "ask": 0.629,
+      "bid": 0.591,
+      "y": 0,
+      "t": 1766793600,
+      "end": 1767040200.0,
+      "source": "us_settlement_and_early_book_history",
+      "observation_method": "initial_window",
+      "delay_days": 1.125,
+      "listed_end_buffer_days": 2.854
+    },
+    "aec-nba-phi-okc-2025-12-28": {
+      "category": "sports",
+      "event": "q:philadelphia vs. oklahoma city:2025-12-29",
+      "p": 0.1495,
+      "ask": 0.169,
+      "bid": 0.13,
+      "y": 0,
+      "t": 1766793600,
+      "end": 1767040200.0,
+      "source": "us_settlement_and_early_book_history",
+      "observation_method": "initial_window",
+      "delay_days": 1.125,
+      "listed_end_buffer_days": 2.854
     }
   },
   "v31_queue": [
-    {
-      "slug": "aec-nba-ny-atl-2025-12-27",
-      "category": "sports",
-      "event": "q:new york vs. atlanta:2025-12-29",
-      "startDate": "2025-12-25T01:00:02Z",
-      "endDate": "2025-12-29T01:00:00Z",
-      "question": "New York vs. Atlanta",
-      "attempts": 0
-    },
-    {
-      "slug": "aec-nba-mil-chi-2025-12-27",
-      "category": "sports",
-      "event": "q:milwaukee vs. chicago:2025-12-29",
-      "startDate": "2025-12-25T01:00:02Z",
-      "endDate": "2025-12-29T01:00:00Z",
-      "question": "Milwaukee vs. Chicago",
-      "attempts": 0
-    },
-    {
-      "slug": "aec-nba-ind-mia-2025-12-27",
-      "category": "sports",
-      "event": "q:indiana vs. miami:2025-12-29",
-      "startDate": "2025-12-25T01:00:02Z",
-      "endDate": "2025-12-29T01:00:00Z",
-      "question": "Indiana vs. Miami",
-      "attempts": 0
-    },
-    {
-      "slug": "aec-nhl-nas-stl-2025-12-27",
-      "category": "sports",
-      "event": "q:nas predators vs. stl blues:2025-12-29",
-      "startDate": "2025-12-25T01:00:02Z",
-      "endDate": "2025-12-29T01:00:00Z",
-      "question": "NAS Predators vs. STL Blues",
-      "attempts": 0
-    },
-    {
-      "slug": "aec-nhl-ana-la-2025-12-27",
-      "category": "sports",
-      "event": "q:ana ducks vs. la kings:2025-12-29",
-      "startDate": "2025-12-25T02:00:01Z",
-      "endDate": "2025-12-29T02:00:00Z",
-      "question": "ANA Ducks vs. LA Kings",
-      "attempts": 0
-    },
-    {
-      "slug": "aec-nhl-col-veg-2025-12-27",
-      "category": "sports",
-      "event": "q:col avalanche vs. veg golden knights:2025-12-29",
-      "startDate": "2025-12-25T03:00:03Z",
-      "endDate": "2025-12-29T03:00:00Z",
-      "question": "COL Avalanche vs. VEG Golden Knights",
-      "attempts": 0
-    },
-    {
-      "slug": "aec-nhl-sj-van-2025-12-27",
-      "category": "sports",
-      "event": "q:sj sharks vs. van canucks:2025-12-29",
-      "startDate": "2025-12-25T03:00:03Z",
-      "endDate": "2025-12-29T03:00:00Z",
-      "question": "SJ Sharks vs. VAN Canucks",
-      "attempts": 0
-    },
-    {
-      "slug": "aec-nhl-edm-cgy-2025-12-27",
-      "category": "sports",
-      "event": "q:edm oilers vs. cgy flames:2025-12-29",
-      "startDate": "2025-12-25T03:00:03Z",
-      "endDate": "2025-12-29T03:00:00Z",
-      "question": "EDM Oilers vs. CGY Flames",
-      "attempts": 0
-    },
-    {
-      "slug": "aec-nba-gs-tor-2025-12-28",
-      "category": "sports",
-      "event": "q:golden state vs. toronto:2025-12-29",
-      "startDate": "2025-12-25T21:00:01Z",
-      "endDate": "2025-12-29T20:30:00Z",
-      "question": "Golden State vs. Toronto",
-      "attempts": 0
-    },
-    {
-      "slug": "aec-nba-phi-okc-2025-12-28",
-      "category": "sports",
-      "event": "q:philadelphia vs. oklahoma city:2025-12-29",
-      "startDate": "2025-12-25T21:00:01Z",
-      "endDate": "2025-12-29T20:30:00Z",
-      "question": "Philadelphia vs. Oklahoma City",
-      "attempts": 0
-    },
-    {
-      "slug": "aec-nhl-mon-tb-2025-12-28",
-      "category": "sports",
-      "event": "q:mon canadiens vs. tb lightning:2025-12-29",
-      "startDate": "2025-12-25T22:00:02Z",
-      "endDate": "2025-12-29T22:00:00Z",
-      "question": "MON Canadiens vs. TB Lightning",
-      "attempts": 0
-    },
-    {
-      "slug": "aec-nhl-nyi-cbj-2025-12-28",
-      "category": "sports",
-      "event": "q:nyi islanders vs. cbj blue jackets:2025-12-29",
-      "startDate": "2025-12-25T22:00:02Z",
-      "endDate": "2025-12-29T22:00:00Z",
-      "question": "NYI Islanders vs. CBJ Blue Jackets",
-      "attempts": 0
-    },
     {
       "slug": "aec-nba-bos-por-2025-12-28",
       "category": "sports",
@@ -16851,7 +16862,9 @@
     "aec-cbb-vill-seton-2025-12-23": "no_safe_early_quote:short_market_duration",
     "aec-cbb-ndkst-utep-2025-12-22": "no_safe_early_quote:short_market_duration",
     "aec-cbb-ucirv-norfst-2025-12-22": "no_safe_early_quote:short_market_duration",
-    "aec-nba-tor-was-2025-12-26": "no_safe_early_quote:insufficient_later_history"
+    "aec-nba-tor-was-2025-12-26": "no_safe_early_quote:insufficient_later_history",
+    "aec-nhl-mon-tb-2025-12-28": "no_safe_early_quote:early_spread_above_10c",
+    "aec-nhl-nyi-cbj-2025-12-28": "no_safe_early_quote:early_spread_above_10c"
   },
   "v31_offset": 600,
   "v31_last_list": 1797169978.4700303,
