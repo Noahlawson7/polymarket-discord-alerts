@@ -9,7 +9,7 @@
     },
     "ipcc-openai-2027-06-30": {
       "anchor": 0.68,
-      "last_seen": 1797532618.2638693,
+      "last_seen": 1797578083.9517903,
       "last_ask": 0.71,
       "last_bid": 0.7,
       "stat_edge_active": false
@@ -226,9 +226,16 @@
     },
     "tec-nfl-champ-2027-02-14-w-bufbil": {
       "anchor": 0.16,
-      "last_seen": 1797558061.6475146,
+      "last_seen": 1797578083.925303,
       "last_ask": 0.16,
       "last_bid": 0.15,
+      "stat_edge_active": false
+    },
+    "tec-nfl-cbpoty-2027-02-11-w-patmah": {
+      "anchor": 0.64,
+      "last_seen": 1797578084.177987,
+      "last_ask": 0.64,
+      "last_bid": 0.63,
       "stat_edge_active": false
     }
   },
@@ -792,7 +799,7 @@
     "usgcc-aliens-12-31-2026"
   ],
   "initialized": true,
-  "last_digest": 1797546507.2776759,
+  "last_digest": 1797578085.582945,
   "training_samples": {
     "tec-mls-winner-2026-11-07-rsl": {
       "category": "sports",
@@ -2361,7 +2368,7 @@
       "settled_at": 0
     }
   },
-  "upgrade_cursor": 83,
+  "upgrade_cursor": 84,
   "upgrade_price_history": {
     "ipcc-2026ipos-stripe": [
       {
@@ -2635,12 +2642,12 @@
     ],
     "ipcc-openai-2027-06-30": [
       {
-        "t": 1797488337.6775253,
-        "ask": 0.72,
-        "bid": 0.71
+        "t": 1797532616.475738,
+        "ask": 0.71,
+        "bid": 0.7
       },
       {
-        "t": 1797532616.475738,
+        "t": 1797578083.8295746,
         "ask": 0.71,
         "bid": 0.7
       }
@@ -3395,6 +3402,11 @@
         "t": 1797558060.0469465,
         "ask": 0.16,
         "bid": 0.15
+      },
+      {
+        "t": 1797578083.8295746,
+        "ask": 0.16,
+        "bid": 0.15
       }
     ],
     "tec-nfl-cbpoty-2027-02-11-w-trahun": [
@@ -3406,9 +3418,9 @@
     ],
     "tec-nfl-cbpoty-2027-02-11-w-patmah": [
       {
-        "t": 1795919712.2782593,
-        "ask": 0.76,
-        "bid": 0.75
+        "t": 1797578083.8295746,
+        "ask": 0.64,
+        "bid": 0.63
       }
     ],
     "tec-nfl-cbpoty-2027-02-11-w-malnab": [
@@ -5196,9 +5208,14 @@
           "day": 20804,
           "bid": 0.71,
           "ask": 0.72
+        },
+        {
+          "day": 20805,
+          "bid": 0.7,
+          "ask": 0.71
         }
       ],
-      "last_seen": 1797532616.475738,
+      "last_seen": 1797578083.8295746,
       "last_bid": 0.7,
       "last_ask": 0.71
     },
@@ -7853,7 +7870,7 @@
           "ask": 0.16
         }
       ],
-      "last_seen": 1797558060.0469465,
+      "last_seen": 1797578083.8295746,
       "last_bid": 0.15,
       "last_ask": 0.16
     },
@@ -7887,11 +7904,16 @@
           "day": 20786,
           "bid": 0.75,
           "ask": 0.76
+        },
+        {
+          "day": 20805,
+          "bid": 0.63,
+          "ask": 0.64
         }
       ],
-      "last_seen": 1795919712.2782593,
-      "last_bid": 0.75,
-      "last_ask": 0.76
+      "last_seen": 1797578083.8295746,
+      "last_bid": 0.63,
+      "last_ask": 0.64
     },
     "tec-nfl-cbpoty-2027-02-11-w-malnab": {
       "first_seen": 1795919712.2782593,
@@ -14741,117 +14763,121 @@
       "observation_method": "initial_window",
       "delay_days": 1.0,
       "listed_end_buffer_days": 3.0
+    },
+    "aec-nhl-cbj-pit-2026-01-17": {
+      "category": "sports",
+      "event": "q:cbj blue jackets vs. pit penguins:2026-01-19",
+      "p": 0.453,
+      "ask": 0.463,
+      "bid": 0.443,
+      "y": 1,
+      "t": 1768521600,
+      "end": 1768780800.0,
+      "source": "us_settlement_and_early_book_history",
+      "observation_method": "initial_window",
+      "delay_days": 1.0,
+      "listed_end_buffer_days": 3.0
+    },
+    "aec-nhl-mon-ott-2026-01-17": {
+      "category": "sports",
+      "event": "q:mon canadiens vs. ott senators:2026-01-19",
+      "p": 0.4605,
+      "ask": 0.469,
+      "bid": 0.452,
+      "y": 1,
+      "t": 1768521600,
+      "end": 1768780800.0,
+      "source": "us_settlement_and_early_book_history",
+      "observation_method": "initial_window",
+      "delay_days": 1.0,
+      "listed_end_buffer_days": 3.0
+    },
+    "aec-nba-bos-atl-2026-01-17": {
+      "category": "sports",
+      "event": "q:boston vs. atlanta:2026-01-19",
+      "p": 0.584,
+      "ask": 0.594,
+      "bid": 0.574,
+      "y": 1,
+      "t": 1768521600,
+      "end": 1768782600.0,
+      "source": "us_settlement_and_early_book_history",
+      "observation_method": "initial_window",
+      "delay_days": 0.958,
+      "listed_end_buffer_days": 3.021
+    },
+    "aec-nba-ind-det-2026-01-17": {
+      "category": "sports",
+      "event": "q:indiana vs. detroit:2026-01-19",
+      "p": 0.1585,
+      "ask": 0.17,
+      "bid": 0.147,
+      "y": 0,
+      "t": 1768521600,
+      "end": 1768782600.0,
+      "source": "us_settlement_and_early_book_history",
+      "observation_method": "initial_window",
+      "delay_days": 0.958,
+      "listed_end_buffer_days": 3.021
+    },
+    "aec-nba-pho-ny-2026-01-17": {
+      "category": "sports",
+      "event": "q:phoenix vs. new york:2026-01-19",
+      "p": 0.418,
+      "ask": 0.435,
+      "bid": 0.401,
+      "y": 1,
+      "t": 1768521600,
+      "end": 1768782600.0,
+      "source": "us_settlement_and_early_book_history",
+      "observation_method": "initial_window",
+      "delay_days": 0.958,
+      "listed_end_buffer_days": 3.021
+    },
+    "aec-nhl-bos-chi-2026-01-17": {
+      "category": "sports",
+      "event": "q:bos bruins vs. chi blackhawks:2026-01-19",
+      "p": 0.5305,
+      "ask": 0.54,
+      "bid": 0.521,
+      "y": 1,
+      "t": 1768521600,
+      "end": 1768784400.0,
+      "source": "us_settlement_and_early_book_history",
+      "observation_method": "initial_window",
+      "delay_days": 0.958,
+      "listed_end_buffer_days": 3.042
+    },
+    "aec-nba-okc-mia-2026-01-17": {
+      "category": "sports",
+      "event": "q:oklahoma city vs. miami:2026-01-19",
+      "p": 0.758,
+      "ask": 0.778,
+      "bid": 0.738,
+      "y": 0,
+      "t": 1768521600,
+      "end": 1768784400.0,
+      "source": "us_settlement_and_early_book_history",
+      "observation_method": "initial_window",
+      "delay_days": 0.958,
+      "listed_end_buffer_days": 3.042
+    },
+    "aec-nba-min-sa-2026-01-17": {
+      "category": "sports",
+      "event": "q:minnesota vs. san antonio:2026-01-19",
+      "p": 0.3425,
+      "ask": 0.358,
+      "bid": 0.327,
+      "y": 0,
+      "t": 1768521600,
+      "end": 1768784400.0,
+      "source": "us_settlement_and_early_book_history",
+      "observation_method": "initial_window",
+      "delay_days": 0.958,
+      "listed_end_buffer_days": 3.042
     }
   },
   "v31_queue": [
-    {
-      "slug": "aec-nhl-cbj-pit-2026-01-17",
-      "category": "sports",
-      "event": "q:cbj blue jackets vs. pit penguins:2026-01-19",
-      "startDate": "2026-01-15T00:00:03Z",
-      "endDate": "2026-01-19T00:00:00Z",
-      "question": "CBJ Blue Jackets vs. PIT Penguins",
-      "attempts": 0
-    },
-    {
-      "slug": "aec-nhl-mon-ott-2026-01-17",
-      "category": "sports",
-      "event": "q:mon canadiens vs. ott senators:2026-01-19",
-      "startDate": "2026-01-15T00:00:03Z",
-      "endDate": "2026-01-19T00:00:00Z",
-      "question": "MON Canadiens vs. OTT Senators",
-      "attempts": 0
-    },
-    {
-      "slug": "aec-nhl-car-nj-2026-01-17",
-      "category": "sports",
-      "event": "q:car hurricanes vs. nj devils:2026-01-19",
-      "startDate": "2026-01-15T00:00:03Z",
-      "endDate": "2026-01-19T00:00:00Z",
-      "question": "CAR Hurricanes vs. NJ Devils",
-      "attempts": 0
-    },
-    {
-      "slug": "aec-cbb-toledo-kentst-2026-01-16",
-      "category": "sports",
-      "event": "q:toledo vs. kent state:2026-01-17",
-      "startDate": "2026-01-15T00:00:06Z",
-      "endDate": "2026-01-17T23:30:00Z",
-      "question": "Toledo vs. Kent State",
-      "attempts": 0
-    },
-    {
-      "slug": "aec-cbb-creigh-prov-2026-01-16",
-      "category": "sports",
-      "event": "q:creighton vs. providence:2026-01-17",
-      "startDate": "2026-01-15T00:00:06Z",
-      "endDate": "2026-01-17T23:30:00Z",
-      "question": "Creighton vs. Providence",
-      "attempts": 0
-    },
-    {
-      "slug": "aec-nba-bos-atl-2026-01-17",
-      "category": "sports",
-      "event": "q:boston vs. atlanta:2026-01-19",
-      "startDate": "2026-01-15T01:00:01Z",
-      "endDate": "2026-01-19T00:30:00Z",
-      "question": "Boston vs. Atlanta",
-      "attempts": 0
-    },
-    {
-      "slug": "aec-nba-ind-det-2026-01-17",
-      "category": "sports",
-      "event": "q:indiana vs. detroit:2026-01-19",
-      "startDate": "2026-01-15T01:00:01Z",
-      "endDate": "2026-01-19T00:30:00Z",
-      "question": "Indiana vs. Detroit",
-      "attempts": 0
-    },
-    {
-      "slug": "aec-nba-pho-ny-2026-01-17",
-      "category": "sports",
-      "event": "q:phoenix vs. new york:2026-01-19",
-      "startDate": "2026-01-15T01:00:01Z",
-      "endDate": "2026-01-19T00:30:00Z",
-      "question": "Phoenix vs. New York",
-      "attempts": 0
-    },
-    {
-      "slug": "aec-nhl-bos-chi-2026-01-17",
-      "category": "sports",
-      "event": "q:bos bruins vs. chi blackhawks:2026-01-19",
-      "startDate": "2026-01-15T01:00:01Z",
-      "endDate": "2026-01-19T01:00:00Z",
-      "question": "BOS Bruins vs. CHI Blackhawks",
-      "attempts": 0
-    },
-    {
-      "slug": "aec-nba-okc-mia-2026-01-17",
-      "category": "sports",
-      "event": "q:oklahoma city vs. miami:2026-01-19",
-      "startDate": "2026-01-15T01:00:01Z",
-      "endDate": "2026-01-19T01:00:00Z",
-      "question": "Oklahoma City vs. Miami",
-      "attempts": 0
-    },
-    {
-      "slug": "aec-nba-min-sa-2026-01-17",
-      "category": "sports",
-      "event": "q:minnesota vs. san antonio:2026-01-19",
-      "startDate": "2026-01-15T01:00:02Z",
-      "endDate": "2026-01-19T01:00:00Z",
-      "question": "Minnesota vs. San Antonio",
-      "attempts": 0
-    },
-    {
-      "slug": "aec-cbb-bayl-kan-2026-01-16",
-      "category": "sports",
-      "event": "q:baylor vs. kansas:2026-01-18",
-      "startDate": "2026-01-15T01:00:05Z",
-      "endDate": "2026-01-18T01:00:00Z",
-      "question": "Baylor vs. Kansas",
-      "attempts": 0
-    },
     {
       "slug": "aec-nba-cha-gs-2026-01-17",
       "category": "sports",
@@ -17867,7 +17893,11 @@
     "aec-cbb-old-mary-2025-12-28": "no_safe_early_quote:short_market_duration",
     "aec-cbb-sanclr-oregst-2025-12-28": "no_safe_early_quote:short_market_duration",
     "aec-cbb-pacfc-sd-2025-12-28": "no_safe_early_quote:short_market_duration",
-    "aec-nhl-cbj-ott-2025-12-29": "no_safe_early_quote:insufficient_later_history"
+    "aec-nhl-cbj-ott-2025-12-29": "no_safe_early_quote:insufficient_later_history",
+    "aec-nhl-car-nj-2026-01-17": "no_safe_early_quote:insufficient_later_history",
+    "aec-cbb-toledo-kentst-2026-01-16": "no_safe_early_quote:short_market_duration",
+    "aec-cbb-creigh-prov-2026-01-16": "no_safe_early_quote:short_market_duration",
+    "aec-cbb-bayl-kan-2026-01-16": "no_safe_early_quote:short_market_duration"
   },
   "v31_offset": 600,
   "v31_last_list": 1797514282.58792,
