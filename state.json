@@ -2,9 +2,9 @@
   "observations": {
     "ipcc-openai-2027-06-30": {
       "anchor": 0.68,
-      "last_seen": 1797701438.5425692,
+      "last_seen": 1797722584.382036,
       "last_ask": 0.72,
-      "last_bid": 0.71,
+      "last_bid": 0.68,
       "stat_edge_active": false
     },
     "ipcc-2026ipos-revolut": {
@@ -2783,7 +2783,7 @@
       "settled_at": 0
     }
   },
-  "upgrade_cursor": 92,
+  "upgrade_cursor": 93,
   "upgrade_price_history": {
     "ipcc-2026ipos-stripe": [
       {
@@ -3057,11 +3057,6 @@
     ],
     "ipcc-openai-2027-06-30": [
       {
-        "t": 1797619516.896334,
-        "ask": 0.71,
-        "bid": 0.7
-      },
-      {
         "t": 1797644096.5536692,
         "ask": 0.71,
         "bid": 0.7
@@ -3075,6 +3070,11 @@
         "t": 1797701437.1271675,
         "ask": 0.72,
         "bid": 0.71
+      },
+      {
+        "t": 1797722581.9274774,
+        "ask": 0.72,
+        "bid": 0.68
       }
     ],
     "ipcc-openai-2026-12-31": [
@@ -5852,8 +5852,8 @@
           "ask": 0.71
         }
       ],
-      "last_seen": 1797701437.1271675,
-      "last_bid": 0.71,
+      "last_seen": 1797722581.9274774,
+      "last_bid": 0.68,
       "last_ask": 0.72
     },
     "ipcc-openai-2026-12-31": {
@@ -16278,117 +16278,177 @@
       "observation_method": "initial_window",
       "delay_days": 0.25,
       "listed_end_buffer_days": 8.75
+    },
+    "aec-nfl-bal-cin-2025-12-14": {
+      "category": "sports",
+      "event": "q:ravens vs. bengals:2025-12-15",
+      "p": 0.5,
+      "ask": 0.5,
+      "bid": 0.5,
+      "y": 1,
+      "t": 1765065600,
+      "end": 1765821600.0,
+      "source": "us_settlement_and_early_book_history",
+      "observation_method": "initial_window",
+      "delay_days": 0.25,
+      "listed_end_buffer_days": 8.75
+    },
+    "aec-nfl-cle-chi-2025-12-14": {
+      "category": "sports",
+      "event": "q:browns vs. bears:2025-12-15",
+      "p": 0.5,
+      "ask": 0.5,
+      "bid": 0.5,
+      "y": 0,
+      "t": 1765065600,
+      "end": 1765821600.0,
+      "source": "us_settlement_and_early_book_history",
+      "observation_method": "initial_window",
+      "delay_days": 0.25,
+      "listed_end_buffer_days": 8.75
+    },
+    "aec-nfl-buf-ne-2025-12-14": {
+      "category": "sports",
+      "event": "q:bills vs. patriots:2025-12-15",
+      "p": 0.5,
+      "ask": 0.5,
+      "bid": 0.5,
+      "y": 1,
+      "t": 1765065600,
+      "end": 1765821600.0,
+      "source": "us_settlement_and_early_book_history",
+      "observation_method": "initial_window",
+      "delay_days": 0.25,
+      "listed_end_buffer_days": 8.75
+    },
+    "aec-nfl-nyj-jax-2025-12-14": {
+      "category": "sports",
+      "event": "q:jets vs. jaguars:2025-12-15",
+      "p": 0.5,
+      "ask": 0.5,
+      "bid": 0.5,
+      "y": 0,
+      "t": 1765065600,
+      "end": 1765821600.0,
+      "source": "us_settlement_and_early_book_history",
+      "observation_method": "initial_window",
+      "delay_days": 0.25,
+      "listed_end_buffer_days": 8.75
+    },
+    "aec-nfl-lac-kc-2025-12-14": {
+      "category": "sports",
+      "event": "q:chargers vs. chiefs:2025-12-15",
+      "p": 0.5,
+      "ask": 0.5,
+      "bid": 0.5,
+      "y": 1,
+      "t": 1765065600,
+      "end": 1765821600.0,
+      "source": "us_settlement_and_early_book_history",
+      "observation_method": "initial_window",
+      "delay_days": 0.25,
+      "listed_end_buffer_days": 8.75
+    },
+    "aec-nfl-lv-phi-2025-12-14": {
+      "category": "sports",
+      "event": "q:raiders vs. eagles:2025-12-15",
+      "p": 0.5,
+      "ask": 0.5,
+      "bid": 0.5,
+      "y": 0,
+      "t": 1765065600,
+      "end": 1765821600.0,
+      "source": "us_settlement_and_early_book_history",
+      "observation_method": "initial_window",
+      "delay_days": 0.25,
+      "listed_end_buffer_days": 8.75
+    },
+    "aec-cfb-army-navy-2025-12-13": {
+      "category": "sports",
+      "event": "q:black knights vs. midshipmen:2025-12-14",
+      "p": 0.322,
+      "ask": 0.322,
+      "bid": 0.322,
+      "y": 0,
+      "t": 1765065600,
+      "end": 1765742400.0,
+      "source": "us_settlement_and_early_book_history",
+      "observation_method": "initial_window",
+      "delay_days": 0.167,
+      "listed_end_buffer_days": 7.833
+    },
+    "aec-nfl-ind-sea-2025-12-14": {
+      "category": "sports",
+      "event": "q:colts vs. seahawks:2025-12-15",
+      "p": 0.5,
+      "ask": 0.5,
+      "bid": 0.5,
+      "y": 0,
+      "t": 1765065600,
+      "end": 1765833900.0,
+      "source": "us_settlement_and_early_book_history",
+      "observation_method": "initial_window",
+      "delay_days": 0.108,
+      "listed_end_buffer_days": 8.892
+    },
+    "aec-nfl-car-no-2025-12-14": {
+      "category": "sports",
+      "event": "q:panthers vs. saints:2025-12-15",
+      "p": 0.5,
+      "ask": 0.5,
+      "bid": 0.5,
+      "y": 0,
+      "t": 1765065600,
+      "end": 1765833900.0,
+      "source": "us_settlement_and_early_book_history",
+      "observation_method": "initial_window",
+      "delay_days": 0.108,
+      "listed_end_buffer_days": 8.892
+    },
+    "aec-nfl-gb-den-2025-12-14": {
+      "category": "sports",
+      "event": "q:packers vs. broncos:2025-12-15",
+      "p": 0.5,
+      "ask": 0.5,
+      "bid": 0.5,
+      "y": 0,
+      "t": 1765065600,
+      "end": 1765833900.0,
+      "source": "us_settlement_and_early_book_history",
+      "observation_method": "initial_window",
+      "delay_days": 0.108,
+      "listed_end_buffer_days": 8.892
+    },
+    "aec-nfl-det-lar-2025-12-14": {
+      "category": "sports",
+      "event": "q:lions vs. rams:2025-12-15",
+      "p": 0.5,
+      "ask": 0.5,
+      "bid": 0.5,
+      "y": 0,
+      "t": 1765065600,
+      "end": 1765833900.0,
+      "source": "us_settlement_and_early_book_history",
+      "observation_method": "initial_window",
+      "delay_days": 0.108,
+      "listed_end_buffer_days": 8.892
+    },
+    "aec-nfl-ten-sf-2025-12-14": {
+      "category": "sports",
+      "event": "q:titans vs. 49ers:2025-12-15",
+      "p": 0.5,
+      "ask": 0.5,
+      "bid": 0.5,
+      "y": 0,
+      "t": 1765065600,
+      "end": 1765833900.0,
+      "source": "us_settlement_and_early_book_history",
+      "observation_method": "initial_window",
+      "delay_days": 0.108,
+      "listed_end_buffer_days": 8.892
     }
   },
   "v31_queue": [
-    {
-      "slug": "aec-nfl-bal-cin-2025-12-14",
-      "category": "sports",
-      "event": "q:ravens vs. bengals:2025-12-15",
-      "startDate": "2025-12-06T18:00:00Z",
-      "endDate": "2025-12-15T18:00:00Z",
-      "question": "Ravens vs. Bengals",
-      "attempts": 0
-    },
-    {
-      "slug": "aec-nfl-cle-chi-2025-12-14",
-      "category": "sports",
-      "event": "q:browns vs. bears:2025-12-15",
-      "startDate": "2025-12-06T18:00:00Z",
-      "endDate": "2025-12-15T18:00:00Z",
-      "question": "Browns vs. Bears",
-      "attempts": 0
-    },
-    {
-      "slug": "aec-nfl-buf-ne-2025-12-14",
-      "category": "sports",
-      "event": "q:bills vs. patriots:2025-12-15",
-      "startDate": "2025-12-06T18:00:00Z",
-      "endDate": "2025-12-15T18:00:00Z",
-      "question": "Bills vs. Patriots",
-      "attempts": 0
-    },
-    {
-      "slug": "aec-nfl-nyj-jax-2025-12-14",
-      "category": "sports",
-      "event": "q:jets vs. jaguars:2025-12-15",
-      "startDate": "2025-12-06T18:00:00Z",
-      "endDate": "2025-12-15T18:00:00Z",
-      "question": "Jets vs. Jaguars",
-      "attempts": 0
-    },
-    {
-      "slug": "aec-nfl-lac-kc-2025-12-14",
-      "category": "sports",
-      "event": "q:chargers vs. chiefs:2025-12-15",
-      "startDate": "2025-12-06T18:00:00Z",
-      "endDate": "2025-12-15T18:00:00Z",
-      "question": "Chargers vs. Chiefs",
-      "attempts": 0
-    },
-    {
-      "slug": "aec-nfl-lv-phi-2025-12-14",
-      "category": "sports",
-      "event": "q:raiders vs. eagles:2025-12-15",
-      "startDate": "2025-12-06T18:00:00Z",
-      "endDate": "2025-12-15T18:00:00Z",
-      "question": "Raiders vs. Eagles",
-      "attempts": 0
-    },
-    {
-      "slug": "aec-cfb-army-navy-2025-12-13",
-      "category": "sports",
-      "event": "q:black knights vs. midshipmen:2025-12-14",
-      "startDate": "2025-12-06T20:00:00Z",
-      "endDate": "2025-12-14T20:00:00Z",
-      "question": "Black Knights vs. Midshipmen",
-      "attempts": 0
-    },
-    {
-      "slug": "aec-nfl-ind-sea-2025-12-14",
-      "category": "sports",
-      "event": "q:colts vs. seahawks:2025-12-15",
-      "startDate": "2025-12-06T21:25:00Z",
-      "endDate": "2025-12-15T21:25:00Z",
-      "question": "Colts vs. Seahawks",
-      "attempts": 0
-    },
-    {
-      "slug": "aec-nfl-car-no-2025-12-14",
-      "category": "sports",
-      "event": "q:panthers vs. saints:2025-12-15",
-      "startDate": "2025-12-06T21:25:00Z",
-      "endDate": "2025-12-15T21:25:00Z",
-      "question": "Panthers vs. Saints",
-      "attempts": 0
-    },
-    {
-      "slug": "aec-nfl-gb-den-2025-12-14",
-      "category": "sports",
-      "event": "q:packers vs. broncos:2025-12-15",
-      "startDate": "2025-12-06T21:25:00Z",
-      "endDate": "2025-12-15T21:25:00Z",
-      "question": "Packers vs. Broncos",
-      "attempts": 0
-    },
-    {
-      "slug": "aec-nfl-det-lar-2025-12-14",
-      "category": "sports",
-      "event": "q:lions vs. rams:2025-12-15",
-      "startDate": "2025-12-06T21:25:00Z",
-      "endDate": "2025-12-15T21:25:00Z",
-      "question": "Lions vs. Rams",
-      "attempts": 0
-    },
-    {
-      "slug": "aec-nfl-ten-sf-2025-12-14",
-      "category": "sports",
-      "event": "q:titans vs. 49ers:2025-12-15",
-      "startDate": "2025-12-06T21:25:00Z",
-      "endDate": "2025-12-15T21:25:00Z",
-      "question": "Titans vs. 49ers",
-      "attempts": 0
-    },
     {
       "slug": "aec-nba-mia-orl-2025-12-09",
       "category": "sports",
