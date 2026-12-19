@@ -2,7 +2,7 @@
   "observations": {
     "ipcc-openai-2027-06-30": {
       "anchor": 0.68,
-      "last_seen": 1797619518.3641872,
+      "last_seen": 1797644098.8824143,
       "last_ask": 0.71,
       "last_bid": 0.7,
       "stat_edge_active": false
@@ -331,16 +331,44 @@
     },
     "tec-nfl-afcchamp-2027-01-31-w-cinben": {
       "anchor": 0.16,
-      "last_seen": 1797632947.728479,
+      "last_seen": 1797644096.798533,
       "last_ask": 0.16,
       "last_bid": 0.15,
       "stat_edge_active": false
     },
     "tec-nfl-afcchamp-2027-01-31-w-bufbil": {
       "anchor": 0.33,
-      "last_seen": 1797632947.7977624,
+      "last_seen": 1797644096.922363,
       "last_ask": 0.33,
       "last_bid": 0.32,
+      "stat_edge_active": false
+    },
+    "tec-nba-champ-2027-06-18-w-tor": {
+      "anchor": 0.02,
+      "last_seen": 1797644098.4368138,
+      "last_ask": 0.02,
+      "last_bid": 0.01,
+      "stat_edge_active": false
+    },
+    "tec-nba-champ-2027-06-18-w-sas": {
+      "anchor": 0.27,
+      "last_seen": 1797644098.6814322,
+      "last_ask": 0.27,
+      "last_bid": 0.26,
+      "stat_edge_active": false
+    },
+    "tec-nba-champ-2027-06-18-w-por": {
+      "anchor": 0.02,
+      "last_seen": 1797644098.995493,
+      "last_ask": 0.02,
+      "last_bid": 0.01,
+      "stat_edge_active": false
+    },
+    "tec-nba-champ-2027-06-18-w-phi": {
+      "anchor": 0.1,
+      "last_seen": 1797644099.4670937,
+      "last_ask": 0.1,
+      "last_bid": 0.09,
       "stat_edge_active": false
     }
   },
@@ -2498,9 +2526,45 @@
       "result": null,
       "last_check": 0,
       "settled_at": 0
+    },
+    "tec-nba-champ-2027-06-18-w-tor": {
+      "category": "sports",
+      "p": 0.015,
+      "first_seen": 1797644098.4368043,
+      "end_ts": 1814583600.0,
+      "result": null,
+      "last_check": 0,
+      "settled_at": 0
+    },
+    "tec-nba-champ-2027-06-18-w-sas": {
+      "category": "sports",
+      "p": 0.265,
+      "first_seen": 1797644098.681424,
+      "end_ts": 1814583600.0,
+      "result": null,
+      "last_check": 0,
+      "settled_at": 0
+    },
+    "tec-nba-champ-2027-06-18-w-por": {
+      "category": "sports",
+      "p": 0.015,
+      "first_seen": 1797644098.9954858,
+      "end_ts": 1814583600.0,
+      "result": null,
+      "last_check": 0,
+      "settled_at": 0
+    },
+    "tec-nba-champ-2027-06-18-w-phi": {
+      "category": "sports",
+      "p": 0.095,
+      "first_seen": 1797644099.4670868,
+      "end_ts": 1814583600.0,
+      "result": null,
+      "last_check": 0,
+      "settled_at": 0
     }
   },
-  "upgrade_cursor": 87,
+  "upgrade_cursor": 88,
   "upgrade_price_history": {
     "ipcc-2026ipos-stripe": [
       {
@@ -2780,6 +2844,11 @@
       },
       {
         "t": 1797619516.896334,
+        "ask": 0.71,
+        "bid": 0.7
+      },
+      {
+        "t": 1797644096.5536692,
         "ask": 0.71,
         "bid": 0.7
       }
@@ -3713,11 +3782,21 @@
         "t": 1797632946.9097543,
         "ask": 0.16,
         "bid": 0.15
+      },
+      {
+        "t": 1797644096.5536692,
+        "ask": 0.16,
+        "bid": 0.15
       }
     ],
     "tec-nfl-afcchamp-2027-01-31-w-bufbil": [
       {
         "t": 1797632946.9097543,
+        "ask": 0.33,
+        "bid": 0.32
+      },
+      {
+        "t": 1797644096.5536692,
         "ask": 0.33,
         "bid": 0.32
       }
@@ -3945,6 +4024,34 @@
         "t": 1797632946.9097543,
         "ask": 0.02,
         "bid": 0.01
+      }
+    ],
+    "tec-nba-champ-2027-06-18-w-tor": [
+      {
+        "t": 1797644096.5536692,
+        "ask": 0.02,
+        "bid": 0.01
+      }
+    ],
+    "tec-nba-champ-2027-06-18-w-sas": [
+      {
+        "t": 1797644096.5536692,
+        "ask": 0.27,
+        "bid": 0.26
+      }
+    ],
+    "tec-nba-champ-2027-06-18-w-por": [
+      {
+        "t": 1797644096.5536692,
+        "ask": 0.02,
+        "bid": 0.01
+      }
+    ],
+    "tec-nba-champ-2027-06-18-w-phi": [
+      {
+        "t": 1797644096.5536692,
+        "ask": 0.1,
+        "bid": 0.09
       }
     ]
   },
@@ -5381,9 +5488,14 @@
           "day": 20805,
           "bid": 0.7,
           "ask": 0.71
+        },
+        {
+          "day": 20806,
+          "bid": 0.7,
+          "ask": 0.71
         }
       ],
-      "last_seen": 1797619516.896334,
+      "last_seen": 1797644096.5536692,
       "last_bid": 0.7,
       "last_ask": 0.71
     },
@@ -8502,9 +8614,14 @@
           "day": 20805,
           "bid": 0.15,
           "ask": 0.16
+        },
+        {
+          "day": 20806,
+          "bid": 0.15,
+          "ask": 0.16
         }
       ],
-      "last_seen": 1797632946.9097543,
+      "last_seen": 1797644096.5536692,
       "last_bid": 0.15,
       "last_ask": 0.16
     },
@@ -8525,9 +8642,14 @@
           "day": 20805,
           "bid": 0.32,
           "ask": 0.33
+        },
+        {
+          "day": 20806,
+          "bid": 0.32,
+          "ask": 0.33
         }
       ],
-      "last_seen": 1797632946.9097543,
+      "last_seen": 1797644096.5536692,
       "last_bid": 0.32,
       "last_ask": 0.33
     },
@@ -9111,6 +9233,78 @@
       "last_seen": 1797632946.9097543,
       "last_bid": 0.01,
       "last_ask": 0.02
+    },
+    "tec-nba-champ-2027-06-18-w-tor": {
+      "first_seen": 1797644096.5536692,
+      "first_bid": 0.01,
+      "first_ask": 0.02,
+      "category": "sports",
+      "contract": "2027 NBA Champion \u2014 tor \u2014 Toronto Raptors",
+      "end_date": "2027-07-03T03:00:00Z",
+      "daily": [
+        {
+          "day": 20806,
+          "bid": 0.01,
+          "ask": 0.02
+        }
+      ],
+      "last_seen": 1797644096.5536692,
+      "last_bid": 0.01,
+      "last_ask": 0.02
+    },
+    "tec-nba-champ-2027-06-18-w-sas": {
+      "first_seen": 1797644096.5536692,
+      "first_bid": 0.26,
+      "first_ask": 0.27,
+      "category": "sports",
+      "contract": "2027 NBA Champion \u2014 sas \u2014 San Antonio Spurs",
+      "end_date": "2027-07-03T03:00:00Z",
+      "daily": [
+        {
+          "day": 20806,
+          "bid": 0.26,
+          "ask": 0.27
+        }
+      ],
+      "last_seen": 1797644096.5536692,
+      "last_bid": 0.26,
+      "last_ask": 0.27
+    },
+    "tec-nba-champ-2027-06-18-w-por": {
+      "first_seen": 1797644096.5536692,
+      "first_bid": 0.01,
+      "first_ask": 0.02,
+      "category": "sports",
+      "contract": "2027 NBA Champion \u2014 por \u2014 Portland Trail Blazers",
+      "end_date": "2027-07-03T03:00:00Z",
+      "daily": [
+        {
+          "day": 20806,
+          "bid": 0.01,
+          "ask": 0.02
+        }
+      ],
+      "last_seen": 1797644096.5536692,
+      "last_bid": 0.01,
+      "last_ask": 0.02
+    },
+    "tec-nba-champ-2027-06-18-w-phi": {
+      "first_seen": 1797644096.5536692,
+      "first_bid": 0.09,
+      "first_ask": 0.1,
+      "category": "sports",
+      "contract": "2027 NBA Champion \u2014 phi \u2014 Philadelphia 76ers",
+      "end_date": "2027-07-03T03:00:00Z",
+      "daily": [
+        {
+          "day": 20806,
+          "bid": 0.09,
+          "ask": 0.1
+        }
+      ],
+      "last_seen": 1797644096.5536692,
+      "last_bid": 0.09,
+      "last_ask": 0.1
     }
   },
   "v31_archive": {
@@ -15283,114 +15477,6 @@
   },
   "v31_queue": [
     {
-      "slug": "aec-cbb-iowast-cin-2026-01-17",
-      "category": "sports",
-      "event": "q:iowa state vs. cincinnati:2026-01-18",
-      "startDate": "2026-01-15T19:00:06Z",
-      "endDate": "2026-01-18T19:00:00Z",
-      "question": "Iowa State vs. Cincinnati",
-      "attempts": 0
-    },
-    {
-      "slug": "aec-cbb-yngst-clvst-2026-01-17",
-      "category": "sports",
-      "event": "q:youngstown state vs. cleveland state:2026-01-18",
-      "startDate": "2026-01-15T19:00:06Z",
-      "endDate": "2026-01-18T19:00:00Z",
-      "question": "Youngstown State vs. Cleveland State",
-      "attempts": 0
-    },
-    {
-      "slug": "aec-cbb-buck-colg-2026-01-17",
-      "category": "sports",
-      "event": "q:bucknell vs. colgate:2026-01-18",
-      "startDate": "2026-01-15T19:00:06Z",
-      "endDate": "2026-01-18T19:00:00Z",
-      "question": "Bucknell vs. Colgate",
-      "attempts": 0
-    },
-    {
-      "slug": "aec-cbb-nmxst-del-2026-01-17",
-      "category": "sports",
-      "event": "q:new mexico state vs. delaware:2026-01-18",
-      "startDate": "2026-01-15T19:00:06Z",
-      "endDate": "2026-01-18T19:00:00Z",
-      "question": "New Mexico State vs. Delaware",
-      "attempts": 0
-    },
-    {
-      "slug": "aec-cbb-uwg-flgc-2026-01-17",
-      "category": "sports",
-      "event": "q:west georgia vs. florida gulf coast:2026-01-18",
-      "startDate": "2026-01-15T19:00:06Z",
-      "endDate": "2026-01-18T19:00:00Z",
-      "question": "West Georgia vs. Florida Gulf Coast",
-      "attempts": 0
-    },
-    {
-      "slug": "aec-cbb-smho-flint-2026-01-17",
-      "category": "sports",
-      "event": "q:sam houston vs. florida international:2026-01-18",
-      "startDate": "2026-01-15T19:00:06Z",
-      "endDate": "2026-01-18T19:00:00Z",
-      "question": "Sam Houston vs. Florida International",
-      "attempts": 0
-    },
-    {
-      "slug": "aec-cbb-presb-gardwb-2026-01-17",
-      "category": "sports",
-      "event": "q:presbyterian vs. gardner-webb:2026-01-18",
-      "startDate": "2026-01-15T19:00:06Z",
-      "endDate": "2026-01-18T19:00:00Z",
-      "question": "Presbyterian vs. Gardner-Webb",
-      "attempts": 0
-    },
-    {
-      "slug": "aec-cbb-prnce-harvrd-2026-01-17",
-      "category": "sports",
-      "event": "q:princeton vs. harvard:2026-01-18",
-      "startDate": "2026-01-15T19:00:07Z",
-      "endDate": "2026-01-18T19:00:00Z",
-      "question": "Princeton vs. Harvard",
-      "attempts": 0
-    },
-    {
-      "slug": "aec-cbb-bradly-illst-2026-01-17",
-      "category": "sports",
-      "event": "q:bradley vs. illinois state:2026-01-18",
-      "startDate": "2026-01-15T19:00:07Z",
-      "endDate": "2026-01-18T19:00:00Z",
-      "question": "Bradley vs. Illinois State",
-      "attempts": 0
-    },
-    {
-      "slug": "aec-cbb-iowa-ind-2026-01-17",
-      "category": "sports",
-      "event": "q:iowa vs. indiana:2026-01-18",
-      "startDate": "2026-01-15T19:00:07Z",
-      "endDate": "2026-01-18T19:00:00Z",
-      "question": "Iowa vs. Indiana",
-      "attempts": 0
-    },
-    {
-      "slug": "aec-cbb-det-iupui-2026-01-17",
-      "category": "sports",
-      "event": "q:detroit vs. iu indy:2026-01-18",
-      "startDate": "2026-01-15T19:00:07Z",
-      "endDate": "2026-01-18T19:00:00Z",
-      "question": "Detroit vs. IU Indy",
-      "attempts": 0
-    },
-    {
-      "slug": "aec-cbb-navy-lehi-2026-01-17",
-      "category": "sports",
-      "event": "q:navy vs. lehigh:2026-01-18",
-      "startDate": "2026-01-15T19:00:07Z",
-      "endDate": "2026-01-18T19:00:00Z",
-      "question": "Navy vs. Lehigh",
-      "attempts": 0
-    },
-    {
       "slug": "aec-cbb-siena-manh-2026-01-17",
       "category": "sports",
       "event": "q:siena vs. manhattan:2026-01-18",
@@ -17495,6 +17581,906 @@
       "endDate": "2025-12-31T02:00:00Z",
       "question": "Southern Utah vs. Utah Tech",
       "attempts": 0
+    },
+    {
+      "slug": "aec-cbb-ark-ga-2026-01-17",
+      "category": "sports",
+      "event": "q:arkansas vs. georgia:2026-01-18",
+      "startDate": "2026-01-15T21:00:06Z",
+      "endDate": "2026-01-18T21:00:00Z",
+      "question": "Arkansas vs. Georgia",
+      "attempts": 0
+    },
+    {
+      "slug": "aec-cbb-pvam-jackst-2026-01-17",
+      "category": "sports",
+      "event": "q:prairie view a&m vs. jackson state:2026-01-18",
+      "startDate": "2026-01-15T21:00:06Z",
+      "endDate": "2026-01-18T21:00:00Z",
+      "question": "Prairie View A&M vs. Jackson State",
+      "attempts": 0
+    },
+    {
+      "slug": "aec-cbb-jmad-marsh-2026-01-17",
+      "category": "sports",
+      "event": "q:james madison vs. marshall:2026-01-18",
+      "startDate": "2026-01-15T21:00:07Z",
+      "endDate": "2026-01-18T21:00:00Z",
+      "question": "James Madison vs. Marshall",
+      "attempts": 0
+    },
+    {
+      "slug": "aec-cbb-indst-murst-2026-01-17",
+      "category": "sports",
+      "event": "q:indiana state vs. murray state:2026-01-18",
+      "startDate": "2026-01-15T21:00:07Z",
+      "endDate": "2026-01-18T21:00:00Z",
+      "question": "Indiana State vs. Murray State",
+      "attempts": 0
+    },
+    {
+      "slug": "aec-cbb-merc-ncg-2026-01-17",
+      "category": "sports",
+      "event": "q:mercer vs. uncg:2026-01-18",
+      "startDate": "2026-01-15T21:00:07Z",
+      "endDate": "2026-01-18T21:00:00Z",
+      "question": "Mercer vs. UNCG",
+      "attempts": 0
+    },
+    {
+      "slug": "aec-cbb-lamar-nichls-2026-01-17",
+      "category": "sports",
+      "event": "q:lamar vs. nicholls:2026-01-18",
+      "startDate": "2026-01-15T21:00:07Z",
+      "endDate": "2026-01-18T21:00:00Z",
+      "question": "Lamar vs. Nicholls",
+      "attempts": 0
+    },
+    {
+      "slug": "aec-cbb-nebr-nw-2026-01-17",
+      "category": "sports",
+      "event": "q:nebraska vs. northwestern:2026-01-18",
+      "startDate": "2026-01-15T21:00:07Z",
+      "endDate": "2026-01-18T21:00:00Z",
+      "question": "Nebraska vs. Northwestern",
+      "attempts": 0
+    },
+    {
+      "slug": "aec-cbb-mich-ore-2026-01-17",
+      "category": "sports",
+      "event": "q:michigan vs. oregon:2026-01-18",
+      "startDate": "2026-01-15T21:00:07Z",
+      "endDate": "2026-01-18T21:00:00Z",
+      "question": "Michigan vs. Oregon",
+      "attempts": 0
+    },
+    {
+      "slug": "aec-cbb-loulaf-sala-2026-01-17",
+      "category": "sports",
+      "event": "q:louisiana-lafayette vs. south alabama:2026-01-18",
+      "startDate": "2026-01-15T21:00:07Z",
+      "endDate": "2026-01-18T21:00:00Z",
+      "question": "Louisiana-Lafayette vs. South Alabama",
+      "attempts": 0
+    },
+    {
+      "slug": "aec-cbb-char-stbr-2026-01-17",
+      "category": "sports",
+      "event": "q:charleston vs. stony brook:2026-01-18",
+      "startDate": "2026-01-15T21:00:07Z",
+      "endDate": "2026-01-18T21:00:00Z",
+      "question": "Charleston vs. Stony Brook",
+      "attempts": 0
+    },
+    {
+      "slug": "aec-cbb-rich-stlou-2026-01-17",
+      "category": "sports",
+      "event": "q:richmond vs. saint louis:2026-01-18",
+      "startDate": "2026-01-15T21:00:07Z",
+      "endDate": "2026-01-18T21:00:00Z",
+      "question": "Richmond vs. Saint Louis",
+      "attempts": 0
+    },
+    {
+      "slug": "aec-cbb-mhst-tentch-2026-01-17",
+      "category": "sports",
+      "event": "q:morehead state vs. tennessee tech:2026-01-18",
+      "startDate": "2026-01-15T21:00:07Z",
+      "endDate": "2026-01-18T21:00:00Z",
+      "question": "Morehead State vs. Tennessee Tech",
+      "attempts": 0
+    },
+    {
+      "slug": "aec-cbb-arz-ucf-2026-01-17",
+      "category": "sports",
+      "event": "q:arizona vs. ucf:2026-01-18",
+      "startDate": "2026-01-15T21:00:07Z",
+      "endDate": "2026-01-18T21:00:00Z",
+      "question": "Arizona vs. UCF",
+      "attempts": 0
+    },
+    {
+      "slug": "aec-cbb-txa-utahv-2026-01-17",
+      "category": "sports",
+      "event": "q:ut arlington vs. utah valley:2026-01-18",
+      "startDate": "2026-01-15T21:00:07Z",
+      "endDate": "2026-01-18T21:00:00Z",
+      "question": "UT Arlington vs. Utah Valley",
+      "attempts": 0
+    },
+    {
+      "slug": "aec-nhl-ott-det-2026-01-18",
+      "category": "sports",
+      "event": "q:ott senators vs. det red wings:2026-01-19",
+      "startDate": "2026-01-15T23:00:02Z",
+      "endDate": "2026-01-19T22:00:00Z",
+      "question": "OTT Senators vs. DET Red Wings",
+      "attempts": 0
+    },
+    {
+      "slug": "aec-cbb-morgst-delst-2026-01-17",
+      "category": "sports",
+      "event": "q:morgan state vs. delaware state:2026-01-18",
+      "startDate": "2026-01-15T23:00:07Z",
+      "endDate": "2026-01-18T21:30:00Z",
+      "question": "Morgan State vs. Delaware State",
+      "attempts": 0
+    },
+    {
+      "slug": "aec-cbb-txamc-houbap-2026-01-17",
+      "category": "sports",
+      "event": "q:east texas a&m vs. houston christian:2026-01-18",
+      "startDate": "2026-01-15T23:00:07Z",
+      "endDate": "2026-01-18T21:30:00Z",
+      "question": "East Texas A&M vs. Houston Christian",
+      "attempts": 0
+    },
+    {
+      "slug": "aec-cbb-coppst-mdes-2026-01-17",
+      "category": "sports",
+      "event": "q:coppin state vs. maryland eastern shore:2026-01-18",
+      "startDate": "2026-01-15T23:00:07Z",
+      "endDate": "2026-01-18T21:30:00Z",
+      "question": "Coppin State vs. Maryland Eastern Shore",
+      "attempts": 0
+    },
+    {
+      "slug": "aec-cbb-howrd-ncc-2026-01-17",
+      "category": "sports",
+      "event": "q:howard vs. north carolina central:2026-01-18",
+      "startDate": "2026-01-15T23:00:07Z",
+      "endDate": "2026-01-18T21:30:00Z",
+      "question": "Howard vs. North Carolina Central",
+      "attempts": 0
+    },
+    {
+      "slug": "aec-cbb-norfst-scarst-2026-01-17",
+      "category": "sports",
+      "event": "q:norfolk state vs. south carolina state:2026-01-18",
+      "startDate": "2026-01-15T23:00:07Z",
+      "endDate": "2026-01-18T21:30:00Z",
+      "question": "Norfolk State vs. South Carolina State",
+      "attempts": 0
+    },
+    {
+      "slug": "aec-cbb-selou-tamu-2026-01-17",
+      "category": "sports",
+      "event": "q:southeastern louisiana vs. texas a&m-corpus christi:2026-01-18",
+      "startDate": "2026-01-15T23:00:07Z",
+      "endDate": "2026-01-18T21:30:00Z",
+      "question": "Southeastern Louisiana vs. Texas A&M-Corpus Christi",
+      "attempts": 0
+    },
+    {
+      "slug": "aec-cbb-usi-tenst-2026-01-17",
+      "category": "sports",
+      "event": "q:southern indiana vs. tennessee state:2026-01-18",
+      "startDate": "2026-01-15T23:00:07Z",
+      "endDate": "2026-01-18T21:30:00Z",
+      "question": "Southern Indiana vs. Tennessee State",
+      "attempts": 0
+    },
+    {
+      "slug": "aec-cbb-jac-tmrt-2026-01-17",
+      "category": "sports",
+      "event": "q:lindenwood vs. ut martin:2026-01-18",
+      "startDate": "2026-01-15T23:00:07Z",
+      "endDate": "2026-01-18T21:30:00Z",
+      "question": "Lindenwood vs. UT Martin",
+      "attempts": 0
+    },
+    {
+      "slug": "aec-cbb-arkst-troy-2026-01-17",
+      "category": "sports",
+      "event": "q:arkansas state vs. troy:2026-01-18",
+      "startDate": "2026-01-15T23:00:07Z",
+      "endDate": "2026-01-18T21:30:00Z",
+      "question": "Arkansas State vs. Troy",
+      "attempts": 0
+    },
+    {
+      "slug": "aec-cbb-soumis-txst-2026-01-17",
+      "category": "sports",
+      "event": "q:southern miss vs. texas state:2026-01-18",
+      "startDate": "2026-01-15T23:00:07Z",
+      "endDate": "2026-01-18T21:30:00Z",
+      "question": "Southern Miss vs. Texas State",
+      "attempts": 0
+    },
+    {
+      "slug": "aec-cbb-siue-semst-2026-01-17",
+      "category": "sports",
+      "event": "q:siue vs. southeast missouri state:2026-01-18",
+      "startDate": "2026-01-15T23:00:07Z",
+      "endDate": "2026-01-18T21:45:00Z",
+      "question": "SIUE vs. Southeast Missouri State",
+      "attempts": 0
+    },
+    {
+      "slug": "aec-cbb-woff-furman-2026-01-17",
+      "category": "sports",
+      "event": "q:wofford vs. furman:2026-01-18",
+      "startDate": "2026-01-15T23:00:07Z",
+      "endDate": "2026-01-18T22:00:00Z",
+      "question": "Wofford vs. Furman",
+      "attempts": 0
+    },
+    {
+      "slug": "aec-cbb-south-grmbst-2026-01-17",
+      "category": "sports",
+      "event": "q:southern vs. grambling state:2026-01-18",
+      "startDate": "2026-01-15T23:00:07Z",
+      "endDate": "2026-01-18T22:00:00Z",
+      "question": "Southern vs. Grambling State",
+      "attempts": 0
+    },
+    {
+      "slug": "aec-cbb-nwst-incar-2026-01-17",
+      "category": "sports",
+      "event": "q:northwestern state vs. incarnate word:2026-01-18",
+      "startDate": "2026-01-15T23:00:07Z",
+      "endDate": "2026-01-18T22:00:00Z",
+      "question": "Northwestern State vs. Incarnate Word",
+      "attempts": 0
+    },
+    {
+      "slug": "aec-cbb-loutch-jaxst-2026-01-17",
+      "category": "sports",
+      "event": "q:louisiana tech vs. jacksonville state:2026-01-18",
+      "startDate": "2026-01-15T23:00:07Z",
+      "endDate": "2026-01-18T22:00:00Z",
+      "question": "Louisiana Tech vs. Jacksonville State",
+      "attempts": 0
+    },
+    {
+      "slug": "aec-cbb-narz-portst-2026-01-17",
+      "category": "sports",
+      "event": "q:northern arizona vs. portland state:2026-01-18",
+      "startDate": "2026-01-15T23:00:07Z",
+      "endDate": "2026-01-18T22:00:00Z",
+      "question": "Northern Arizona vs. Portland State",
+      "attempts": 0
+    },
+    {
+      "slug": "aec-cbb-unlv-sjst-2026-01-17",
+      "category": "sports",
+      "event": "q:unlv vs. san jose state:2026-01-18",
+      "startDate": "2026-01-15T23:00:08Z",
+      "endDate": "2026-01-18T22:00:00Z",
+      "question": "UNLV vs. San Jose State",
+      "attempts": 0
+    },
+    {
+      "slug": "aec-cbb-ucirv-ucdv-2026-01-17",
+      "category": "sports",
+      "event": "q:uc irvine vs. uc davis:2026-01-18",
+      "startDate": "2026-01-15T23:00:08Z",
+      "endDate": "2026-01-18T22:00:00Z",
+      "question": "UC Irvine vs. UC Davis",
+      "attempts": 0
+    },
+    {
+      "slug": "aec-cbb-umkc-sdkst-2026-01-17",
+      "category": "sports",
+      "event": "q:kansas city vs. south dakota state:2026-01-18",
+      "startDate": "2026-01-15T23:00:08Z",
+      "endDate": "2026-01-18T22:15:00Z",
+      "question": "Kansas City vs. South Dakota State",
+      "attempts": 0
+    },
+    {
+      "slug": "aec-cbb-mcnst-utrgv-2026-01-17",
+      "category": "sports",
+      "event": "q:mcneese state vs. texas-rio grande valley:2026-01-18",
+      "startDate": "2026-01-15T23:00:08Z",
+      "endDate": "2026-01-18T22:30:00Z",
+      "question": "McNeese State vs. Texas-Rio Grande Valley",
+      "attempts": 0
+    },
+    {
+      "slug": "aec-cbb-sc-aubrn-2026-01-17",
+      "category": "sports",
+      "event": "q:south carolina vs. auburn:2026-01-18",
+      "startDate": "2026-01-15T23:00:08Z",
+      "endDate": "2026-01-18T23:00:00Z",
+      "question": "South Carolina vs. Auburn",
+      "attempts": 0
+    },
+    {
+      "slug": "aec-cbb-wake-flst-2026-01-17",
+      "category": "sports",
+      "event": "q:wake forest vs. florida state:2026-01-18",
+      "startDate": "2026-01-15T23:00:08Z",
+      "endDate": "2026-01-18T23:00:00Z",
+      "question": "Wake Forest vs. Florida State",
+      "attempts": 0
+    },
+    {
+      "slug": "aec-cbb-ewash-idhst-2026-01-17",
+      "category": "sports",
+      "event": "q:eastern washington vs. idaho state:2026-01-18",
+      "startDate": "2026-01-15T23:00:08Z",
+      "endDate": "2026-01-18T23:00:00Z",
+      "question": "Eastern Washington vs. Idaho State",
+      "attempts": 0
+    },
+    {
+      "slug": "aec-cbb-bcook-msvlst-2026-01-17",
+      "category": "sports",
+      "event": "q:bethune-cookman vs. mississippi valley state:2026-01-18",
+      "startDate": "2026-01-15T23:00:08Z",
+      "endDate": "2026-01-18T23:00:00Z",
+      "question": "Bethune-Cookman vs. Mississippi Valley State",
+      "attempts": 0
+    },
+    {
+      "slug": "aec-cbb-msrst-mtnst-2026-01-17",
+      "category": "sports",
+      "event": "q:missouri state vs. middle tennessee:2026-01-18",
+      "startDate": "2026-01-15T23:00:08Z",
+      "endDate": "2026-01-18T23:00:00Z",
+      "question": "Missouri State vs. Middle Tennessee",
+      "attempts": 0
+    },
+    {
+      "slug": "aec-cbb-sfaus-no-2026-01-17",
+      "category": "sports",
+      "event": "q:stephen f. austin vs. new orleans:2026-01-18",
+      "startDate": "2026-01-15T23:00:08Z",
+      "endDate": "2026-01-18T23:00:00Z",
+      "question": "Stephen F. Austin vs. New Orleans",
+      "attempts": 0
+    },
+    {
+      "slug": "aec-cbb-pacfc-oregst-2026-01-17",
+      "category": "sports",
+      "event": "q:pacific vs. oregon state:2026-01-18",
+      "startDate": "2026-01-15T23:00:08Z",
+      "endDate": "2026-01-18T23:00:00Z",
+      "question": "Pacific vs. Oregon State",
+      "attempts": 0
+    },
+    {
+      "slug": "aec-cbb-duke-stan-2026-01-17",
+      "category": "sports",
+      "event": "q:duke vs. stanford:2026-01-18",
+      "startDate": "2026-01-15T23:00:08Z",
+      "endDate": "2026-01-18T23:00:00Z",
+      "question": "Duke vs. Stanford",
+      "attempts": 0
+    },
+    {
+      "slug": "aec-cbb-txam-tx-2026-01-17",
+      "category": "sports",
+      "event": "q:texas a&m vs. texas:2026-01-18",
+      "startDate": "2026-01-15T23:00:08Z",
+      "endDate": "2026-01-18T23:00:00Z",
+      "question": "Texas A&M vs. Texas",
+      "attempts": 0
+    },
+    {
+      "slug": "aec-cbb-pur-usc-2026-01-17",
+      "category": "sports",
+      "event": "q:purdue vs. usc:2026-01-18",
+      "startDate": "2026-01-15T23:00:08Z",
+      "endDate": "2026-01-18T23:00:00Z",
+      "question": "Purdue vs. USC",
+      "attempts": 0
+    },
+    {
+      "slug": "aec-cbb-col-wvir-2026-01-17",
+      "category": "sports",
+      "event": "q:colorado vs. west virginia:2026-01-18",
+      "startDate": "2026-01-15T23:00:09Z",
+      "endDate": "2026-01-18T23:00:00Z",
+      "question": "Colorado vs. West Virginia",
+      "attempts": 0
+    },
+    {
+      "slug": "aec-nba-bkn-chi-2026-01-18",
+      "category": "sports",
+      "event": "q:brooklyn vs. chicago:2026-01-20",
+      "startDate": "2026-01-16T00:00:02Z",
+      "endDate": "2026-01-20T00:00:00Z",
+      "question": "Brooklyn vs. Chicago",
+      "attempts": 0
+    },
+    {
+      "slug": "aec-nba-no-hou-2026-01-18",
+      "category": "sports",
+      "event": "q:new orleans vs. houston:2026-01-20",
+      "startDate": "2026-01-16T00:00:02Z",
+      "endDate": "2026-01-20T00:00:00Z",
+      "question": "New Orleans vs. Houston",
+      "attempts": 0
+    },
+    {
+      "slug": "aec-cbb-flam-arpb-2026-01-17",
+      "category": "sports",
+      "event": "q:florida a&m vs. arkansas-pine bluff:2026-01-18",
+      "startDate": "2026-01-16T00:00:08Z",
+      "endDate": "2026-01-18T23:30:00Z",
+      "question": "Florida A&M vs. Arkansas-Pine Bluff",
+      "attempts": 0
+    },
+    {
+      "slug": "aec-cbb-bella-ekent-2026-01-17",
+      "category": "sports",
+      "event": "q:bellarmine vs. eastern kentucky:2026-01-19",
+      "startDate": "2026-01-16T00:00:08Z",
+      "endDate": "2026-01-19T00:00:00Z",
+      "question": "Bellarmine vs. Eastern Kentucky",
+      "attempts": 0
+    },
+    {
+      "slug": "aec-cbb-liub-fairdk-2026-01-17",
+      "category": "sports",
+      "event": "q:liu vs. fairleigh dickinson:2026-01-19",
+      "startDate": "2026-01-16T00:00:08Z",
+      "endDate": "2026-01-19T00:00:00Z",
+      "question": "LIU vs. Fairleigh Dickinson",
+      "attempts": 0
+    },
+    {
+      "slug": "aec-cbb-wyom-frest-2026-01-17",
+      "category": "sports",
+      "event": "q:wyoming vs. fresno state:2026-01-19",
+      "startDate": "2026-01-16T00:00:08Z",
+      "endDate": "2026-01-19T00:00:00Z",
+      "question": "Wyoming vs. Fresno State",
+      "attempts": 0
+    },
+    {
+      "slug": "aec-cbb-scup-hpnt-2026-01-17",
+      "category": "sports",
+      "event": "q:usc upstate vs. high point:2026-01-19",
+      "startDate": "2026-01-16T00:00:08Z",
+      "endDate": "2026-01-19T00:00:00Z",
+      "question": "USC Upstate vs. High Point",
+      "attempts": 0
+    },
+    {
+      "slug": "aec-cbb-ausp-lipsc-2026-01-17",
+      "category": "sports",
+      "event": "q:austin peay vs. lipscomb:2026-01-19",
+      "startDate": "2026-01-16T00:00:08Z",
+      "endDate": "2026-01-19T00:00:00Z",
+      "question": "Austin Peay vs. Lipscomb",
+      "attempts": 0
+    },
+    {
+      "slug": "aec-cbb-camp-ncw-2026-01-17",
+      "category": "sports",
+      "event": "q:campbell vs. uncw:2026-01-19",
+      "startDate": "2026-01-16T00:00:08Z",
+      "endDate": "2026-01-19T00:00:00Z",
+      "question": "Campbell vs. UNCW",
+      "attempts": 0
+    },
+    {
+      "slug": "aec-cbb-robms-nkent-2026-01-17",
+      "category": "sports",
+      "event": "q:robert morris vs. northern kentucky:2026-01-19",
+      "startDate": "2026-01-16T00:00:08Z",
+      "endDate": "2026-01-19T00:00:00Z",
+      "question": "Robert Morris vs. Northern Kentucky",
+      "attempts": 0
+    },
+    {
+      "slug": "aec-cbb-stmry-sanclr-2026-01-17",
+      "category": "sports",
+      "event": "q:saint mary's vs. santa clara:2026-01-19",
+      "startDate": "2026-01-16T00:00:08Z",
+      "endDate": "2026-01-19T00:00:00Z",
+      "question": "Saint Mary's vs. Santa Clara",
+      "attempts": 0
+    },
+    {
+      "slug": "aec-cbb-belm-sill-2026-01-17",
+      "category": "sports",
+      "event": "q:belmont vs. southern illinois:2026-01-19",
+      "startDate": "2026-01-16T00:00:08Z",
+      "endDate": "2026-01-19T00:00:00Z",
+      "question": "Belmont vs. Southern Illinois",
+      "attempts": 0
+    },
+    {
+      "slug": "aec-cbb-cita-vamil-2026-01-17",
+      "category": "sports",
+      "event": "q:the citadel vs. vmi:2026-01-19",
+      "startDate": "2026-01-16T00:00:08Z",
+      "endDate": "2026-01-19T00:00:00Z",
+      "question": "The Citadel vs. VMI",
+      "attempts": 0
+    },
+    {
+      "slug": "aec-nhl-stl-edm-2026-01-18",
+      "category": "sports",
+      "event": "q:stl blues vs. edm oilers:2026-01-20",
+      "startDate": "2026-01-16T01:00:04Z",
+      "endDate": "2026-01-20T01:00:00Z",
+      "question": "STL Blues vs. EDM Oilers",
+      "attempts": 0
+    },
+    {
+      "slug": "aec-nba-cha-den-2026-01-18",
+      "category": "sports",
+      "event": "q:charlotte vs. denver:2026-06-25",
+      "startDate": "2026-01-16T01:00:05Z",
+      "endDate": "2026-06-25T00:00:00Z",
+      "question": "Charlotte vs. Denver",
+      "attempts": 0
+    },
+    {
+      "slug": "aec-cbb-lbst-csunr-2026-01-17",
+      "category": "sports",
+      "event": "q:long beach state vs. csun:2026-01-19",
+      "startDate": "2026-01-16T01:00:10Z",
+      "endDate": "2026-01-19T01:00:00Z",
+      "question": "Long Beach State vs. CSUN",
+      "attempts": 0
+    },
+    {
+      "slug": "aec-cbb-neom-oral-2026-01-17",
+      "category": "sports",
+      "event": "q:omaha vs. oral roberts:2026-01-19",
+      "startDate": "2026-01-16T01:00:10Z",
+      "endDate": "2026-01-19T01:00:00Z",
+      "question": "Omaha vs. Oral Roberts",
+      "attempts": 0
+    },
+    {
+      "slug": "aec-cbb-lou-pitt-2026-01-17",
+      "category": "sports",
+      "event": "q:louisville vs. pittsburgh:2026-01-19",
+      "startDate": "2026-01-16T01:00:10Z",
+      "endDate": "2026-01-19T01:00:00Z",
+      "question": "Louisville vs. Pittsburgh",
+      "attempts": 0
+    },
+    {
+      "slug": "aec-cbb-nmx-sdst-2026-01-17",
+      "category": "sports",
+      "event": "q:new mexico vs. san diego state:2026-01-19",
+      "startDate": "2026-01-16T01:00:10Z",
+      "endDate": "2026-01-19T01:00:00Z",
+      "question": "New Mexico vs. San Diego State",
+      "attempts": 0
+    },
+    {
+      "slug": "aec-cbb-byu-txtech-2026-01-17",
+      "category": "sports",
+      "event": "q:byu vs. texas tech:2026-01-19",
+      "startDate": "2026-01-16T01:00:10Z",
+      "endDate": "2026-01-19T01:00:00Z",
+      "question": "BYU vs. Texas Tech",
+      "attempts": 0
+    },
+    {
+      "slug": "aec-cbb-csufl-ucrvs-2026-01-17",
+      "category": "sports",
+      "event": "q:cal state fullerton vs. uc riverside:2026-01-19",
+      "startDate": "2026-01-16T01:00:10Z",
+      "endDate": "2026-01-19T01:00:00Z",
+      "question": "Cal State Fullerton vs. UC Riverside",
+      "attempts": 0
+    },
+    {
+      "slug": "aec-cbb-stjohn-vill-2026-01-17",
+      "category": "sports",
+      "event": "q:st. john's vs. villanova:2026-01-19",
+      "startDate": "2026-01-16T01:00:10Z",
+      "endDate": "2026-01-19T01:00:00Z",
+      "question": "St. John's vs. Villanova",
+      "attempts": 0
+    },
+    {
+      "slug": "aec-nba-por-sac-2026-01-18",
+      "category": "sports",
+      "event": "q:portland vs. sacramento:2026-01-20",
+      "startDate": "2026-01-16T02:00:57Z",
+      "endDate": "2026-01-20T02:00:00Z",
+      "question": "Portland vs. Sacramento",
+      "attempts": 0
+    },
+    {
+      "slug": "aec-cbb-miss-mspst-2026-01-17",
+      "category": "sports",
+      "event": "q:ole miss vs. mississippi state:2026-01-19",
+      "startDate": "2026-01-16T02:03:04Z",
+      "endDate": "2026-01-19T01:30:00Z",
+      "question": "Ole Miss vs. Mississippi State",
+      "attempts": 0
+    },
+    {
+      "slug": "aec-cbb-abchr-sutah-2026-01-17",
+      "category": "sports",
+      "event": "q:abilene christian vs. southern utah:2026-01-19",
+      "startDate": "2026-01-16T02:03:10Z",
+      "endDate": "2026-01-19T01:30:00Z",
+      "question": "Abilene Christian vs. Southern Utah",
+      "attempts": 0
+    },
+    {
+      "slug": "aec-cbb-tarl-dxst-2026-01-17",
+      "category": "sports",
+      "event": "q:tarleton state vs. utah tech:2026-01-19",
+      "startDate": "2026-01-16T02:03:15Z",
+      "endDate": "2026-01-19T02:00:00Z",
+      "question": "Tarleton State vs. Utah Tech",
+      "attempts": 0
+    },
+    {
+      "slug": "aec-cbb-port-loymry-2026-01-17",
+      "category": "sports",
+      "event": "q:portland vs. loyola marymount:2026-01-19",
+      "startDate": "2026-01-16T02:03:18Z",
+      "endDate": "2026-01-19T02:00:00Z",
+      "question": "Portland vs. Loyola Marymount",
+      "attempts": 0
+    },
+    {
+      "slug": "aec-cbb-mont-monst-2026-01-17",
+      "category": "sports",
+      "event": "q:montana vs. montana state:2026-01-19",
+      "startDate": "2026-01-16T02:03:22Z",
+      "endDate": "2026-01-19T02:00:00Z",
+      "question": "Montana vs. Montana State",
+      "attempts": 0
+    },
+    {
+      "slug": "aec-cbb-hawaii-uscb-2026-01-17",
+      "category": "sports",
+      "event": "q:hawaii vs. uc santa barbara:2026-01-19",
+      "startDate": "2026-01-16T02:03:24Z",
+      "endDate": "2026-01-19T02:00:00Z",
+      "question": "Hawaii vs. UC Santa Barbara",
+      "attempts": 0
+    },
+    {
+      "slug": "aec-cbb-idaho-webst-2026-01-17",
+      "category": "sports",
+      "event": "q:idaho vs. weber state:2026-01-19",
+      "startDate": "2026-01-16T02:03:27Z",
+      "endDate": "2026-01-19T02:00:00Z",
+      "question": "Idaho vs. Weber State",
+      "attempts": 0
+    },
+    {
+      "slug": "aec-nba-tor-lal-2026-01-18",
+      "category": "sports",
+      "event": "q:toronto vs. los angeles l:2026-01-20",
+      "startDate": "2026-01-16T03:00:02Z",
+      "endDate": "2026-01-20T02:30:00Z",
+      "question": "Toronto vs. Los Angeles L",
+      "attempts": 0
+    },
+    {
+      "slug": "aec-cbb-kanst-okst-2026-01-17",
+      "category": "sports",
+      "event": "q:kansas state vs. oklahoma state:2026-01-19",
+      "startDate": "2026-01-16T03:00:07Z",
+      "endDate": "2026-01-19T03:00:00Z",
+      "question": "Kansas State vs. Oklahoma State",
+      "attempts": 0
+    },
+    {
+      "slug": "aec-cbb-ncol-sacst-2026-01-17",
+      "category": "sports",
+      "event": "q:northern colorado vs. sacramento state:2026-01-19",
+      "startDate": "2026-01-16T03:00:08Z",
+      "endDate": "2026-01-19T03:00:00Z",
+      "question": "Northern Colorado vs. Sacramento State",
+      "attempts": 0
+    },
+    {
+      "slug": "aec-cbb-gnzg-sea-2026-01-17",
+      "category": "sports",
+      "event": "q:gonzaga vs. seattle:2026-01-19",
+      "startDate": "2026-01-16T03:00:08Z",
+      "endDate": "2026-01-19T03:00:00Z",
+      "question": "Gonzaga vs. Seattle",
+      "attempts": 0
+    },
+    {
+      "slug": "aec-cbb-mst-wash-2026-01-17",
+      "category": "sports",
+      "event": "q:michigan state vs. washington:2026-01-18",
+      "startDate": "2026-01-16T15:00:07Z",
+      "endDate": "2026-01-18T23:00:00Z",
+      "question": "Michigan State vs. Washington",
+      "attempts": 0
+    },
+    {
+      "slug": "aec-cbb-pennst-mary-2026-01-18",
+      "category": "sports",
+      "event": "q:penn state vs. maryland:2026-01-19",
+      "startDate": "2026-01-16T17:00:06Z",
+      "endDate": "2026-01-19T17:00:00Z",
+      "question": "Penn State vs. Maryland",
+      "attempts": 0
+    },
+    {
+      "slug": "aec-cbb-flatl-templ-2026-01-18",
+      "category": "sports",
+      "event": "q:florida atlantic vs. temple:2026-01-19",
+      "startDate": "2026-01-16T17:00:06Z",
+      "endDate": "2026-01-19T17:00:00Z",
+      "question": "Florida Atlantic vs. Temple",
+      "attempts": 0
+    },
+    {
+      "slug": "aec-nba-mil-atl-2026-01-19",
+      "category": "sports",
+      "event": "q:milwaukee vs. atlanta:2026-01-20",
+      "startDate": "2026-01-16T18:00:03Z",
+      "endDate": "2026-01-20T18:00:00Z",
+      "question": "Milwaukee vs. Atlanta",
+      "attempts": 0
+    },
+    {
+      "slug": "aec-cbb-amercn-army-2026-01-18",
+      "category": "sports",
+      "event": "q:american vs. army:2026-01-19",
+      "startDate": "2026-01-16T18:00:09Z",
+      "endDate": "2026-01-19T18:00:00Z",
+      "question": "American vs. Army",
+      "attempts": 0
+    },
+    {
+      "slug": "aec-nhl-buf-car-2026-01-19",
+      "category": "sports",
+      "event": "q:buf sabres vs. car hurricanes:2026-01-20",
+      "startDate": "2026-01-16T19:00:01Z",
+      "endDate": "2026-01-20T18:30:00Z",
+      "question": "BUF Sabres vs. CAR Hurricanes",
+      "attempts": 0
+    },
+    {
+      "slug": "aec-cbb-charlt-ecar-2026-01-18",
+      "category": "sports",
+      "event": "q:charlotte vs. east carolina:2026-01-19",
+      "startDate": "2026-01-16T19:00:07Z",
+      "endDate": "2026-01-19T19:00:00Z",
+      "question": "Charlotte vs. East Carolina",
+      "attempts": 0
+    },
+    {
+      "slug": "aec-cbb-oak-gb-2026-01-18",
+      "category": "sports",
+      "event": "q:oakland vs. green bay:2026-01-19",
+      "startDate": "2026-01-16T19:00:07Z",
+      "endDate": "2026-01-19T19:00:00Z",
+      "question": "Oakland vs. Green Bay",
+      "attempts": 0
+    },
+    {
+      "slug": "aec-cbb-wbd-ipfw-2026-01-18",
+      "category": "sports",
+      "event": "q:milwaukee vs. purdue fort wayne:2026-01-19",
+      "startDate": "2026-01-16T19:00:07Z",
+      "endDate": "2026-01-19T19:00:00Z",
+      "question": "Milwaukee vs. Purdue Fort Wayne",
+      "attempts": 0
+    },
+    {
+      "slug": "aec-cbb-wichst-sfl-2026-01-18",
+      "category": "sports",
+      "event": "q:wichita state vs. south florida:2026-01-19",
+      "startDate": "2026-01-16T19:00:07Z",
+      "endDate": "2026-01-19T19:00:00Z",
+      "question": "Wichita State vs. South Florida",
+      "attempts": 0
+    },
+    {
+      "slug": "aec-nba-okc-cle-2026-01-19",
+      "category": "sports",
+      "event": "q:oklahoma city vs. cleveland:2026-01-20",
+      "startDate": "2026-01-16T20:00:01Z",
+      "endDate": "2026-01-20T19:30:00Z",
+      "question": "Oklahoma City vs. Cleveland",
+      "attempts": 0
+    },
+    {
+      "slug": "aec-nba-lac-was-2026-01-19",
+      "category": "sports",
+      "event": "q:los angeles c vs. washington:2026-01-20",
+      "startDate": "2026-01-16T20:00:02Z",
+      "endDate": "2026-01-20T20:00:00Z",
+      "question": "Los Angeles C vs. Washington",
+      "attempts": 0
+    },
+    {
+      "slug": "aec-cbb-tulsa-uab-2026-01-18",
+      "category": "sports",
+      "event": "q:tulsa vs. uab:2026-01-19",
+      "startDate": "2026-01-16T20:00:06Z",
+      "endDate": "2026-01-19T20:00:00Z",
+      "question": "Tulsa vs. UAB",
+      "attempts": 0
+    },
+    {
+      "slug": "aec-nhl-was-col-2026-01-19",
+      "category": "sports",
+      "event": "q:was capitals vs. col avalanche:2026-01-20",
+      "startDate": "2026-01-16T21:00:03Z",
+      "endDate": "2026-01-20T21:00:00Z",
+      "question": "WAS Capitals vs. COL Avalanche",
+      "attempts": 0
+    },
+    {
+      "slug": "aec-nhl-pit-sea-2026-01-19",
+      "category": "sports",
+      "event": "q:pit penguins vs. sea kraken:2026-01-20",
+      "startDate": "2026-01-16T23:00:01Z",
+      "endDate": "2026-01-20T22:00:00Z",
+      "question": "PIT Penguins vs. SEA Kraken",
+      "attempts": 0
+    },
+    {
+      "slug": "aec-nba-dal-ny-2026-01-19",
+      "category": "sports",
+      "event": "q:dallas vs. new york:2026-01-20",
+      "startDate": "2026-01-16T23:00:02Z",
+      "endDate": "2026-01-20T22:00:00Z",
+      "question": "Dallas vs. New York",
+      "attempts": 0
+    },
+    {
+      "slug": "aec-nhl-sj-fla-2026-01-19",
+      "category": "sports",
+      "event": "q:sj sharks vs. fla panthers:2026-01-20",
+      "startDate": "2026-01-16T23:00:02Z",
+      "endDate": "2026-01-20T23:00:00Z",
+      "question": "SJ Sharks vs. FLA Panthers",
+      "attempts": 0
+    },
+    {
+      "slug": "aec-nba-uta-sa-2026-01-19",
+      "category": "sports",
+      "event": "q:utah vs. san antonio:2026-01-20",
+      "startDate": "2026-01-16T23:00:02Z",
+      "endDate": "2026-01-20T22:00:00Z",
+      "question": "Utah vs. San Antonio",
+      "attempts": 0
+    },
+    {
+      "slug": "aec-cbb-ntx-tulane-2026-01-18",
+      "category": "sports",
+      "event": "q:north texas vs. tulane:2026-01-19",
+      "startDate": "2026-01-16T23:00:07Z",
+      "endDate": "2026-01-19T22:00:00Z",
+      "question": "North Texas vs. Tulane",
+      "attempts": 0
+    },
+    {
+      "slug": "aec-cbb-utsa-mphs-2026-01-18",
+      "category": "sports",
+      "event": "q:utsa vs. memphis:2026-01-19",
+      "startDate": "2026-01-16T23:00:07Z",
+      "endDate": "2026-01-19T23:00:00Z",
+      "question": "UTSA vs. Memphis",
+      "attempts": 0
     }
   ],
   "v31_failed": {
@@ -18005,10 +18991,22 @@
     "aec-cbb-syra-boscol-2026-01-17": "no_safe_early_quote:short_market_duration",
     "aec-cbb-colmb-brown-2026-01-17": "no_safe_early_quote:short_market_duration",
     "aec-cbb-nfl-cark-2026-01-17": "no_safe_early_quote:short_market_duration",
-    "aec-cbb-lemyn-chist-2026-01-17": "no_safe_early_quote:short_market_duration"
+    "aec-cbb-lemyn-chist-2026-01-17": "no_safe_early_quote:short_market_duration",
+    "aec-cbb-iowast-cin-2026-01-17": "no_safe_early_quote:short_market_duration",
+    "aec-cbb-yngst-clvst-2026-01-17": "no_safe_early_quote:short_market_duration",
+    "aec-cbb-buck-colg-2026-01-17": "no_safe_early_quote:short_market_duration",
+    "aec-cbb-nmxst-del-2026-01-17": "no_safe_early_quote:short_market_duration",
+    "aec-cbb-uwg-flgc-2026-01-17": "no_safe_early_quote:short_market_duration",
+    "aec-cbb-smho-flint-2026-01-17": "no_safe_early_quote:short_market_duration",
+    "aec-cbb-presb-gardwb-2026-01-17": "no_safe_early_quote:short_market_duration",
+    "aec-cbb-prnce-harvrd-2026-01-17": "no_safe_early_quote:short_market_duration",
+    "aec-cbb-bradly-illst-2026-01-17": "no_safe_early_quote:short_market_duration",
+    "aec-cbb-iowa-ind-2026-01-17": "no_safe_early_quote:short_market_duration",
+    "aec-cbb-det-iupui-2026-01-17": "no_safe_early_quote:short_market_duration",
+    "aec-cbb-navy-lehi-2026-01-17": "no_safe_early_quote:short_market_duration"
   },
   "v31_offset": 600,
-  "v31_last_list": 1797514282.58792,
+  "v31_last_list": 1797644092.7452657,
   "v321_legacy_recheck_done": true,
   "v322_diagnostic_recheck_done": true,
   "v33_recovery_recheck_done": true,
@@ -18026,9 +19024,9 @@
       "exhausted": false
     },
     {
-      "offset": 2700,
+      "offset": 2800,
       "exhausted": false
     }
   ],
-  "v33_next_lane": 3
+  "v33_next_lane": 0
 }
