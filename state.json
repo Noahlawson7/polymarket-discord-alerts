@@ -2,9 +2,9 @@
   "observations": {
     "ipcc-openai-2027-06-30": {
       "anchor": 0.68,
-      "last_seen": 1797776113.7677357,
-      "last_ask": 0.71,
-      "last_bid": 0.68,
+      "last_seen": 1797803694.9739013,
+      "last_ask": 0.7,
+      "last_bid": 0.67,
       "stat_edge_active": false
     },
     "ipcc-2026ipos-revolut": {
@@ -433,6 +433,13 @@
       "last_ask": 0.02,
       "last_bid": 0.01,
       "stat_edge_active": false
+    },
+    "aachc-ufc-welterw-2026-12-31-champ-islmak": {
+      "anchor": 0.99,
+      "last_seen": 1797803695.7230194,
+      "last_ask": 0.99,
+      "last_bid": 0.97,
+      "stat_edge_active": false
     }
   },
   "seen_slugs": [
@@ -656,6 +663,10 @@
     "tec-nba-champ-2027-06-18-w-tor",
     "tec-nba-champ-2027-06-18-w-uta",
     "tec-nba-champ-2027-06-18-w-was",
+    "tec-nba-eastconf-2027-05-19-w-cle",
+    "tec-nba-eastconf-2027-05-19-w-det",
+    "tec-nba-eastconf-2027-05-19-w-ind",
+    "tec-nba-eastconf-2027-05-19-w-mia",
     "tec-nba-eastconf-2027-05-19-w-mil",
     "tec-nba-eastconf-2027-05-19-w-nyk",
     "tec-nba-eastconf-2027-05-19-w-orl",
@@ -1000,7 +1011,7 @@
     "usgcc-aliens-12-31-2026"
   ],
   "initialized": true,
-  "last_digest": 1797776114.4768572,
+  "last_digest": 1797803697.1902077,
   "training_samples": {
     "tec-mls-winner-2026-11-07-rsl": {
       "category": "sports",
@@ -2756,9 +2767,18 @@
       "result": null,
       "last_check": 0,
       "settled_at": 0
+    },
+    "aachc-ufc-welterw-2026-12-31-champ-islmak": {
+      "category": "sports",
+      "p": 0.98,
+      "first_seen": 1797803695.7230077,
+      "end_ts": 1799985600.0,
+      "result": null,
+      "last_check": 0,
+      "settled_at": 0
     }
   },
-  "upgrade_cursor": 97,
+  "upgrade_cursor": 98,
   "upgrade_price_history": {
     "ipcc-2026ipos-stripe": [
       {
@@ -3032,11 +3052,6 @@
     ],
     "ipcc-openai-2027-06-30": [
       {
-        "t": 1797701437.1271675,
-        "ask": 0.72,
-        "bid": 0.71
-      },
-      {
         "t": 1797722581.9274774,
         "ask": 0.72,
         "bid": 0.68
@@ -3045,6 +3060,11 @@
         "t": 1797776113.5932667,
         "ask": 0.71,
         "bid": 0.68
+      },
+      {
+        "t": 1797803692.2819762,
+        "ask": 0.7,
+        "bid": 0.67
       }
     ],
     "ipcc-openai-2026-12-31": [
@@ -4379,6 +4399,13 @@
         "t": 1797701437.1271675,
         "ask": 0.02,
         "bid": 0.01
+      }
+    ],
+    "aachc-ufc-welterw-2026-12-31-champ-islmak": [
+      {
+        "t": 1797803692.2819762,
+        "ask": 0.99,
+        "bid": 0.97
       }
     ]
   },
@@ -5827,9 +5854,9 @@
           "ask": 0.71
         }
       ],
-      "last_seen": 1797776113.5932667,
-      "last_bid": 0.68,
-      "last_ask": 0.71
+      "last_seen": 1797803692.2819762,
+      "last_bid": 0.67,
+      "last_ask": 0.7
     },
     "ipcc-openai-2026-12-31": {
       "first_seen": 1795112058.7720532,
@@ -9889,6 +9916,24 @@
       "last_seen": 1797701437.1271675,
       "last_bid": 0.01,
       "last_ask": 0.02
+    },
+    "aachc-ufc-welterw-2026-12-31-champ-islmak": {
+      "first_seen": 1797803692.2819762,
+      "first_bid": 0.97,
+      "first_ask": 0.99,
+      "category": "sports",
+      "contract": "UFC Welterweight Champion on Dec 31, 2026 \u2014 Islam Makhachev",
+      "end_date": "2027-01-15T04:00:00Z",
+      "daily": [
+        {
+          "day": 20807,
+          "bid": 0.97,
+          "ask": 0.99
+        }
+      ],
+      "last_seen": 1797803692.2819762,
+      "last_bid": 0.97,
+      "last_ask": 0.99
     }
   },
   "v31_archive": {
@@ -17079,117 +17124,177 @@
       "observation_method": "initial_window",
       "delay_days": 0.333,
       "listed_end_buffer_days": 6.792
+    },
+    "aec-cbb-geows-fl-2025-12-13": {
+      "category": "sports",
+      "event": "q:george washington vs. florida:2025-12-14",
+      "p": 0.5,
+      "ask": 0.5,
+      "bid": 0.5,
+      "y": 0,
+      "t": 1765152000,
+      "end": 1765740600.0,
+      "source": "us_settlement_and_early_book_history",
+      "observation_method": "initial_window",
+      "delay_days": 0.333,
+      "listed_end_buffer_days": 6.812
+    },
+    "aec-cbb-ncw-valp-2025-12-13": {
+      "category": "sports",
+      "event": "q:uncw vs. valparaiso:2025-12-14",
+      "p": 0.5,
+      "ask": 0.5,
+      "bid": 0.5,
+      "y": 1,
+      "t": 1765152000,
+      "end": 1765724400.0,
+      "source": "us_settlement_and_early_book_history",
+      "observation_method": "initial_window",
+      "delay_days": 0.333,
+      "listed_end_buffer_days": 6.625
+    },
+    "aec-cbb-stpete-george-2025-12-13": {
+      "category": "sports",
+      "event": "q:saint peter's vs. georgetown:2025-12-14",
+      "p": 0.5,
+      "ask": 0.5,
+      "bid": 0.5,
+      "y": 0,
+      "t": 1765152000,
+      "end": 1765740600.0,
+      "source": "us_settlement_and_early_book_history",
+      "observation_method": "initial_window",
+      "delay_days": 0.333,
+      "listed_end_buffer_days": 6.812
+    },
+    "aec-cbb-arkst-rice-2025-12-13": {
+      "category": "sports",
+      "event": "q:arkansas state vs. rice:2025-12-14",
+      "p": 0.5,
+      "ask": 0.5,
+      "bid": 0.5,
+      "y": 0,
+      "t": 1765152000,
+      "end": 1765724400.0,
+      "source": "us_settlement_and_early_book_history",
+      "observation_method": "initial_window",
+      "delay_days": 0.333,
+      "listed_end_buffer_days": 6.625
+    },
+    "aec-cbb-wrght-marsh-2025-12-13": {
+      "category": "sports",
+      "event": "q:wright state vs. marshall:2025-12-14",
+      "p": 0.5,
+      "ask": 0.5,
+      "bid": 0.5,
+      "y": 0,
+      "t": 1765152000,
+      "end": 1765746000.0,
+      "source": "us_settlement_and_early_book_history",
+      "observation_method": "initial_window",
+      "delay_days": 0.333,
+      "listed_end_buffer_days": 6.875
+    },
+    "aec-cbb-utsa-col-2025-12-13": {
+      "category": "sports",
+      "event": "q:utsa vs. colorado:2025-12-14",
+      "p": 0.5,
+      "ask": 0.5,
+      "bid": 0.5,
+      "y": 0,
+      "t": 1765152000,
+      "end": 1765746000.0,
+      "source": "us_settlement_and_early_book_history",
+      "observation_method": "initial_window",
+      "delay_days": 0.333,
+      "listed_end_buffer_days": 6.875
+    },
+    "aec-cbb-manh-fordm-2025-12-13": {
+      "category": "sports",
+      "event": "q:manhattan vs. fordham:2025-12-14",
+      "p": 0.5,
+      "ask": 0.5,
+      "bid": 0.5,
+      "y": 0,
+      "t": 1765152000,
+      "end": 1765720800.0,
+      "source": "us_settlement_and_early_book_history",
+      "observation_method": "initial_window",
+      "delay_days": 0.333,
+      "listed_end_buffer_days": 6.583
+    },
+    "aec-cbb-cans-maine-2025-12-13": {
+      "category": "sports",
+      "event": "q:canisius vs. maine:2025-12-14",
+      "p": 0.5,
+      "ask": 0.5,
+      "bid": 0.5,
+      "y": 1,
+      "t": 1765152000,
+      "end": 1765720800.0,
+      "source": "us_settlement_and_early_book_history",
+      "observation_method": "initial_window",
+      "delay_days": 0.333,
+      "listed_end_buffer_days": 6.583
+    },
+    "aec-cbb-miaoh-ekent-2025-12-13": {
+      "category": "sports",
+      "event": "q:miami (oh) vs. eastern kentucky:2025-12-14",
+      "p": 0.5,
+      "ask": 0.5,
+      "bid": 0.5,
+      "y": 1,
+      "t": 1765152000,
+      "end": 1765742400.0,
+      "source": "us_settlement_and_early_book_history",
+      "observation_method": "initial_window",
+      "delay_days": 0.333,
+      "listed_end_buffer_days": 6.833
+    },
+    "aec-cbb-loulaf-loutch-2025-12-13": {
+      "category": "sports",
+      "event": "q:louisiana-lafayette vs. louisiana tech:2025-12-14",
+      "p": 0.5,
+      "ask": 0.5,
+      "bid": 0.5,
+      "y": 0,
+      "t": 1765152000,
+      "end": 1765724400.0,
+      "source": "us_settlement_and_early_book_history",
+      "observation_method": "initial_window",
+      "delay_days": 0.333,
+      "listed_end_buffer_days": 6.625
+    },
+    "aec-cbb-merc-clmsn-2025-12-13": {
+      "category": "sports",
+      "event": "q:mercer vs. clemson:2025-12-14",
+      "p": 0.5,
+      "ask": 0.5,
+      "bid": 0.5,
+      "y": 0,
+      "t": 1765152000,
+      "end": 1765742400.0,
+      "source": "us_settlement_and_early_book_history",
+      "observation_method": "initial_window",
+      "delay_days": 0.333,
+      "listed_end_buffer_days": 6.833
+    },
+    "aec-cbb-scup-ncar-2025-12-13": {
+      "category": "sports",
+      "event": "q:usc upstate vs. north carolina:2025-12-14",
+      "p": 0.5,
+      "ask": 0.5,
+      "bid": 0.5,
+      "y": 0,
+      "t": 1765152000,
+      "end": 1765738800.0,
+      "source": "us_settlement_and_early_book_history",
+      "observation_method": "initial_window",
+      "delay_days": 0.333,
+      "listed_end_buffer_days": 6.792
     }
   },
   "v31_queue": [
-    {
-      "slug": "aec-cbb-geows-fl-2025-12-13",
-      "category": "sports",
-      "event": "q:george washington vs. florida:2025-12-14",
-      "startDate": "2025-12-07T16:00:06Z",
-      "endDate": "2025-12-14T19:30:00Z",
-      "question": "George Washington vs. Florida",
-      "attempts": 0
-    },
-    {
-      "slug": "aec-cbb-ncw-valp-2025-12-13",
-      "category": "sports",
-      "event": "q:uncw vs. valparaiso:2025-12-14",
-      "startDate": "2025-12-07T16:00:06Z",
-      "endDate": "2025-12-14T15:00:00Z",
-      "question": "UNCW vs. Valparaiso",
-      "attempts": 0
-    },
-    {
-      "slug": "aec-cbb-stpete-george-2025-12-13",
-      "category": "sports",
-      "event": "q:saint peter's vs. georgetown:2025-12-14",
-      "startDate": "2025-12-07T16:00:06Z",
-      "endDate": "2025-12-14T19:30:00Z",
-      "question": "Saint Peter's vs. Georgetown",
-      "attempts": 0
-    },
-    {
-      "slug": "aec-cbb-arkst-rice-2025-12-13",
-      "category": "sports",
-      "event": "q:arkansas state vs. rice:2025-12-14",
-      "startDate": "2025-12-07T16:00:06Z",
-      "endDate": "2025-12-14T15:00:00Z",
-      "question": "Arkansas State vs. Rice",
-      "attempts": 0
-    },
-    {
-      "slug": "aec-cbb-wrght-marsh-2025-12-13",
-      "category": "sports",
-      "event": "q:wright state vs. marshall:2025-12-14",
-      "startDate": "2025-12-07T16:00:06Z",
-      "endDate": "2025-12-14T21:00:00Z",
-      "question": "Wright State vs. Marshall",
-      "attempts": 0
-    },
-    {
-      "slug": "aec-cbb-utsa-col-2025-12-13",
-      "category": "sports",
-      "event": "q:utsa vs. colorado:2025-12-14",
-      "startDate": "2025-12-07T16:00:06Z",
-      "endDate": "2025-12-14T21:00:00Z",
-      "question": "UTSA vs. Colorado",
-      "attempts": 0
-    },
-    {
-      "slug": "aec-cbb-manh-fordm-2025-12-13",
-      "category": "sports",
-      "event": "q:manhattan vs. fordham:2025-12-14",
-      "startDate": "2025-12-07T16:00:06Z",
-      "endDate": "2025-12-14T14:00:00Z",
-      "question": "Manhattan vs. Fordham",
-      "attempts": 0
-    },
-    {
-      "slug": "aec-cbb-cans-maine-2025-12-13",
-      "category": "sports",
-      "event": "q:canisius vs. maine:2025-12-14",
-      "startDate": "2025-12-07T16:00:06Z",
-      "endDate": "2025-12-14T14:00:00Z",
-      "question": "Canisius vs. Maine",
-      "attempts": 0
-    },
-    {
-      "slug": "aec-cbb-miaoh-ekent-2025-12-13",
-      "category": "sports",
-      "event": "q:miami (oh) vs. eastern kentucky:2025-12-14",
-      "startDate": "2025-12-07T16:00:06Z",
-      "endDate": "2025-12-14T20:00:00Z",
-      "question": "Miami (OH) vs. Eastern Kentucky",
-      "attempts": 0
-    },
-    {
-      "slug": "aec-cbb-loulaf-loutch-2025-12-13",
-      "category": "sports",
-      "event": "q:louisiana-lafayette vs. louisiana tech:2025-12-14",
-      "startDate": "2025-12-07T16:00:06Z",
-      "endDate": "2025-12-14T15:00:00Z",
-      "question": "Louisiana-Lafayette vs. Louisiana Tech",
-      "attempts": 0
-    },
-    {
-      "slug": "aec-cbb-merc-clmsn-2025-12-13",
-      "category": "sports",
-      "event": "q:mercer vs. clemson:2025-12-14",
-      "startDate": "2025-12-07T16:00:06Z",
-      "endDate": "2025-12-14T20:00:00Z",
-      "question": "Mercer vs. Clemson",
-      "attempts": 0
-    },
-    {
-      "slug": "aec-cbb-scup-ncar-2025-12-13",
-      "category": "sports",
-      "event": "q:usc upstate vs. north carolina:2025-12-14",
-      "startDate": "2025-12-07T16:00:06Z",
-      "endDate": "2025-12-14T19:00:00Z",
-      "question": "USC Upstate vs. North Carolina",
-      "attempts": 0
-    },
     {
       "slug": "aec-cbb-soumis-miss-2025-12-13",
       "category": "sports",
