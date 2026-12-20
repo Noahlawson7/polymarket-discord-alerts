@@ -670,6 +670,8 @@
     "tec-nba-champ-2027-06-18-w-tor",
     "tec-nba-champ-2027-06-18-w-uta",
     "tec-nba-champ-2027-06-18-w-was",
+    "tec-nba-eastconf-2027-05-19-w-mil",
+    "tec-nba-eastconf-2027-05-19-w-nyk",
     "tec-nba-eastconf-2027-05-19-w-orl",
     "tec-nba-eastconf-2027-05-19-w-phi",
     "tec-nba-eastconf-2027-05-19-w-tor",
@@ -1012,7 +1014,7 @@
     "usgcc-aliens-12-31-2026"
   ],
   "initialized": true,
-  "last_digest": 1797712125.5101168,
+  "last_digest": 1797753480.1831348,
   "training_samples": {
     "tec-mls-winner-2026-11-07-rsl": {
       "category": "sports",
@@ -2770,7 +2772,7 @@
       "settled_at": 0
     }
   },
-  "upgrade_cursor": 94,
+  "upgrade_cursor": 95,
   "upgrade_price_history": {
     "ipcc-2026ipos-stripe": [
       {
@@ -16587,117 +16589,177 @@
       "observation_method": "initial_window",
       "delay_days": 0.0,
       "listed_end_buffer_days": 8.0
+    },
+    "aec-cbb-etnst-ausp-2025-12-12": {
+      "category": "sports",
+      "event": "q:east tennessee state vs. austin peay:2025-12-14",
+      "p": 0.5,
+      "ask": 0.5,
+      "bid": 0.5,
+      "y": 0,
+      "t": 1765065600,
+      "end": 1765674000.0,
+      "source": "us_settlement_and_early_book_history",
+      "observation_method": "initial_window",
+      "delay_days": 0.0,
+      "listed_end_buffer_days": 7.042
+    },
+    "aec-cbb-cabap-ewash-2025-12-12": {
+      "category": "sports",
+      "event": "q:california baptist vs. eastern washington:2025-12-14",
+      "p": 0.5,
+      "ask": 0.5,
+      "bid": 0.5,
+      "y": 1,
+      "t": 1765065600,
+      "end": 1765677600.0,
+      "source": "us_settlement_and_early_book_history",
+      "observation_method": "initial_window",
+      "delay_days": 0.0,
+      "listed_end_buffer_days": 7.083
+    },
+    "aec-cbb-tx-uconn-2025-12-12": {
+      "category": "sports",
+      "event": "q:texas vs. connecticut:2025-12-14",
+      "p": 0.5,
+      "ask": 0.5,
+      "bid": 0.5,
+      "y": 0,
+      "t": 1765065600,
+      "end": 1765674000.0,
+      "source": "us_settlement_and_early_book_history",
+      "observation_method": "initial_window",
+      "delay_days": 0.0,
+      "listed_end_buffer_days": 7.042
+    },
+    "aec-cbb-txamc-mcnst-2025-12-12": {
+      "category": "sports",
+      "event": "q:east texas a&m vs. mcneese state:2025-12-14",
+      "p": 0.5,
+      "ask": 0.5,
+      "bid": 0.5,
+      "y": 0,
+      "t": 1765065600,
+      "end": 1765675800.0,
+      "source": "us_settlement_and_early_book_history",
+      "observation_method": "initial_window",
+      "delay_days": 0.0,
+      "listed_end_buffer_days": 7.062
+    },
+    "aec-nba-ny-tor-2025-12-09": {
+      "category": "sports",
+      "event": "q:knicks vs. raptors:2025-12-11",
+      "p": 0.6405,
+      "ask": 0.649,
+      "bid": 0.632,
+      "y": 1,
+      "t": 1765152000,
+      "end": 1765416600.0,
+      "source": "us_settlement_and_early_book_history",
+      "observation_method": "initial_window",
+      "delay_days": 0.937,
+      "listed_end_buffer_days": 3.062
+    },
+    "aec-nfl-min-dal-2025-12-14": {
+      "category": "sports",
+      "event": "q:vikings vs. cowboys:2025-12-16",
+      "p": 0.2755,
+      "ask": 0.28,
+      "bid": 0.271,
+      "y": 1,
+      "t": 1765152000,
+      "end": 1765848000.0,
+      "source": "us_settlement_and_early_book_history",
+      "observation_method": "initial_window",
+      "delay_days": 0.944,
+      "listed_end_buffer_days": 8.056
+    },
+    "aec-cbb-lamon-mia-2025-12-13": {
+      "category": "sports",
+      "event": "q:louisiana-monroe vs. miami:2025-12-14",
+      "p": 0.5,
+      "ask": 0.5,
+      "bid": 0.5,
+      "y": 0,
+      "t": 1765152000,
+      "end": 1765713600.0,
+      "source": "us_settlement_and_early_book_history",
+      "observation_method": "initial_window",
+      "delay_days": 0.333,
+      "listed_end_buffer_days": 6.5
+    },
+    "aec-cbb-rider-del-2025-12-13": {
+      "category": "sports",
+      "event": "q:rider vs. delaware:2025-12-14",
+      "p": 0.5,
+      "ask": 0.5,
+      "bid": 0.5,
+      "y": 0,
+      "t": 1765152000,
+      "end": 1765670400.0,
+      "source": "us_settlement_and_early_book_history",
+      "observation_method": "initial_window",
+      "delay_days": 0.333,
+      "listed_end_buffer_days": 6.0
+    },
+    "aec-cbb-mst-pennst-2025-12-13": {
+      "category": "sports",
+      "event": "q:michigan state vs. penn state:2025-12-14",
+      "p": 0.5,
+      "ask": 0.5,
+      "bid": 0.5,
+      "y": 1,
+      "t": 1765152000,
+      "end": 1765731600.0,
+      "source": "us_settlement_and_early_book_history",
+      "observation_method": "initial_window",
+      "delay_days": 0.333,
+      "listed_end_buffer_days": 6.708
+    },
+    "aec-cbb-depaul-wichst-2025-12-13": {
+      "category": "sports",
+      "event": "q:depaul vs. wichita state:2025-12-14",
+      "p": 0.5,
+      "ask": 0.5,
+      "bid": 0.5,
+      "y": 1,
+      "t": 1765152000,
+      "end": 1765731600.0,
+      "source": "us_settlement_and_early_book_history",
+      "observation_method": "initial_window",
+      "delay_days": 0.333,
+      "listed_end_buffer_days": 6.708
+    },
+    "aec-cbb-iona-stjohn-2025-12-13": {
+      "category": "sports",
+      "event": "q:iona vs. st. john's:2025-12-14",
+      "p": 0.5,
+      "ask": 0.5,
+      "bid": 0.5,
+      "y": 0,
+      "t": 1765152000,
+      "end": 1765713600.0,
+      "source": "us_settlement_and_early_book_history",
+      "observation_method": "initial_window",
+      "delay_days": 0.333,
+      "listed_end_buffer_days": 6.5
+    },
+    "aec-cbb-jaxst-gast-2025-12-13": {
+      "category": "sports",
+      "event": "q:jacksonville state vs. georgia state:2025-12-14",
+      "p": 0.5,
+      "ask": 0.5,
+      "bid": 0.5,
+      "y": 0,
+      "t": 1765152000,
+      "end": 1765720800.0,
+      "source": "us_settlement_and_early_book_history",
+      "observation_method": "initial_window",
+      "delay_days": 0.333,
+      "listed_end_buffer_days": 6.583
     }
   },
   "v31_queue": [
-    {
-      "slug": "aec-cbb-etnst-ausp-2025-12-12",
-      "category": "sports",
-      "event": "q:east tennessee state vs. austin peay:2025-12-14",
-      "startDate": "2025-12-07T00:00:04Z",
-      "endDate": "2025-12-14T01:00:00Z",
-      "question": "East Tennessee State vs. Austin Peay",
-      "attempts": 0
-    },
-    {
-      "slug": "aec-cbb-cabap-ewash-2025-12-12",
-      "category": "sports",
-      "event": "q:california baptist vs. eastern washington:2025-12-14",
-      "startDate": "2025-12-07T00:00:04Z",
-      "endDate": "2025-12-14T02:00:00Z",
-      "question": "California Baptist vs. Eastern Washington",
-      "attempts": 0
-    },
-    {
-      "slug": "aec-cbb-tx-uconn-2025-12-12",
-      "category": "sports",
-      "event": "q:texas vs. connecticut:2025-12-14",
-      "startDate": "2025-12-07T00:00:04Z",
-      "endDate": "2025-12-14T01:00:00Z",
-      "question": "Texas vs. Connecticut",
-      "attempts": 0
-    },
-    {
-      "slug": "aec-cbb-txamc-mcnst-2025-12-12",
-      "category": "sports",
-      "event": "q:east texas a&m vs. mcneese state:2025-12-14",
-      "startDate": "2025-12-07T00:00:04Z",
-      "endDate": "2025-12-14T01:30:00Z",
-      "question": "East Texas A&M vs. McNeese State",
-      "attempts": 0
-    },
-    {
-      "slug": "aec-nba-ny-tor-2025-12-09",
-      "category": "sports",
-      "event": "q:knicks vs. raptors:2025-12-11",
-      "startDate": "2025-12-07T01:30:01Z",
-      "endDate": "2025-12-11T01:30:00Z",
-      "question": "Knicks vs. Raptors",
-      "attempts": 0
-    },
-    {
-      "slug": "aec-nfl-min-dal-2025-12-14",
-      "category": "sports",
-      "event": "q:vikings vs. cowboys:2025-12-16",
-      "startDate": "2025-12-07T01:20:00Z",
-      "endDate": "2025-12-16T01:20:00Z",
-      "question": "Vikings vs. Cowboys",
-      "attempts": 0
-    },
-    {
-      "slug": "aec-cbb-lamon-mia-2025-12-13",
-      "category": "sports",
-      "event": "q:louisiana-monroe vs. miami:2025-12-14",
-      "startDate": "2025-12-07T16:00:05Z",
-      "endDate": "2025-12-14T12:00:00Z",
-      "question": "Louisiana-Monroe vs. Miami",
-      "attempts": 0
-    },
-    {
-      "slug": "aec-cbb-rider-del-2025-12-13",
-      "category": "sports",
-      "event": "q:rider vs. delaware:2025-12-14",
-      "startDate": "2025-12-07T16:00:05Z",
-      "endDate": "2025-12-14T00:00:00Z",
-      "question": "Rider vs. Delaware",
-      "attempts": 0
-    },
-    {
-      "slug": "aec-cbb-mst-pennst-2025-12-13",
-      "category": "sports",
-      "event": "q:michigan state vs. penn state:2025-12-14",
-      "startDate": "2025-12-07T16:00:05Z",
-      "endDate": "2025-12-14T17:00:00Z",
-      "question": "Michigan State vs. Penn State",
-      "attempts": 0
-    },
-    {
-      "slug": "aec-cbb-depaul-wichst-2025-12-13",
-      "category": "sports",
-      "event": "q:depaul vs. wichita state:2025-12-14",
-      "startDate": "2025-12-07T16:00:05Z",
-      "endDate": "2025-12-14T17:00:00Z",
-      "question": "DePaul vs. Wichita State",
-      "attempts": 0
-    },
-    {
-      "slug": "aec-cbb-iona-stjohn-2025-12-13",
-      "category": "sports",
-      "event": "q:iona vs. st. john's:2025-12-14",
-      "startDate": "2025-12-07T16:00:05Z",
-      "endDate": "2025-12-14T12:00:00Z",
-      "question": "Iona vs. St. John's",
-      "attempts": 0
-    },
-    {
-      "slug": "aec-cbb-jaxst-gast-2025-12-13",
-      "category": "sports",
-      "event": "q:jacksonville state vs. georgia state:2025-12-14",
-      "startDate": "2025-12-07T16:00:05Z",
-      "endDate": "2025-12-14T14:00:00Z",
-      "question": "Jacksonville State vs. Georgia State",
-      "attempts": 0
-    },
     {
       "slug": "aec-cbb-will-ndak-2025-12-13",
       "category": "sports",
