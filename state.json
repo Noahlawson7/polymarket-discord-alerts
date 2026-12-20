@@ -14,20 +14,6 @@
       "last_bid": 0.01,
       "stat_edge_active": false
     },
-    "tec-nfl-droy-2027-02-11-w-sonsty": {
-      "anchor": 0.02,
-      "last_seen": 1797122220.9658287,
-      "last_ask": 0.02,
-      "last_bid": 0.01,
-      "stat_edge_active": false
-    },
-    "tec-nfl-droy-2027-02-11-w-mandel": {
-      "anchor": 0.02,
-      "last_seen": 1797122221.9494064,
-      "last_ask": 0.02,
-      "last_bid": 0.01,
-      "stat_edge_active": false
-    },
     "tec-nfl-droy-2027-02-11-w-davbai": {
       "anchor": 0.86,
       "last_seen": 1797169982.7653341,
@@ -684,6 +670,7 @@
     "tec-nba-champ-2027-06-18-w-tor",
     "tec-nba-champ-2027-06-18-w-uta",
     "tec-nba-champ-2027-06-18-w-was",
+    "tec-nba-eastconf-2027-05-19-w-orl",
     "tec-nba-eastconf-2027-05-19-w-phi",
     "tec-nba-eastconf-2027-05-19-w-tor",
     "tec-nba-eastconf-2027-05-19-w-was",
@@ -2783,7 +2770,7 @@
       "settled_at": 0
     }
   },
-  "upgrade_cursor": 93,
+  "upgrade_cursor": 94,
   "upgrade_price_history": {
     "ipcc-2026ipos-stripe": [
       {
@@ -16446,117 +16433,163 @@
       "observation_method": "initial_window",
       "delay_days": 0.108,
       "listed_end_buffer_days": 8.892
+    },
+    "aec-nhl-sea-utah-2025-12-13": {
+      "category": "sports",
+      "event": "q:kraken vs. mammoth:2025-12-14",
+      "p": 0.5,
+      "ask": 0.5,
+      "bid": 0.5,
+      "y": 0,
+      "t": 1765065600,
+      "end": 1765677600.0,
+      "source": "us_settlement_and_early_book_history",
+      "observation_method": "initial_window",
+      "delay_days": 0.0,
+      "listed_end_buffer_days": 7.083
+    },
+    "aec-nhl-chi-stl-2025-12-13": {
+      "category": "sports",
+      "event": "q:blackhawks vs. blues:2025-12-14",
+      "p": 0.5,
+      "ask": 0.5,
+      "bid": 0.5,
+      "y": 0,
+      "t": 1765065600,
+      "end": 1765674000.0,
+      "source": "us_settlement_and_early_book_history",
+      "observation_method": "initial_window",
+      "delay_days": 0.0,
+      "listed_end_buffer_days": 7.042
+    },
+    "aec-nhl-tb-nyi-2025-12-13": {
+      "category": "sports",
+      "event": "q:lightning vs. islanders:2025-12-14",
+      "p": 0.5,
+      "ask": 0.5,
+      "bid": 0.5,
+      "y": 0,
+      "t": 1765065600,
+      "end": 1765744200.0,
+      "source": "us_settlement_and_early_book_history",
+      "observation_method": "initial_window",
+      "delay_days": 0.0,
+      "listed_end_buffer_days": 7.854
+    },
+    "aec-nhl-ana-nj-2025-12-13": {
+      "category": "sports",
+      "event": "q:ducks vs. devils:2025-12-14",
+      "p": 0.5,
+      "ask": 0.5,
+      "bid": 0.5,
+      "y": 0,
+      "t": 1765065600,
+      "end": 1765733400.0,
+      "source": "us_settlement_and_early_book_history",
+      "observation_method": "initial_window",
+      "delay_days": 0.0,
+      "listed_end_buffer_days": 7.729
+    },
+    "aec-nhl-car-phi-2025-12-14": {
+      "category": "sports",
+      "event": "q:hurricanes vs. flyers:2025-12-15",
+      "p": 0.5,
+      "ask": 0.5,
+      "bid": 0.5,
+      "y": 1,
+      "t": 1765065600,
+      "end": 1765756800.0,
+      "source": "us_settlement_and_early_book_history",
+      "observation_method": "initial_window",
+      "delay_days": 0.0,
+      "listed_end_buffer_days": 8.0
+    },
+    "aec-nhl-las-cbj-2025-12-14": {
+      "category": "sports",
+      "event": "q:golden knights vs. blue jackets:2025-12-15",
+      "p": 0.5,
+      "ask": 0.5,
+      "bid": 0.5,
+      "y": 1,
+      "t": 1765065600,
+      "end": 1765756800.0,
+      "source": "us_settlement_and_early_book_history",
+      "observation_method": "initial_window",
+      "delay_days": 0.0,
+      "listed_end_buffer_days": 8.0
+    },
+    "aec-nhl-wsh-wpg-2025-12-14": {
+      "category": "sports",
+      "event": "q:capitals vs. jets:2025-12-15",
+      "p": 0.5,
+      "ask": 0.5,
+      "bid": 0.5,
+      "y": 0,
+      "t": 1765065600,
+      "end": 1765756800.0,
+      "source": "us_settlement_and_early_book_history",
+      "observation_method": "initial_window",
+      "delay_days": 0.0,
+      "listed_end_buffer_days": 8.0
+    },
+    "aec-nhl-edm-tor-2025-12-14": {
+      "category": "sports",
+      "event": "q:oilers vs. maple leafs:2025-12-15",
+      "p": 0.5,
+      "ask": 0.5,
+      "bid": 0.5,
+      "y": 1,
+      "t": 1765065600,
+      "end": 1765756800.0,
+      "source": "us_settlement_and_early_book_history",
+      "observation_method": "initial_window",
+      "delay_days": 0.0,
+      "listed_end_buffer_days": 8.0
+    },
+    "aec-nhl-sj-pit-2025-12-13": {
+      "category": "sports",
+      "event": "q:sharks vs. penguins:2025-12-14",
+      "p": 0.5,
+      "ask": 0.5,
+      "bid": 0.5,
+      "y": 1,
+      "t": 1765065600,
+      "end": 1765742400.0,
+      "source": "us_settlement_and_early_book_history",
+      "observation_method": "initial_window",
+      "delay_days": 0.0,
+      "listed_end_buffer_days": 7.833
+    },
+    "aec-nhl-ott-min-2025-12-13": {
+      "category": "sports",
+      "event": "q:senators vs. wild:2025-12-14",
+      "p": 0.5,
+      "ask": 0.5,
+      "bid": 0.5,
+      "y": 0,
+      "t": 1765065600,
+      "end": 1765738800.0,
+      "source": "us_settlement_and_early_book_history",
+      "observation_method": "initial_window",
+      "delay_days": 0.0,
+      "listed_end_buffer_days": 7.792
+    },
+    "aec-nhl-mon-nyr-2025-12-14": {
+      "category": "sports",
+      "event": "q:canadiens vs. rangers:2025-12-15",
+      "p": 0.5,
+      "ask": 0.5,
+      "bid": 0.5,
+      "y": 0,
+      "t": 1765065600,
+      "end": 1765756800.0,
+      "source": "us_settlement_and_early_book_history",
+      "observation_method": "initial_window",
+      "delay_days": 0.0,
+      "listed_end_buffer_days": 8.0
     }
   },
   "v31_queue": [
-    {
-      "slug": "aec-nba-mia-orl-2025-12-09",
-      "category": "sports",
-      "event": "q:heat vs. magic:2025-12-10",
-      "startDate": "2025-12-06T23:00:00Z",
-      "endDate": "2025-12-10T23:00:00Z",
-      "question": "Heat vs. Magic",
-      "attempts": 0
-    },
-    {
-      "slug": "aec-nhl-sea-utah-2025-12-13",
-      "category": "sports",
-      "event": "q:kraken vs. mammoth:2025-12-14",
-      "startDate": "2025-12-07T00:00:02Z",
-      "endDate": "2025-12-14T02:00:00Z",
-      "question": "Kraken vs. Mammoth",
-      "attempts": 0
-    },
-    {
-      "slug": "aec-nhl-chi-stl-2025-12-13",
-      "category": "sports",
-      "event": "q:blackhawks vs. blues:2025-12-14",
-      "startDate": "2025-12-07T00:00:02Z",
-      "endDate": "2025-12-14T01:00:00Z",
-      "question": "Blackhawks vs. Blues",
-      "attempts": 0
-    },
-    {
-      "slug": "aec-nhl-tb-nyi-2025-12-13",
-      "category": "sports",
-      "event": "q:lightning vs. islanders:2025-12-14",
-      "startDate": "2025-12-07T00:00:02Z",
-      "endDate": "2025-12-14T20:30:00Z",
-      "question": "Lightning vs. Islanders",
-      "attempts": 0
-    },
-    {
-      "slug": "aec-nhl-ana-nj-2025-12-13",
-      "category": "sports",
-      "event": "q:ducks vs. devils:2025-12-14",
-      "startDate": "2025-12-07T00:00:02Z",
-      "endDate": "2025-12-14T17:30:00Z",
-      "question": "Ducks vs. Devils",
-      "attempts": 0
-    },
-    {
-      "slug": "aec-nhl-car-phi-2025-12-14",
-      "category": "sports",
-      "event": "q:hurricanes vs. flyers:2025-12-15",
-      "startDate": "2025-12-07T00:00:03Z",
-      "endDate": "2025-12-15T00:00:00Z",
-      "question": "Hurricanes vs. Flyers",
-      "attempts": 0
-    },
-    {
-      "slug": "aec-nhl-las-cbj-2025-12-14",
-      "category": "sports",
-      "event": "q:golden knights vs. blue jackets:2025-12-15",
-      "startDate": "2025-12-07T00:00:02Z",
-      "endDate": "2025-12-15T00:00:00Z",
-      "question": "Golden Knights vs. Blue Jackets",
-      "attempts": 0
-    },
-    {
-      "slug": "aec-nhl-wsh-wpg-2025-12-14",
-      "category": "sports",
-      "event": "q:capitals vs. jets:2025-12-15",
-      "startDate": "2025-12-07T00:00:03Z",
-      "endDate": "2025-12-15T00:00:00Z",
-      "question": "Capitals vs. Jets",
-      "attempts": 0
-    },
-    {
-      "slug": "aec-nhl-edm-tor-2025-12-14",
-      "category": "sports",
-      "event": "q:oilers vs. maple leafs:2025-12-15",
-      "startDate": "2025-12-07T00:00:03Z",
-      "endDate": "2025-12-15T00:00:00Z",
-      "question": "Oilers vs. Maple Leafs",
-      "attempts": 0
-    },
-    {
-      "slug": "aec-nhl-sj-pit-2025-12-13",
-      "category": "sports",
-      "event": "q:sharks vs. penguins:2025-12-14",
-      "startDate": "2025-12-07T00:00:02Z",
-      "endDate": "2025-12-14T20:00:00Z",
-      "question": "Sharks vs. Penguins",
-      "attempts": 0
-    },
-    {
-      "slug": "aec-nhl-ott-min-2025-12-13",
-      "category": "sports",
-      "event": "q:senators vs. wild:2025-12-14",
-      "startDate": "2025-12-07T00:00:02Z",
-      "endDate": "2025-12-14T19:00:00Z",
-      "question": "Senators vs. Wild",
-      "attempts": 0
-    },
-    {
-      "slug": "aec-nhl-mon-nyr-2025-12-14",
-      "category": "sports",
-      "event": "q:canadiens vs. rangers:2025-12-15",
-      "startDate": "2025-12-07T00:00:03Z",
-      "endDate": "2025-12-15T00:00:00Z",
-      "question": "Canadiens vs. Rangers",
-      "attempts": 0
-    },
     {
       "slug": "aec-cbb-etnst-ausp-2025-12-12",
       "category": "sports",
@@ -19470,7 +19503,8 @@
     "aec-cbb-txs-alcst-2026-01-17": "no_safe_early_quote:short_market_duration",
     "aec-cbb-will-arlr-2026-01-17": "no_safe_early_quote:short_market_duration",
     "aec-cbb-ncar-cah-2026-01-17": "no_safe_early_quote:short_market_duration",
-    "aec-cbb-ucsd-csu-2026-01-17": "no_safe_early_quote:short_market_duration"
+    "aec-cbb-ucsd-csu-2026-01-17": "no_safe_early_quote:short_market_duration",
+    "aec-nba-mia-orl-2025-12-09": "no_safe_early_quote:early_spread_above_10c"
   },
   "v31_offset": 600,
   "v31_last_list": 1797644092.7452657,
