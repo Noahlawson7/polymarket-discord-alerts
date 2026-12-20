@@ -2,8 +2,8 @@
   "observations": {
     "ipcc-openai-2027-06-30": {
       "anchor": 0.68,
-      "last_seen": 1797722584.382036,
-      "last_ask": 0.72,
+      "last_seen": 1797776113.7677357,
+      "last_ask": 0.71,
       "last_bid": 0.68,
       "stat_edge_active": false
     },
@@ -12,20 +12,6 @@
       "last_seen": 1797546505.5595362,
       "last_ask": 0.04,
       "last_bid": 0.01,
-      "stat_edge_active": false
-    },
-    "tec-nfl-droy-2027-02-11-w-davbai": {
-      "anchor": 0.86,
-      "last_seen": 1797169982.7653341,
-      "last_ask": 0.86,
-      "last_bid": 0.85,
-      "stat_edge_active": false
-    },
-    "tec-nfl-droy-2027-02-11-w-arvree": {
-      "anchor": 0.1,
-      "last_seen": 1797169984.61887,
-      "last_ask": 0.1,
-      "last_bid": 0.09,
       "stat_edge_active": false
     },
     "tec-nfl-dpoy-2027-02-11-w-tjwatt": {
@@ -1014,7 +1000,7 @@
     "usgcc-aliens-12-31-2026"
   ],
   "initialized": true,
-  "last_digest": 1797753480.1831348,
+  "last_digest": 1797776114.4768572,
   "training_samples": {
     "tec-mls-winner-2026-11-07-rsl": {
       "category": "sports",
@@ -2772,7 +2758,7 @@
       "settled_at": 0
     }
   },
-  "upgrade_cursor": 95,
+  "upgrade_cursor": 96,
   "upgrade_price_history": {
     "ipcc-2026ipos-stripe": [
       {
@@ -3046,16 +3032,6 @@
     ],
     "ipcc-openai-2027-06-30": [
       {
-        "t": 1797644096.5536692,
-        "ask": 0.71,
-        "bid": 0.7
-      },
-      {
-        "t": 1797663360.9097886,
-        "ask": 0.71,
-        "bid": 0.7
-      },
-      {
         "t": 1797701437.1271675,
         "ask": 0.72,
         "bid": 0.71
@@ -3063,6 +3039,11 @@
       {
         "t": 1797722581.9274774,
         "ask": 0.72,
+        "bid": 0.68
+      },
+      {
+        "t": 1797776113.5932667,
+        "ask": 0.71,
         "bid": 0.68
       }
     ],
@@ -5839,11 +5820,16 @@
           "day": 20806,
           "bid": 0.7,
           "ask": 0.71
+        },
+        {
+          "day": 20807,
+          "bid": 0.68,
+          "ask": 0.71
         }
       ],
-      "last_seen": 1797722581.9274774,
+      "last_seen": 1797776113.5932667,
       "last_bid": 0.68,
-      "last_ask": 0.72
+      "last_ask": 0.71
     },
     "ipcc-openai-2026-12-31": {
       "first_seen": 1795112058.7720532,
@@ -16757,117 +16743,177 @@
       "observation_method": "initial_window",
       "delay_days": 0.333,
       "listed_end_buffer_days": 6.583
+    },
+    "aec-cbb-will-ndak-2025-12-13": {
+      "category": "sports",
+      "event": "q:western illinois vs. north dakota:2025-12-14",
+      "p": 0.5,
+      "ask": 0.5,
+      "bid": 0.5,
+      "y": 1,
+      "t": 1765152000,
+      "end": 1765738800.0,
+      "source": "us_settlement_and_early_book_history",
+      "observation_method": "initial_window",
+      "delay_days": 0.333,
+      "listed_end_buffer_days": 6.792
+    },
+    "aec-cbb-ndkst-drake-2025-12-13": {
+      "category": "sports",
+      "event": "q:north dakota state vs. drake:2025-12-14",
+      "p": 0.5,
+      "ask": 0.5,
+      "bid": 0.5,
+      "y": 1,
+      "t": 1765152000,
+      "end": 1765738800.0,
+      "source": "us_settlement_and_early_book_history",
+      "observation_method": "initial_window",
+      "delay_days": 0.333,
+      "listed_end_buffer_days": 6.792
+    },
+    "aec-cbb-uscb-utahv-2025-12-13": {
+      "category": "sports",
+      "event": "q:uc santa barbara vs. utah valley:2025-12-14",
+      "p": 0.5,
+      "ask": 0.5,
+      "bid": 0.5,
+      "y": 0,
+      "t": 1765152000,
+      "end": 1765670400.0,
+      "source": "us_settlement_and_early_book_history",
+      "observation_method": "initial_window",
+      "delay_days": 0.333,
+      "listed_end_buffer_days": 6.0
+    },
+    "aec-cbb-albny-flatl-2025-12-13": {
+      "category": "sports",
+      "event": "q:albany vs. florida atlantic:2025-12-14",
+      "p": 0.5,
+      "ask": 0.5,
+      "bid": 0.5,
+      "y": 0,
+      "t": 1765152000,
+      "end": 1765713600.0,
+      "source": "us_settlement_and_early_book_history",
+      "observation_method": "initial_window",
+      "delay_days": 0.333,
+      "listed_end_buffer_days": 6.5
+    },
+    "aec-cbb-umass-flst-2025-12-13": {
+      "category": "sports",
+      "event": "q:massachusetts vs. florida state:2025-12-14",
+      "p": 0.5,
+      "ask": 0.5,
+      "bid": 0.5,
+      "y": 1,
+      "t": 1765152000,
+      "end": 1765731600.0,
+      "source": "us_settlement_and_early_book_history",
+      "observation_method": "initial_window",
+      "delay_days": 0.333,
+      "listed_end_buffer_days": 6.708
+    },
+    "aec-cbb-pvam-sdak-2025-12-13": {
+      "category": "sports",
+      "event": "q:prairie view a&m vs. south dakota:2025-12-14",
+      "p": 0.5,
+      "ask": 0.5,
+      "bid": 0.5,
+      "y": 0,
+      "t": 1765152000,
+      "end": 1765738800.0,
+      "source": "us_settlement_and_early_book_history",
+      "observation_method": "initial_window",
+      "delay_days": 0.333,
+      "listed_end_buffer_days": 6.792
+    },
+    "aec-cbb-nill-elon-2025-12-13": {
+      "category": "sports",
+      "event": "q:northern illinois vs. elon:2025-12-14",
+      "p": 0.5,
+      "ask": 0.5,
+      "bid": 0.5,
+      "y": 0,
+      "t": 1765152000,
+      "end": 1765717200.0,
+      "source": "us_settlement_and_early_book_history",
+      "observation_method": "initial_window",
+      "delay_days": 0.333,
+      "listed_end_buffer_days": 6.542
+    },
+    "aec-cbb-toledo-robms-2025-12-13": {
+      "category": "sports",
+      "event": "q:toledo vs. robert morris:2025-12-14",
+      "p": 0.5,
+      "ask": 0.5,
+      "bid": 0.5,
+      "y": 0,
+      "t": 1765152000,
+      "end": 1765717200.0,
+      "source": "us_settlement_and_early_book_history",
+      "observation_method": "initial_window",
+      "delay_days": 0.333,
+      "listed_end_buffer_days": 6.542
+    },
+    "aec-cbb-bostu-dart-2025-12-13": {
+      "category": "sports",
+      "event": "q:boston vs. dartmouth:2025-12-14",
+      "p": 0.5,
+      "ask": 0.5,
+      "bid": 0.5,
+      "y": 0,
+      "t": 1765152000,
+      "end": 1765720800.0,
+      "source": "us_settlement_and_early_book_history",
+      "observation_method": "initial_window",
+      "delay_days": 0.333,
+      "listed_end_buffer_days": 6.583
+    },
+    "aec-cbb-old-gmsn-2025-12-13": {
+      "category": "sports",
+      "event": "q:old dominion vs. george mason:2025-12-14",
+      "p": 0.5,
+      "ask": 0.5,
+      "bid": 0.5,
+      "y": 0,
+      "t": 1765152000,
+      "end": 1765733400.0,
+      "source": "us_settlement_and_early_book_history",
+      "observation_method": "initial_window",
+      "delay_days": 0.333,
+      "listed_end_buffer_days": 6.729
+    },
+    "aec-cbb-evans-nd-2025-12-13": {
+      "category": "sports",
+      "event": "q:evansville vs. notre dame:2025-12-14",
+      "p": 0.5,
+      "ask": 0.5,
+      "bid": 0.5,
+      "y": 0,
+      "t": 1765152000,
+      "end": 1765738800.0,
+      "source": "us_settlement_and_early_book_history",
+      "observation_method": "initial_window",
+      "delay_days": 0.333,
+      "listed_end_buffer_days": 6.792
+    },
+    "aec-cbb-gas-uwg-2025-12-13": {
+      "category": "sports",
+      "event": "q:georgia southern vs. west georgia:2025-12-14",
+      "p": 0.5,
+      "ask": 0.5,
+      "bid": 0.5,
+      "y": 1,
+      "t": 1765152000,
+      "end": 1765688400.0,
+      "source": "us_settlement_and_early_book_history",
+      "observation_method": "initial_window",
+      "delay_days": 0.333,
+      "listed_end_buffer_days": 6.208
     }
   },
   "v31_queue": [
-    {
-      "slug": "aec-cbb-will-ndak-2025-12-13",
-      "category": "sports",
-      "event": "q:western illinois vs. north dakota:2025-12-14",
-      "startDate": "2025-12-07T16:00:05Z",
-      "endDate": "2025-12-14T19:00:00Z",
-      "question": "Western Illinois vs. North Dakota",
-      "attempts": 0
-    },
-    {
-      "slug": "aec-cbb-ndkst-drake-2025-12-13",
-      "category": "sports",
-      "event": "q:north dakota state vs. drake:2025-12-14",
-      "startDate": "2025-12-07T16:00:05Z",
-      "endDate": "2025-12-14T19:00:00Z",
-      "question": "North Dakota State vs. Drake",
-      "attempts": 0
-    },
-    {
-      "slug": "aec-cbb-uscb-utahv-2025-12-13",
-      "category": "sports",
-      "event": "q:uc santa barbara vs. utah valley:2025-12-14",
-      "startDate": "2025-12-07T16:00:05Z",
-      "endDate": "2025-12-14T00:00:00Z",
-      "question": "UC Santa Barbara vs. Utah Valley",
-      "attempts": 0
-    },
-    {
-      "slug": "aec-cbb-albny-flatl-2025-12-13",
-      "category": "sports",
-      "event": "q:albany vs. florida atlantic:2025-12-14",
-      "startDate": "2025-12-07T16:00:05Z",
-      "endDate": "2025-12-14T12:00:00Z",
-      "question": "Albany vs. Florida Atlantic",
-      "attempts": 0
-    },
-    {
-      "slug": "aec-cbb-umass-flst-2025-12-13",
-      "category": "sports",
-      "event": "q:massachusetts vs. florida state:2025-12-14",
-      "startDate": "2025-12-07T16:00:05Z",
-      "endDate": "2025-12-14T17:00:00Z",
-      "question": "Massachusetts vs. Florida State",
-      "attempts": 0
-    },
-    {
-      "slug": "aec-cbb-pvam-sdak-2025-12-13",
-      "category": "sports",
-      "event": "q:prairie view a&m vs. south dakota:2025-12-14",
-      "startDate": "2025-12-07T16:00:05Z",
-      "endDate": "2025-12-14T19:00:00Z",
-      "question": "Prairie View A&M vs. South Dakota",
-      "attempts": 0
-    },
-    {
-      "slug": "aec-cbb-nill-elon-2025-12-13",
-      "category": "sports",
-      "event": "q:northern illinois vs. elon:2025-12-14",
-      "startDate": "2025-12-07T16:00:05Z",
-      "endDate": "2025-12-14T13:00:00Z",
-      "question": "Northern Illinois vs. Elon",
-      "attempts": 0
-    },
-    {
-      "slug": "aec-cbb-toledo-robms-2025-12-13",
-      "category": "sports",
-      "event": "q:toledo vs. robert morris:2025-12-14",
-      "startDate": "2025-12-07T16:00:05Z",
-      "endDate": "2025-12-14T13:00:00Z",
-      "question": "Toledo vs. Robert Morris",
-      "attempts": 0
-    },
-    {
-      "slug": "aec-cbb-bostu-dart-2025-12-13",
-      "category": "sports",
-      "event": "q:boston vs. dartmouth:2025-12-14",
-      "startDate": "2025-12-07T16:00:05Z",
-      "endDate": "2025-12-14T14:00:00Z",
-      "question": "Boston vs. Dartmouth",
-      "attempts": 0
-    },
-    {
-      "slug": "aec-cbb-old-gmsn-2025-12-13",
-      "category": "sports",
-      "event": "q:old dominion vs. george mason:2025-12-14",
-      "startDate": "2025-12-07T16:00:05Z",
-      "endDate": "2025-12-14T17:30:00Z",
-      "question": "Old Dominion vs. George Mason",
-      "attempts": 0
-    },
-    {
-      "slug": "aec-cbb-evans-nd-2025-12-13",
-      "category": "sports",
-      "event": "q:evansville vs. notre dame:2025-12-14",
-      "startDate": "2025-12-07T16:00:05Z",
-      "endDate": "2025-12-14T19:00:00Z",
-      "question": "Evansville vs. Notre Dame",
-      "attempts": 0
-    },
-    {
-      "slug": "aec-cbb-gas-uwg-2025-12-13",
-      "category": "sports",
-      "event": "q:georgia southern vs. west georgia:2025-12-14",
-      "startDate": "2025-12-07T16:00:05Z",
-      "endDate": "2025-12-14T05:00:00Z",
-      "question": "Georgia Southern vs. West Georgia",
-      "attempts": 0
-    },
     {
       "slug": "aec-cbb-cmich-stbr-2025-12-13",
       "category": "sports",
@@ -19568,14 +19614,14 @@
     "aec-cbb-ucsd-csu-2026-01-17": "no_safe_early_quote:short_market_duration",
     "aec-nba-mia-orl-2025-12-09": "no_safe_early_quote:early_spread_above_10c"
   },
-  "v31_offset": 600,
-  "v31_last_list": 1797644092.7452657,
+  "v31_offset": 700,
+  "v31_last_list": 1797776111.5239613,
   "v321_legacy_recheck_done": true,
   "v322_diagnostic_recheck_done": true,
   "v33_recovery_recheck_done": true,
   "v33_discovery_lanes": [
     {
-      "offset": 600,
+      "offset": 700,
       "exhausted": false
     },
     {
@@ -19591,5 +19637,5 @@
       "exhausted": false
     }
   ],
-  "v33_next_lane": 0
+  "v33_next_lane": 1
 }
