@@ -436,7 +436,7 @@
     },
     "aachc-ufc-welterw-2026-12-31-champ-islmak": {
       "anchor": 0.99,
-      "last_seen": 1797803695.7230194,
+      "last_seen": 1797814458.907225,
       "last_ask": 0.99,
       "last_bid": 0.97,
       "stat_edge_active": false
@@ -663,6 +663,10 @@
     "tec-nba-champ-2027-06-18-w-tor",
     "tec-nba-champ-2027-06-18-w-uta",
     "tec-nba-champ-2027-06-18-w-was",
+    "tec-nba-eastconf-2027-05-19-w-bkn",
+    "tec-nba-eastconf-2027-05-19-w-bos",
+    "tec-nba-eastconf-2027-05-19-w-cha",
+    "tec-nba-eastconf-2027-05-19-w-chi",
     "tec-nba-eastconf-2027-05-19-w-cle",
     "tec-nba-eastconf-2027-05-19-w-det",
     "tec-nba-eastconf-2027-05-19-w-ind",
@@ -2778,7 +2782,7 @@
       "settled_at": 0
     }
   },
-  "upgrade_cursor": 98,
+  "upgrade_cursor": 99,
   "upgrade_price_history": {
     "ipcc-2026ipos-stripe": [
       {
@@ -4404,6 +4408,11 @@
     "aachc-ufc-welterw-2026-12-31-champ-islmak": [
       {
         "t": 1797803692.2819762,
+        "ask": 0.99,
+        "bid": 0.97
+      },
+      {
+        "t": 1797814458.841039,
         "ask": 0.99,
         "bid": 0.97
       }
@@ -9929,9 +9938,14 @@
           "day": 20807,
           "bid": 0.97,
           "ask": 0.99
+        },
+        {
+          "day": 20808,
+          "bid": 0.97,
+          "ask": 0.99
         }
       ],
-      "last_seen": 1797803692.2819762,
+      "last_seen": 1797814458.841039,
       "last_bid": 0.97,
       "last_ask": 0.99
     }
@@ -17292,117 +17306,177 @@
       "observation_method": "initial_window",
       "delay_days": 0.333,
       "listed_end_buffer_days": 6.792
+    },
+    "aec-cbb-soumis-miss-2025-12-13": {
+      "category": "sports",
+      "event": "q:southern miss vs. ole miss:2025-12-14",
+      "p": 0.5,
+      "ask": 0.5,
+      "bid": 0.5,
+      "y": 0,
+      "t": 1765152000,
+      "end": 1765742400.0,
+      "source": "us_settlement_and_early_book_history",
+      "observation_method": "initial_window",
+      "delay_days": 0.333,
+      "listed_end_buffer_days": 6.833
+    },
+    "aec-cbb-tulsa-nmxst-2025-12-13": {
+      "category": "sports",
+      "event": "q:tulsa vs. new mexico state:2025-12-14",
+      "p": 0.5,
+      "ask": 0.5,
+      "bid": 0.5,
+      "y": 1,
+      "t": 1765152000,
+      "end": 1765742400.0,
+      "source": "us_settlement_and_early_book_history",
+      "observation_method": "initial_window",
+      "delay_days": 0.333,
+      "listed_end_buffer_days": 6.833
+    },
+    "aec-cbb-niagra-morgst-2025-12-13": {
+      "category": "sports",
+      "event": "q:niagara vs. morgan state:2025-12-14",
+      "p": 0.5,
+      "ask": 0.5,
+      "bid": 0.5,
+      "y": 0,
+      "t": 1765152000,
+      "end": 1765728000.0,
+      "source": "us_settlement_and_early_book_history",
+      "observation_method": "initial_window",
+      "delay_days": 0.333,
+      "listed_end_buffer_days": 6.667
+    },
+    "aec-cbb-marq-pur-2025-12-13": {
+      "category": "sports",
+      "event": "q:marquette vs. purdue:2025-12-14",
+      "p": 0.5,
+      "ask": 0.5,
+      "bid": 0.5,
+      "y": 0,
+      "t": 1765152000,
+      "end": 1765738800.0,
+      "source": "us_settlement_and_early_book_history",
+      "observation_method": "initial_window",
+      "delay_days": 0.333,
+      "listed_end_buffer_days": 6.792
+    },
+    "aec-cbb-mphs-lou-2025-12-13": {
+      "category": "sports",
+      "event": "q:memphis vs. louisville:2025-12-14",
+      "p": 0.5,
+      "ask": 0.5,
+      "bid": 0.5,
+      "y": 0,
+      "t": 1765152000,
+      "end": 1765744200.0,
+      "source": "us_settlement_and_early_book_history",
+      "observation_method": "initial_window",
+      "delay_days": 0.333,
+      "listed_end_buffer_days": 6.854
+    },
+    "aec-cbb-kanst-creigh-2025-12-13": {
+      "category": "sports",
+      "event": "q:kansas state vs. creighton:2025-12-14",
+      "p": 0.5,
+      "ask": 0.5,
+      "bid": 0.5,
+      "y": 1,
+      "t": 1765152000,
+      "end": 1765742400.0,
+      "source": "us_settlement_and_early_book_history",
+      "observation_method": "initial_window",
+      "delay_days": 0.333,
+      "listed_end_buffer_days": 6.833
+    },
+    "aec-cbb-delst-longwd-2025-12-13": {
+      "category": "sports",
+      "event": "q:delaware state vs. longwood:2025-12-14",
+      "p": 0.5,
+      "ask": 0.5,
+      "bid": 0.5,
+      "y": 1,
+      "t": 1765152000,
+      "end": 1765724400.0,
+      "source": "us_settlement_and_early_book_history",
+      "observation_method": "initial_window",
+      "delay_days": 0.333,
+      "listed_end_buffer_days": 6.625
+    },
+    "aec-cbb-howrd-hamp-2025-12-13": {
+      "category": "sports",
+      "event": "q:howard vs. hampton:2025-12-14",
+      "p": 0.5,
+      "ask": 0.5,
+      "bid": 0.5,
+      "y": 1,
+      "t": 1765152000,
+      "end": 1765742400.0,
+      "source": "us_settlement_and_early_book_history",
+      "observation_method": "initial_window",
+      "delay_days": 0.333,
+      "listed_end_buffer_days": 6.833
+    },
+    "aec-cbb-no-hou-2025-12-13": {
+      "category": "sports",
+      "event": "q:new orleans vs. houston:2025-12-14",
+      "p": 0.5,
+      "ask": 0.5,
+      "bid": 0.5,
+      "y": 0,
+      "t": 1765152000,
+      "end": 1765724400.0,
+      "source": "us_settlement_and_early_book_history",
+      "observation_method": "initial_window",
+      "delay_days": 0.333,
+      "listed_end_buffer_days": 6.625
+    },
+    "aec-cbb-cencon-bing-2025-12-13": {
+      "category": "sports",
+      "event": "q:central connecticut state vs. binghamton:2025-12-14",
+      "p": 0.5,
+      "ask": 0.5,
+      "bid": 0.5,
+      "y": 1,
+      "t": 1765152000,
+      "end": 1765746000.0,
+      "source": "us_settlement_and_early_book_history",
+      "observation_method": "initial_window",
+      "delay_days": 0.333,
+      "listed_end_buffer_days": 6.875
+    },
+    "aec-cbb-hofst-syra-2025-12-13": {
+      "category": "sports",
+      "event": "q:hofstra vs. syracuse:2025-12-14",
+      "p": 0.5,
+      "ask": 0.5,
+      "bid": 0.5,
+      "y": 1,
+      "t": 1765152000,
+      "end": 1765746000.0,
+      "source": "us_settlement_and_early_book_history",
+      "observation_method": "initial_window",
+      "delay_days": 0.333,
+      "listed_end_buffer_days": 6.875
+    },
+    "aec-cbb-akron-murst-2025-12-13": {
+      "category": "sports",
+      "event": "q:akron vs. murray state:2025-12-14",
+      "p": 0.5,
+      "ask": 0.5,
+      "bid": 0.5,
+      "y": 0,
+      "t": 1765152000,
+      "end": 1765746000.0,
+      "source": "us_settlement_and_early_book_history",
+      "observation_method": "initial_window",
+      "delay_days": 0.333,
+      "listed_end_buffer_days": 6.875
     }
   },
   "v31_queue": [
-    {
-      "slug": "aec-cbb-soumis-miss-2025-12-13",
-      "category": "sports",
-      "event": "q:southern miss vs. ole miss:2025-12-14",
-      "startDate": "2025-12-07T16:00:06Z",
-      "endDate": "2025-12-14T20:00:00Z",
-      "question": "Southern Miss vs. Ole Miss",
-      "attempts": 0
-    },
-    {
-      "slug": "aec-cbb-tulsa-nmxst-2025-12-13",
-      "category": "sports",
-      "event": "q:tulsa vs. new mexico state:2025-12-14",
-      "startDate": "2025-12-07T16:00:06Z",
-      "endDate": "2025-12-14T20:00:00Z",
-      "question": "Tulsa vs. New Mexico State",
-      "attempts": 0
-    },
-    {
-      "slug": "aec-cbb-niagra-morgst-2025-12-13",
-      "category": "sports",
-      "event": "q:niagara vs. morgan state:2025-12-14",
-      "startDate": "2025-12-07T16:00:06Z",
-      "endDate": "2025-12-14T16:00:00Z",
-      "question": "Niagara vs. Morgan State",
-      "attempts": 0
-    },
-    {
-      "slug": "aec-cbb-marq-pur-2025-12-13",
-      "category": "sports",
-      "event": "q:marquette vs. purdue:2025-12-14",
-      "startDate": "2025-12-07T16:00:06Z",
-      "endDate": "2025-12-14T19:00:00Z",
-      "question": "Marquette vs. Purdue",
-      "attempts": 0
-    },
-    {
-      "slug": "aec-cbb-mphs-lou-2025-12-13",
-      "category": "sports",
-      "event": "q:memphis vs. louisville:2025-12-14",
-      "startDate": "2025-12-07T16:00:06Z",
-      "endDate": "2025-12-14T20:30:00Z",
-      "question": "Memphis vs. Louisville",
-      "attempts": 0
-    },
-    {
-      "slug": "aec-cbb-kanst-creigh-2025-12-13",
-      "category": "sports",
-      "event": "q:kansas state vs. creighton:2025-12-14",
-      "startDate": "2025-12-07T16:00:06Z",
-      "endDate": "2025-12-14T20:00:00Z",
-      "question": "Kansas State vs. Creighton",
-      "attempts": 0
-    },
-    {
-      "slug": "aec-cbb-delst-longwd-2025-12-13",
-      "category": "sports",
-      "event": "q:delaware state vs. longwood:2025-12-14",
-      "startDate": "2025-12-07T16:00:06Z",
-      "endDate": "2025-12-14T15:00:00Z",
-      "question": "Delaware State vs. Longwood",
-      "attempts": 0
-    },
-    {
-      "slug": "aec-cbb-howrd-hamp-2025-12-13",
-      "category": "sports",
-      "event": "q:howard vs. hampton:2025-12-14",
-      "startDate": "2025-12-07T16:00:06Z",
-      "endDate": "2025-12-14T20:00:00Z",
-      "question": "Howard vs. Hampton",
-      "attempts": 0
-    },
-    {
-      "slug": "aec-cbb-no-hou-2025-12-13",
-      "category": "sports",
-      "event": "q:new orleans vs. houston:2025-12-14",
-      "startDate": "2025-12-07T16:00:06Z",
-      "endDate": "2025-12-14T15:00:00Z",
-      "question": "New Orleans vs. Houston",
-      "attempts": 0
-    },
-    {
-      "slug": "aec-cbb-cencon-bing-2025-12-13",
-      "category": "sports",
-      "event": "q:central connecticut state vs. binghamton:2025-12-14",
-      "startDate": "2025-12-07T16:00:07Z",
-      "endDate": "2025-12-14T21:00:00Z",
-      "question": "Central Connecticut State vs. Binghamton",
-      "attempts": 0
-    },
-    {
-      "slug": "aec-cbb-hofst-syra-2025-12-13",
-      "category": "sports",
-      "event": "q:hofstra vs. syracuse:2025-12-14",
-      "startDate": "2025-12-07T16:00:06Z",
-      "endDate": "2025-12-14T21:00:00Z",
-      "question": "Hofstra vs. Syracuse",
-      "attempts": 0
-    },
-    {
-      "slug": "aec-cbb-akron-murst-2025-12-13",
-      "category": "sports",
-      "event": "q:akron vs. murray state:2025-12-14",
-      "startDate": "2025-12-07T16:00:06Z",
-      "endDate": "2025-12-14T21:00:00Z",
-      "question": "Akron vs. Murray State",
-      "attempts": 0
-    },
     {
       "slug": "aec-cbb-marist-bryant-2025-12-13",
       "category": "sports",
