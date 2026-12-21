@@ -1025,7 +1025,7 @@
     "usgcc-aliens-12-31-2026"
   ],
   "initialized": true,
-  "last_digest": 1797835774.0680704,
+  "last_digest": 1797870034.215086,
   "training_samples": {
     "tec-mls-winner-2026-11-07-rsl": {
       "category": "sports",
@@ -2810,7 +2810,7 @@
       "settled_at": 0
     }
   },
-  "upgrade_cursor": 100,
+  "upgrade_cursor": 101,
   "upgrade_price_history": {
     "ipcc-2026ipos-stripe": [
       {
@@ -17711,117 +17711,135 @@
       "observation_method": "initial_window",
       "delay_days": 0.958,
       "listed_end_buffer_days": 3.042
+    },
+    "aec-nba-ny-no-2025-12-29": {
+      "category": "sports",
+      "event": "q:new york vs. new orleans:2025-12-31",
+      "p": 0.791,
+      "ask": 0.8,
+      "bid": 0.782,
+      "y": 1,
+      "t": 1766880000,
+      "end": 1767142800.0,
+      "source": "us_settlement_and_early_book_history",
+      "observation_method": "initial_window",
+      "delay_days": 0.958,
+      "listed_end_buffer_days": 3.042
+    },
+    "aec-nba-atl-okc-2025-12-29": {
+      "category": "sports",
+      "event": "q:atlanta vs. oklahoma city:2025-12-31",
+      "p": 0.1405,
+      "ask": 0.15,
+      "bid": 0.131,
+      "y": 0,
+      "t": 1766880000,
+      "end": 1767142800.0,
+      "source": "us_settlement_and_early_book_history",
+      "observation_method": "initial_window",
+      "delay_days": 0.958,
+      "listed_end_buffer_days": 3.042
+    },
+    "aec-nba-cle-sa-2025-12-29": {
+      "category": "sports",
+      "event": "q:cleveland vs. san antonio:2025-12-31",
+      "p": 0.363,
+      "ask": 0.376,
+      "bid": 0.35,
+      "y": 1,
+      "t": 1766880000,
+      "end": 1767142800.0,
+      "source": "us_settlement_and_early_book_history",
+      "observation_method": "initial_window",
+      "delay_days": 0.958,
+      "listed_end_buffer_days": 3.042
+    },
+    "aec-nhl-nas-uta-2025-12-29": {
+      "category": "sports",
+      "event": "q:nas predators vs. uta mammoth:2025-12-31",
+      "p": 0.412,
+      "ask": 0.42,
+      "bid": 0.404,
+      "y": 1,
+      "t": 1766880000,
+      "end": 1767146400.0,
+      "source": "us_settlement_and_early_book_history",
+      "observation_method": "initial_window",
+      "delay_days": 0.917,
+      "listed_end_buffer_days": 3.083
+    },
+    "aec-nhl-la-col-2025-12-29": {
+      "category": "sports",
+      "event": "q:la kings vs. col avalanche:2025-12-31",
+      "p": 0.3185,
+      "ask": 0.327,
+      "bid": 0.31,
+      "y": 0,
+      "t": 1766880000,
+      "end": 1767146400.0,
+      "source": "us_settlement_and_early_book_history",
+      "observation_method": "initial_window",
+      "delay_days": 0.917,
+      "listed_end_buffer_days": 3.083
+    },
+    "aec-nhl-bos-cgy-2025-12-29": {
+      "category": "sports",
+      "event": "q:bos bruins vs. cgy flames:2025-12-31",
+      "p": 0.4405,
+      "ask": 0.45,
+      "bid": 0.431,
+      "y": 0,
+      "t": 1766880000,
+      "end": 1767146400.0,
+      "source": "us_settlement_and_early_book_history",
+      "observation_method": "initial_window",
+      "delay_days": 0.917,
+      "listed_end_buffer_days": 3.083
+    },
+    "aec-nhl-van-sea-2025-12-29": {
+      "category": "sports",
+      "event": "q:van canucks vs. sea kraken:2025-12-31",
+      "p": 0.508,
+      "ask": 0.515,
+      "bid": 0.501,
+      "y": 1,
+      "t": 1766966400,
+      "end": 1767150000.0,
+      "source": "us_settlement_and_early_book_history",
+      "observation_method": "initial_window",
+      "delay_days": 1.875,
+      "listed_end_buffer_days": 2.125
+    },
+    "aec-nhl-min-veg-2025-12-29": {
+      "category": "sports",
+      "event": "q:min wild vs. veg golden knights:2025-12-31",
+      "p": 0.457,
+      "ask": 0.473,
+      "bid": 0.441,
+      "y": 1,
+      "t": 1766880000,
+      "end": 1767150000.0,
+      "source": "us_settlement_and_early_book_history",
+      "observation_method": "initial_window",
+      "delay_days": 0.875,
+      "listed_end_buffer_days": 3.125
+    },
+    "aec-nhl-sj-ana-2025-12-29": {
+      "category": "sports",
+      "event": "q:sj sharks vs. ana ducks:2025-12-31",
+      "p": 0.3595,
+      "ask": 0.369,
+      "bid": 0.35,
+      "y": 1,
+      "t": 1766880000,
+      "end": 1767150000.0,
+      "source": "us_settlement_and_early_book_history",
+      "observation_method": "initial_window",
+      "delay_days": 0.875,
+      "listed_end_buffer_days": 3.125
     }
   },
   "v31_queue": [
-    {
-      "slug": "aec-nba-ny-no-2025-12-29",
-      "category": "sports",
-      "event": "q:new york vs. new orleans:2025-12-31",
-      "startDate": "2025-12-27T01:00:01Z",
-      "endDate": "2025-12-31T01:00:00Z",
-      "question": "New York vs. New Orleans",
-      "attempts": 0
-    },
-    {
-      "slug": "aec-nba-atl-okc-2025-12-29",
-      "category": "sports",
-      "event": "q:atlanta vs. oklahoma city:2025-12-31",
-      "startDate": "2025-12-27T01:00:01Z",
-      "endDate": "2025-12-31T01:00:00Z",
-      "question": "Atlanta vs. Oklahoma City",
-      "attempts": 0
-    },
-    {
-      "slug": "aec-nba-cle-sa-2025-12-29",
-      "category": "sports",
-      "event": "q:cleveland vs. san antonio:2025-12-31",
-      "startDate": "2025-12-27T01:00:02Z",
-      "endDate": "2025-12-31T01:00:00Z",
-      "question": "Cleveland vs. San Antonio",
-      "attempts": 0
-    },
-    {
-      "slug": "aec-cbb-neom-ore-2025-12-28",
-      "category": "sports",
-      "event": "q:omaha vs. oregon:2025-12-30",
-      "startDate": "2025-12-27T01:00:04Z",
-      "endDate": "2025-12-30T01:00:00Z",
-      "question": "Omaha vs. Oregon",
-      "attempts": 0
-    },
-    {
-      "slug": "aec-cbb-gnzg-pepp-2025-12-28",
-      "category": "sports",
-      "event": "q:gonzaga vs. pepperdine:2025-12-30",
-      "startDate": "2025-12-27T01:00:04Z",
-      "endDate": "2025-12-30T01:00:00Z",
-      "question": "Gonzaga vs. Pepperdine",
-      "attempts": 0
-    },
-    {
-      "slug": "aec-cbb-sf-sea-2025-12-28",
-      "category": "sports",
-      "event": "q:san francisco vs. seattle:2025-12-30",
-      "startDate": "2025-12-27T01:00:04Z",
-      "endDate": "2025-12-30T01:00:00Z",
-      "question": "San Francisco vs. Seattle",
-      "attempts": 0
-    },
-    {
-      "slug": "aec-nhl-nas-uta-2025-12-29",
-      "category": "sports",
-      "event": "q:nas predators vs. uta mammoth:2025-12-31",
-      "startDate": "2025-12-27T02:00:01Z",
-      "endDate": "2025-12-31T02:00:00Z",
-      "question": "NAS Predators vs. UTA Mammoth",
-      "attempts": 0
-    },
-    {
-      "slug": "aec-nhl-la-col-2025-12-29",
-      "category": "sports",
-      "event": "q:la kings vs. col avalanche:2025-12-31",
-      "startDate": "2025-12-27T02:00:02Z",
-      "endDate": "2025-12-31T02:00:00Z",
-      "question": "LA Kings vs. COL Avalanche",
-      "attempts": 0
-    },
-    {
-      "slug": "aec-nhl-bos-cgy-2025-12-29",
-      "category": "sports",
-      "event": "q:bos bruins vs. cgy flames:2025-12-31",
-      "startDate": "2025-12-27T02:00:02Z",
-      "endDate": "2025-12-31T02:00:00Z",
-      "question": "BOS Bruins vs. CGY Flames",
-      "attempts": 0
-    },
-    {
-      "slug": "aec-nhl-van-sea-2025-12-29",
-      "category": "sports",
-      "event": "q:van canucks vs. sea kraken:2025-12-31",
-      "startDate": "2025-12-27T03:00:01Z",
-      "endDate": "2025-12-31T03:00:00Z",
-      "question": "VAN Canucks vs. SEA Kraken",
-      "attempts": 0
-    },
-    {
-      "slug": "aec-nhl-min-veg-2025-12-29",
-      "category": "sports",
-      "event": "q:min wild vs. veg golden knights:2025-12-31",
-      "startDate": "2025-12-27T03:00:01Z",
-      "endDate": "2025-12-31T03:00:00Z",
-      "question": "MIN Wild vs. VEG Golden Knights",
-      "attempts": 0
-    },
-    {
-      "slug": "aec-nhl-sj-ana-2025-12-29",
-      "category": "sports",
-      "event": "q:sj sharks vs. ana ducks:2025-12-31",
-      "startDate": "2025-12-27T03:00:01Z",
-      "endDate": "2025-12-31T03:00:00Z",
-      "question": "SJ Sharks vs. ANA Ducks",
-      "attempts": 0
-    },
     {
       "slug": "aec-nba-dal-por-2025-12-29",
       "category": "sports",
@@ -20881,7 +20899,10 @@
     "aec-cbb-ncar-cah-2026-01-17": "no_safe_early_quote:short_market_duration",
     "aec-cbb-ucsd-csu-2026-01-17": "no_safe_early_quote:short_market_duration",
     "aec-nba-mia-orl-2025-12-09": "no_safe_early_quote:early_spread_above_10c",
-    "aec-cbb-stmry-loymry-2025-12-28": "no_safe_early_quote:short_market_duration"
+    "aec-cbb-stmry-loymry-2025-12-28": "no_safe_early_quote:short_market_duration",
+    "aec-cbb-neom-ore-2025-12-28": "no_safe_early_quote:short_market_duration",
+    "aec-cbb-gnzg-pepp-2025-12-28": "no_safe_early_quote:short_market_duration",
+    "aec-cbb-sf-sea-2025-12-28": "no_safe_early_quote:short_market_duration"
   },
   "v31_offset": 700,
   "v31_last_list": 1797791713.1690652,
