@@ -2,8 +2,8 @@
   "observations": {
     "ipcc-openai-2027-06-30": {
       "anchor": 0.68,
-      "last_seen": 1797803694.9739013,
-      "last_ask": 0.7,
+      "last_seen": 1797835772.980744,
+      "last_ask": 0.69,
       "last_bid": 0.67,
       "stat_edge_active": false
     },
@@ -12,13 +12,6 @@
       "last_seen": 1797546505.5595362,
       "last_ask": 0.04,
       "last_bid": 0.01,
-      "stat_edge_active": false
-    },
-    "tec-nfl-dpoy-2027-02-11-w-tjwatt": {
-      "anchor": 0.05,
-      "last_seen": 1797223578.7715764,
-      "last_ask": 0.05,
-      "last_bid": 0.04,
       "stat_edge_active": false
     },
     "tec-nfl-dpoy-2027-02-11-w-jefsim": {
@@ -440,6 +433,20 @@
       "last_ask": 0.99,
       "last_bid": 0.97,
       "stat_edge_active": false
+    },
+    "aachc-ufc-lightw-2026-12-31-champ-maxhol": {
+      "anchor": 0.02,
+      "last_seen": 1797835771.6831248,
+      "last_ask": 0.02,
+      "last_bid": 0.01,
+      "stat_edge_active": false
+    },
+    "aachc-ufc-lightw-2026-12-31-champ-jusgae": {
+      "anchor": 0.99,
+      "last_seen": 1797835772.0964637,
+      "last_ask": 0.99,
+      "last_bid": 0.98,
+      "stat_edge_active": false
     }
   },
   "seen_slugs": [
@@ -663,6 +670,7 @@
     "tec-nba-champ-2027-06-18-w-tor",
     "tec-nba-champ-2027-06-18-w-uta",
     "tec-nba-champ-2027-06-18-w-was",
+    "tec-nba-eastconf-2027-05-19-w-atl",
     "tec-nba-eastconf-2027-05-19-w-bkn",
     "tec-nba-eastconf-2027-05-19-w-bos",
     "tec-nba-eastconf-2027-05-19-w-cha",
@@ -677,6 +685,8 @@
     "tec-nba-eastconf-2027-05-19-w-phi",
     "tec-nba-eastconf-2027-05-19-w-tor",
     "tec-nba-eastconf-2027-05-19-w-was",
+    "tec-nba-westconf-2027-05-29-w-sas",
+    "tec-nba-westconf-2027-05-29-w-uta",
     "tec-nfl-afcchamp-2027-01-31-w-balrav",
     "tec-nfl-afcchamp-2027-01-31-w-bufbil",
     "tec-nfl-afcchamp-2027-01-31-w-cinben",
@@ -1015,7 +1025,7 @@
     "usgcc-aliens-12-31-2026"
   ],
   "initialized": true,
-  "last_digest": 1797803697.1902077,
+  "last_digest": 1797835774.0680704,
   "training_samples": {
     "tec-mls-winner-2026-11-07-rsl": {
       "category": "sports",
@@ -2780,9 +2790,27 @@
       "result": null,
       "last_check": 0,
       "settled_at": 0
+    },
+    "aachc-ufc-lightw-2026-12-31-champ-maxhol": {
+      "category": "sports",
+      "p": 0.015,
+      "first_seen": 1797835771.6831152,
+      "end_ts": 1799985600.0,
+      "result": null,
+      "last_check": 0,
+      "settled_at": 0
+    },
+    "aachc-ufc-lightw-2026-12-31-champ-jusgae": {
+      "category": "sports",
+      "p": 0.985,
+      "first_seen": 1797835772.0964527,
+      "end_ts": 1799985600.0,
+      "result": null,
+      "last_check": 0,
+      "settled_at": 0
     }
   },
-  "upgrade_cursor": 99,
+  "upgrade_cursor": 100,
   "upgrade_price_history": {
     "ipcc-2026ipos-stripe": [
       {
@@ -3056,11 +3084,6 @@
     ],
     "ipcc-openai-2027-06-30": [
       {
-        "t": 1797722581.9274774,
-        "ask": 0.72,
-        "bid": 0.68
-      },
-      {
         "t": 1797776113.5932667,
         "ask": 0.71,
         "bid": 0.68
@@ -3068,6 +3091,11 @@
       {
         "t": 1797803692.2819762,
         "ask": 0.7,
+        "bid": 0.67
+      },
+      {
+        "t": 1797835770.2013373,
+        "ask": 0.69,
         "bid": 0.67
       }
     ],
@@ -4415,6 +4443,20 @@
         "t": 1797814458.841039,
         "ask": 0.99,
         "bid": 0.97
+      }
+    ],
+    "aachc-ufc-lightw-2026-12-31-champ-maxhol": [
+      {
+        "t": 1797835770.2013373,
+        "ask": 0.02,
+        "bid": 0.01
+      }
+    ],
+    "aachc-ufc-lightw-2026-12-31-champ-jusgae": [
+      {
+        "t": 1797835770.2013373,
+        "ask": 0.99,
+        "bid": 0.98
       }
     ]
   },
@@ -5861,11 +5903,16 @@
           "day": 20807,
           "bid": 0.68,
           "ask": 0.71
+        },
+        {
+          "day": 20808,
+          "bid": 0.67,
+          "ask": 0.69
         }
       ],
-      "last_seen": 1797803692.2819762,
+      "last_seen": 1797835770.2013373,
       "last_bid": 0.67,
-      "last_ask": 0.7
+      "last_ask": 0.69
     },
     "ipcc-openai-2026-12-31": {
       "first_seen": 1795112058.7720532,
@@ -9947,6 +9994,42 @@
       ],
       "last_seen": 1797814458.841039,
       "last_bid": 0.97,
+      "last_ask": 0.99
+    },
+    "aachc-ufc-lightw-2026-12-31-champ-maxhol": {
+      "first_seen": 1797835770.2013373,
+      "first_bid": 0.01,
+      "first_ask": 0.02,
+      "category": "sports",
+      "contract": "UFC Lightweight Champion on Dec 31, 2026 \u2014 Max Holloway",
+      "end_date": "2027-01-15T04:00:00Z",
+      "daily": [
+        {
+          "day": 20808,
+          "bid": 0.01,
+          "ask": 0.02
+        }
+      ],
+      "last_seen": 1797835770.2013373,
+      "last_bid": 0.01,
+      "last_ask": 0.02
+    },
+    "aachc-ufc-lightw-2026-12-31-champ-jusgae": {
+      "first_seen": 1797835770.2013373,
+      "first_bid": 0.98,
+      "first_ask": 0.99,
+      "category": "sports",
+      "contract": "UFC Lightweight Champion on Dec 31, 2026 \u2014 Justin Gaethje",
+      "end_date": "2027-01-15T04:00:00Z",
+      "daily": [
+        {
+          "day": 20808,
+          "bid": 0.98,
+          "ask": 0.99
+        }
+      ],
+      "last_seen": 1797835770.2013373,
+      "last_bid": 0.98,
       "last_ask": 0.99
     }
   },
@@ -17474,117 +17557,163 @@
       "observation_method": "initial_window",
       "delay_days": 0.333,
       "listed_end_buffer_days": 6.875
+    },
+    "aec-cbb-marist-bryant-2025-12-13": {
+      "category": "sports",
+      "event": "q:marist vs. bryant:2025-12-14",
+      "p": 0.5,
+      "ask": 0.5,
+      "bid": 0.5,
+      "y": 1,
+      "t": 1765152000,
+      "end": 1765728000.0,
+      "source": "us_settlement_and_early_book_history",
+      "observation_method": "initial_window",
+      "delay_days": 0.333,
+      "listed_end_buffer_days": 6.667
+    },
+    "aec-cbb-ucdv-ore-2025-12-13": {
+      "category": "sports",
+      "event": "q:uc davis vs. oregon:2025-12-14",
+      "p": 0.5,
+      "ask": 0.5,
+      "bid": 0.5,
+      "y": 0,
+      "t": 1765152000,
+      "end": 1765746000.0,
+      "source": "us_settlement_and_early_book_history",
+      "observation_method": "initial_window",
+      "delay_days": 0.333,
+      "listed_end_buffer_days": 6.875
+    },
+    "aec-cfb-arz-smu-2026-01-02": {
+      "category": "sports",
+      "event": "q:arizona vs. smu:2026-01-04",
+      "p": 0.573,
+      "ask": 0.582,
+      "bid": 0.564,
+      "y": 0,
+      "t": 1766793600,
+      "end": 1767488400.0,
+      "source": "us_settlement_and_early_book_history",
+      "observation_method": "initial_window",
+      "delay_days": 0.0,
+      "listed_end_buffer_days": 8.042
+    },
+    "aec-cfb-wake-mspst-2026-01-02": {
+      "category": "sports",
+      "event": "q:wake forest vs. mississippi state:2026-01-04",
+      "p": 0.404,
+      "ask": 0.417,
+      "bid": 0.391,
+      "y": 1,
+      "t": 1766793600,
+      "end": 1767488400.0,
+      "source": "us_settlement_and_early_book_history",
+      "observation_method": "initial_window",
+      "delay_days": 0.0,
+      "listed_end_buffer_days": 8.042
+    },
+    "aec-nba-gs-bkn-2025-12-29": {
+      "category": "sports",
+      "event": "q:golden state vs. brooklyn:2025-12-31",
+      "p": 0.623,
+      "ask": 0.64,
+      "bid": 0.606,
+      "y": 1,
+      "t": 1766880000,
+      "end": 1767141000.0,
+      "source": "us_settlement_and_early_book_history",
+      "observation_method": "initial_window",
+      "delay_days": 0.958,
+      "listed_end_buffer_days": 3.021
+    },
+    "aec-nhl-edm-wpg-2025-12-29": {
+      "category": "sports",
+      "event": "q:edm oilers vs. wpg jets:2025-12-31",
+      "p": 0.54,
+      "ask": 0.549,
+      "bid": 0.531,
+      "y": 1,
+      "t": 1766880000,
+      "end": 1767141000.0,
+      "source": "us_settlement_and_early_book_history",
+      "observation_method": "initial_window",
+      "delay_days": 0.958,
+      "listed_end_buffer_days": 3.021
+    },
+    "aec-nba-den-mia-2025-12-29": {
+      "category": "sports",
+      "event": "q:denver vs. miami:2025-12-31",
+      "p": 0.571,
+      "ask": 0.581,
+      "bid": 0.561,
+      "y": 0,
+      "t": 1766880000,
+      "end": 1767141000.0,
+      "source": "us_settlement_and_early_book_history",
+      "observation_method": "initial_window",
+      "delay_days": 0.958,
+      "listed_end_buffer_days": 3.021
+    },
+    "aec-nhl-buf-stl-2025-12-29": {
+      "category": "sports",
+      "event": "q:buf sabres vs. stl blues:2025-12-31",
+      "p": 0.515,
+      "ask": 0.525,
+      "bid": 0.505,
+      "y": 1,
+      "t": 1766880000,
+      "end": 1767142800.0,
+      "source": "us_settlement_and_early_book_history",
+      "observation_method": "initial_window",
+      "delay_days": 0.958,
+      "listed_end_buffer_days": 3.042
+    },
+    "aec-nba-orl-tor-2025-12-29": {
+      "category": "sports",
+      "event": "q:orlando vs. toronto:2025-12-31",
+      "p": 0.496,
+      "ask": 0.51,
+      "bid": 0.482,
+      "y": 0,
+      "t": 1766880000,
+      "end": 1767141000.0,
+      "source": "us_settlement_and_early_book_history",
+      "observation_method": "initial_window",
+      "delay_days": 0.958,
+      "listed_end_buffer_days": 3.021
+    },
+    "aec-nba-min-chi-2025-12-29": {
+      "category": "sports",
+      "event": "q:minnesota vs. chicago:2025-12-31",
+      "p": 0.6495,
+      "ask": 0.659,
+      "bid": 0.64,
+      "y": 1,
+      "t": 1766880000,
+      "end": 1767142800.0,
+      "source": "us_settlement_and_early_book_history",
+      "observation_method": "initial_window",
+      "delay_days": 0.958,
+      "listed_end_buffer_days": 3.042
+    },
+    "aec-nba-ind-hou-2025-12-29": {
+      "category": "sports",
+      "event": "q:indiana vs. houston:2025-12-31",
+      "p": 0.119,
+      "ask": 0.127,
+      "bid": 0.111,
+      "y": 0,
+      "t": 1766880000,
+      "end": 1767142800.0,
+      "source": "us_settlement_and_early_book_history",
+      "observation_method": "initial_window",
+      "delay_days": 0.958,
+      "listed_end_buffer_days": 3.042
     }
   },
   "v31_queue": [
-    {
-      "slug": "aec-cbb-marist-bryant-2025-12-13",
-      "category": "sports",
-      "event": "q:marist vs. bryant:2025-12-14",
-      "startDate": "2025-12-07T16:00:06Z",
-      "endDate": "2025-12-14T16:00:00Z",
-      "question": "Marist vs. Bryant",
-      "attempts": 0
-    },
-    {
-      "slug": "aec-cbb-ucdv-ore-2025-12-13",
-      "category": "sports",
-      "event": "q:uc davis vs. oregon:2025-12-14",
-      "startDate": "2025-12-07T16:00:07Z",
-      "endDate": "2025-12-14T21:00:00Z",
-      "question": "UC Davis vs. Oregon",
-      "attempts": 0
-    },
-    {
-      "slug": "aec-cbb-stmry-loymry-2025-12-28",
-      "category": "sports",
-      "event": "q:saint mary's vs. loyola marymount:2025-12-30",
-      "startDate": "2025-12-27T00:00:05Z",
-      "endDate": "2025-12-30T00:00:00Z",
-      "question": "Saint Mary's vs. Loyola Marymount",
-      "attempts": 0
-    },
-    {
-      "slug": "aec-cfb-arz-smu-2026-01-02",
-      "category": "sports",
-      "event": "q:arizona vs. smu:2026-01-04",
-      "startDate": "2025-12-27T01:00:00Z",
-      "endDate": "2026-01-04T01:00:00Z",
-      "question": "Arizona vs. SMU",
-      "attempts": 0
-    },
-    {
-      "slug": "aec-cfb-wake-mspst-2026-01-02",
-      "category": "sports",
-      "event": "q:wake forest vs. mississippi state:2026-01-04",
-      "startDate": "2025-12-27T01:00:00Z",
-      "endDate": "2026-01-04T01:00:00Z",
-      "question": "Wake Forest vs. Mississippi State",
-      "attempts": 0
-    },
-    {
-      "slug": "aec-nba-gs-bkn-2025-12-29",
-      "category": "sports",
-      "event": "q:golden state vs. brooklyn:2025-12-31",
-      "startDate": "2025-12-27T01:00:01Z",
-      "endDate": "2025-12-31T00:30:00Z",
-      "question": "Golden State vs. Brooklyn",
-      "attempts": 0
-    },
-    {
-      "slug": "aec-nhl-edm-wpg-2025-12-29",
-      "category": "sports",
-      "event": "q:edm oilers vs. wpg jets:2025-12-31",
-      "startDate": "2025-12-27T01:00:01Z",
-      "endDate": "2025-12-31T00:30:00Z",
-      "question": "EDM Oilers vs. WPG Jets",
-      "attempts": 0
-    },
-    {
-      "slug": "aec-nba-den-mia-2025-12-29",
-      "category": "sports",
-      "event": "q:denver vs. miami:2025-12-31",
-      "startDate": "2025-12-27T01:00:01Z",
-      "endDate": "2025-12-31T00:30:00Z",
-      "question": "Denver vs. Miami",
-      "attempts": 0
-    },
-    {
-      "slug": "aec-nhl-buf-stl-2025-12-29",
-      "category": "sports",
-      "event": "q:buf sabres vs. stl blues:2025-12-31",
-      "startDate": "2025-12-27T01:00:01Z",
-      "endDate": "2025-12-31T01:00:00Z",
-      "question": "BUF Sabres vs. STL Blues",
-      "attempts": 0
-    },
-    {
-      "slug": "aec-nba-orl-tor-2025-12-29",
-      "category": "sports",
-      "event": "q:orlando vs. toronto:2025-12-31",
-      "startDate": "2025-12-27T01:00:01Z",
-      "endDate": "2025-12-31T00:30:00Z",
-      "question": "Orlando vs. Toronto",
-      "attempts": 0
-    },
-    {
-      "slug": "aec-nba-min-chi-2025-12-29",
-      "category": "sports",
-      "event": "q:minnesota vs. chicago:2025-12-31",
-      "startDate": "2025-12-27T01:00:01Z",
-      "endDate": "2025-12-31T01:00:00Z",
-      "question": "Minnesota vs. Chicago",
-      "attempts": 0
-    },
-    {
-      "slug": "aec-nba-ind-hou-2025-12-29",
-      "category": "sports",
-      "event": "q:indiana vs. houston:2025-12-31",
-      "startDate": "2025-12-27T01:00:01Z",
-      "endDate": "2025-12-31T01:00:00Z",
-      "question": "Indiana vs. Houston",
-      "attempts": 0
-    },
     {
       "slug": "aec-nba-ny-no-2025-12-29",
       "category": "sports",
@@ -20751,7 +20880,8 @@
     "aec-cbb-will-arlr-2026-01-17": "no_safe_early_quote:short_market_duration",
     "aec-cbb-ncar-cah-2026-01-17": "no_safe_early_quote:short_market_duration",
     "aec-cbb-ucsd-csu-2026-01-17": "no_safe_early_quote:short_market_duration",
-    "aec-nba-mia-orl-2025-12-09": "no_safe_early_quote:early_spread_above_10c"
+    "aec-nba-mia-orl-2025-12-09": "no_safe_early_quote:early_spread_above_10c",
+    "aec-cbb-stmry-loymry-2025-12-28": "no_safe_early_quote:short_market_duration"
   },
   "v31_offset": 700,
   "v31_last_list": 1797791713.1690652,
