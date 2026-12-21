@@ -685,6 +685,10 @@
     "tec-nba-eastconf-2027-05-19-w-phi",
     "tec-nba-eastconf-2027-05-19-w-tor",
     "tec-nba-eastconf-2027-05-19-w-was",
+    "tec-nba-westconf-2027-05-29-w-okc",
+    "tec-nba-westconf-2027-05-29-w-pho",
+    "tec-nba-westconf-2027-05-29-w-por",
+    "tec-nba-westconf-2027-05-29-w-sac",
     "tec-nba-westconf-2027-05-29-w-sas",
     "tec-nba-westconf-2027-05-29-w-uta",
     "tec-nfl-afcchamp-2027-01-31-w-balrav",
@@ -1025,7 +1029,7 @@
     "usgcc-aliens-12-31-2026"
   ],
   "initialized": true,
-  "last_digest": 1797870034.215086,
+  "last_digest": 1797894511.0886896,
   "training_samples": {
     "tec-mls-winner-2026-11-07-rsl": {
       "category": "sports",
@@ -2810,7 +2814,7 @@
       "settled_at": 0
     }
   },
-  "upgrade_cursor": 101,
+  "upgrade_cursor": 102,
   "upgrade_price_history": {
     "ipcc-2026ipos-stripe": [
       {
@@ -17837,117 +17841,177 @@
       "observation_method": "initial_window",
       "delay_days": 0.875,
       "listed_end_buffer_days": 3.125
+    },
+    "aec-nba-dal-por-2025-12-29": {
+      "category": "sports",
+      "event": "q:dallas vs. portland:2025-12-31",
+      "p": 0.461,
+      "ask": 0.48,
+      "bid": 0.442,
+      "y": 0,
+      "t": 1766880000,
+      "end": 1767153600.0,
+      "source": "us_settlement_and_early_book_history",
+      "observation_method": "initial_window",
+      "delay_days": 0.833,
+      "listed_end_buffer_days": 3.167
+    },
+    "aec-nfl-no-atl-2026-01-04": {
+      "category": "sports",
+      "event": "q:new orleans vs. atlanta:2026-01-05",
+      "p": 0.3785,
+      "ask": 0.386,
+      "bid": 0.371,
+      "y": 0,
+      "t": 1767052800,
+      "end": 1767589200.0,
+      "source": "us_settlement_and_early_book_history",
+      "observation_method": "initial_window",
+      "delay_days": 2.792,
+      "listed_end_buffer_days": 6.208
+    },
+    "aec-nfl-nyj-buf-2026-01-04": {
+      "category": "sports",
+      "event": "q:new york j vs. buffalo:2026-01-05",
+      "p": 0.229,
+      "ask": 0.242,
+      "bid": 0.216,
+      "y": 0,
+      "t": 1766966400,
+      "end": 1767589200.0,
+      "source": "us_settlement_and_early_book_history",
+      "observation_method": "initial_window",
+      "delay_days": 1.792,
+      "listed_end_buffer_days": 7.208
+    },
+    "aec-nfl-det-chi-2026-01-04": {
+      "category": "sports",
+      "event": "q:detroit vs. chicago:2026-01-05",
+      "p": 0.424,
+      "ask": 0.435,
+      "bid": 0.413,
+      "y": 1,
+      "t": 1766966400,
+      "end": 1767589200.0,
+      "source": "us_settlement_and_early_book_history",
+      "observation_method": "initial_window",
+      "delay_days": 1.792,
+      "listed_end_buffer_days": 7.208
+    },
+    "aec-nfl-cle-cin-2026-01-04": {
+      "category": "sports",
+      "event": "q:cleveland vs. cincinnati:2026-01-05",
+      "p": 0.241,
+      "ask": 0.25,
+      "bid": 0.232,
+      "y": 1,
+      "t": 1766966400,
+      "end": 1767589200.0,
+      "source": "us_settlement_and_early_book_history",
+      "observation_method": "initial_window",
+      "delay_days": 1.792,
+      "listed_end_buffer_days": 7.208
+    },
+    "aec-nfl-lac-den-2026-01-04": {
+      "category": "sports",
+      "event": "q:los angeles c vs. denver:2026-01-05",
+      "p": 0.12,
+      "ask": 0.13,
+      "bid": 0.11,
+      "y": 0,
+      "t": 1766966400,
+      "end": 1767589200.0,
+      "source": "us_settlement_and_early_book_history",
+      "observation_method": "initial_window",
+      "delay_days": 1.792,
+      "listed_end_buffer_days": 7.208
+    },
+    "aec-nfl-ind-hou-2026-01-04": {
+      "category": "sports",
+      "event": "q:indianapolis vs. houston:2026-01-05",
+      "p": 0.1085,
+      "ask": 0.117,
+      "bid": 0.1,
+      "y": 0,
+      "t": 1766880000,
+      "end": 1767589200.0,
+      "source": "us_settlement_and_early_book_history",
+      "observation_method": "initial_window",
+      "delay_days": 0.792,
+      "listed_end_buffer_days": 8.208
+    },
+    "aec-nfl-ten-jax-2026-01-04": {
+      "category": "sports",
+      "event": "q:tennessee vs. jacksonville:2026-01-05",
+      "p": 0.5265,
+      "ask": 0.553,
+      "bid": 0.5,
+      "y": 0,
+      "t": 1766880000,
+      "end": 1767589200.0,
+      "source": "us_settlement_and_early_book_history",
+      "observation_method": "initial_window",
+      "delay_days": 0.792,
+      "listed_end_buffer_days": 8.208
+    },
+    "aec-nfl-ari-lar-2026-01-04": {
+      "category": "sports",
+      "event": "q:arizona vs. los angeles r:2026-01-05",
+      "p": 0.178,
+      "ask": 0.188,
+      "bid": 0.168,
+      "y": 0,
+      "t": 1766966400,
+      "end": 1767589200.0,
+      "source": "us_settlement_and_early_book_history",
+      "observation_method": "initial_window",
+      "delay_days": 1.792,
+      "listed_end_buffer_days": 7.208
+    },
+    "aec-nfl-kc-lv-2026-01-04": {
+      "category": "sports",
+      "event": "q:kansas city vs. las vegas:2026-01-05",
+      "p": 0.7095,
+      "ask": 0.718,
+      "bid": 0.701,
+      "y": 0,
+      "t": 1766966400,
+      "end": 1767589200.0,
+      "source": "us_settlement_and_early_book_history",
+      "observation_method": "initial_window",
+      "delay_days": 1.792,
+      "listed_end_buffer_days": 7.208
+    },
+    "aec-nfl-gb-min-2026-01-04": {
+      "category": "sports",
+      "event": "q:green bay vs. minnesota:2026-01-05",
+      "p": 0.286,
+      "ask": 0.29,
+      "bid": 0.282,
+      "y": 0,
+      "t": 1766966400,
+      "end": 1767589200.0,
+      "source": "us_settlement_and_early_book_history",
+      "observation_method": "initial_window",
+      "delay_days": 1.792,
+      "listed_end_buffer_days": 7.208
+    },
+    "aec-nfl-mia-ne-2026-01-04": {
+      "category": "sports",
+      "event": "q:miami vs. new england:2026-01-05",
+      "p": 0.1605,
+      "ask": 0.168,
+      "bid": 0.153,
+      "y": 0,
+      "t": 1766966400,
+      "end": 1767589200.0,
+      "source": "us_settlement_and_early_book_history",
+      "observation_method": "initial_window",
+      "delay_days": 1.792,
+      "listed_end_buffer_days": 7.208
     }
   },
   "v31_queue": [
-    {
-      "slug": "aec-nba-dal-por-2025-12-29",
-      "category": "sports",
-      "event": "q:dallas vs. portland:2025-12-31",
-      "startDate": "2025-12-27T04:00:01Z",
-      "endDate": "2025-12-31T04:00:00Z",
-      "question": "Dallas vs. Portland",
-      "attempts": 0
-    },
-    {
-      "slug": "aec-nfl-no-atl-2026-01-04",
-      "category": "sports",
-      "event": "q:new orleans vs. atlanta:2026-01-05",
-      "startDate": "2025-12-27T05:00:00Z",
-      "endDate": "2026-01-05T05:00:00Z",
-      "question": "New Orleans vs. Atlanta",
-      "attempts": 0
-    },
-    {
-      "slug": "aec-nfl-nyj-buf-2026-01-04",
-      "category": "sports",
-      "event": "q:new york j vs. buffalo:2026-01-05",
-      "startDate": "2025-12-27T05:00:00Z",
-      "endDate": "2026-01-05T05:00:00Z",
-      "question": "New York J vs. Buffalo",
-      "attempts": 0
-    },
-    {
-      "slug": "aec-nfl-det-chi-2026-01-04",
-      "category": "sports",
-      "event": "q:detroit vs. chicago:2026-01-05",
-      "startDate": "2025-12-27T05:00:00Z",
-      "endDate": "2026-01-05T05:00:00Z",
-      "question": "Detroit vs. Chicago",
-      "attempts": 0
-    },
-    {
-      "slug": "aec-nfl-cle-cin-2026-01-04",
-      "category": "sports",
-      "event": "q:cleveland vs. cincinnati:2026-01-05",
-      "startDate": "2025-12-27T05:00:00Z",
-      "endDate": "2026-01-05T05:00:00Z",
-      "question": "Cleveland vs. Cincinnati",
-      "attempts": 0
-    },
-    {
-      "slug": "aec-nfl-lac-den-2026-01-04",
-      "category": "sports",
-      "event": "q:los angeles c vs. denver:2026-01-05",
-      "startDate": "2025-12-27T05:00:00Z",
-      "endDate": "2026-01-05T05:00:00Z",
-      "question": "Los Angeles C vs. Denver",
-      "attempts": 0
-    },
-    {
-      "slug": "aec-nfl-ind-hou-2026-01-04",
-      "category": "sports",
-      "event": "q:indianapolis vs. houston:2026-01-05",
-      "startDate": "2025-12-27T05:00:00Z",
-      "endDate": "2026-01-05T05:00:00Z",
-      "question": "Indianapolis vs. Houston",
-      "attempts": 0
-    },
-    {
-      "slug": "aec-nfl-ten-jax-2026-01-04",
-      "category": "sports",
-      "event": "q:tennessee vs. jacksonville:2026-01-05",
-      "startDate": "2025-12-27T05:00:01Z",
-      "endDate": "2026-01-05T05:00:00Z",
-      "question": "Tennessee vs. Jacksonville",
-      "attempts": 0
-    },
-    {
-      "slug": "aec-nfl-ari-lar-2026-01-04",
-      "category": "sports",
-      "event": "q:arizona vs. los angeles r:2026-01-05",
-      "startDate": "2025-12-27T05:00:01Z",
-      "endDate": "2026-01-05T05:00:00Z",
-      "question": "Arizona vs. Los Angeles R",
-      "attempts": 0
-    },
-    {
-      "slug": "aec-nfl-kc-lv-2026-01-04",
-      "category": "sports",
-      "event": "q:kansas city vs. las vegas:2026-01-05",
-      "startDate": "2025-12-27T05:00:01Z",
-      "endDate": "2026-01-05T05:00:00Z",
-      "question": "Kansas City vs. Las Vegas",
-      "attempts": 0
-    },
-    {
-      "slug": "aec-nfl-gb-min-2026-01-04",
-      "category": "sports",
-      "event": "q:green bay vs. minnesota:2026-01-05",
-      "startDate": "2025-12-27T05:00:01Z",
-      "endDate": "2026-01-05T05:00:00Z",
-      "question": "Green Bay vs. Minnesota",
-      "attempts": 0
-    },
-    {
-      "slug": "aec-nfl-mia-ne-2026-01-04",
-      "category": "sports",
-      "event": "q:miami vs. new england:2026-01-05",
-      "startDate": "2025-12-27T05:00:01Z",
-      "endDate": "2026-01-05T05:00:00Z",
-      "question": "Miami vs. New England",
-      "attempts": 0
-    },
     {
       "slug": "aec-nfl-dal-nyg-2026-01-04",
       "category": "sports",
