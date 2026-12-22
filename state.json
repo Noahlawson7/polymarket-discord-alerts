@@ -2,9 +2,9 @@
   "observations": {
     "ipcc-openai-2027-06-30": {
       "anchor": 0.68,
-      "last_seen": 1797835772.980744,
+      "last_seen": 1797911647.6411848,
       "last_ask": 0.69,
-      "last_bid": 0.67,
+      "last_bid": 0.68,
       "stat_edge_active": false
     },
     "ipcc-2026ipos-revolut": {
@@ -2814,7 +2814,7 @@
       "settled_at": 0
     }
   },
-  "upgrade_cursor": 102,
+  "upgrade_cursor": 103,
   "upgrade_price_history": {
     "ipcc-2026ipos-stripe": [
       {
@@ -3088,19 +3088,14 @@
     ],
     "ipcc-openai-2027-06-30": [
       {
-        "t": 1797776113.5932667,
-        "ask": 0.71,
-        "bid": 0.68
-      },
-      {
-        "t": 1797803692.2819762,
-        "ask": 0.7,
-        "bid": 0.67
-      },
-      {
         "t": 1797835770.2013373,
         "ask": 0.69,
         "bid": 0.67
+      },
+      {
+        "t": 1797911645.8452764,
+        "ask": 0.69,
+        "bid": 0.68
       }
     ],
     "ipcc-openai-2026-12-31": [
@@ -5912,10 +5907,15 @@
           "day": 20808,
           "bid": 0.67,
           "ask": 0.69
+        },
+        {
+          "day": 20809,
+          "bid": 0.68,
+          "ask": 0.69
         }
       ],
-      "last_seen": 1797835770.2013373,
-      "last_bid": 0.67,
+      "last_seen": 1797911645.8452764,
+      "last_bid": 0.68,
       "last_ask": 0.69
     },
     "ipcc-openai-2026-12-31": {
@@ -18009,117 +18009,79 @@
       "observation_method": "initial_window",
       "delay_days": 1.792,
       "listed_end_buffer_days": 7.208
+    },
+    "aec-nfl-dal-nyg-2026-01-04": {
+      "category": "sports",
+      "event": "q:dallas vs. new york g:2026-01-05",
+      "p": 0.6925,
+      "ask": 0.703,
+      "bid": 0.682,
+      "y": 0,
+      "t": 1766966400,
+      "end": 1767589200.0,
+      "source": "us_settlement_and_early_book_history",
+      "observation_method": "initial_window",
+      "delay_days": 1.792,
+      "listed_end_buffer_days": 7.208
+    },
+    "aec-nfl-was-phi-2026-01-04": {
+      "category": "sports",
+      "event": "q:washington vs. philadelphia:2026-01-05",
+      "p": 0.232,
+      "ask": 0.239,
+      "bid": 0.225,
+      "y": 1,
+      "t": 1766966400,
+      "end": 1767589200.0,
+      "source": "us_settlement_and_early_book_history",
+      "observation_method": "initial_window",
+      "delay_days": 1.792,
+      "listed_end_buffer_days": 7.208
+    },
+    "aec-nfl-bal-pit-2026-01-04": {
+      "category": "sports",
+      "event": "q:baltimore vs. pittsburgh:2026-01-05",
+      "p": 0.6455,
+      "ask": 0.651,
+      "bid": 0.64,
+      "y": 0,
+      "t": 1766966400,
+      "end": 1767589200.0,
+      "source": "us_settlement_and_early_book_history",
+      "observation_method": "initial_window",
+      "delay_days": 1.792,
+      "listed_end_buffer_days": 7.208
+    },
+    "aec-nfl-sea-sf-2026-01-04": {
+      "category": "sports",
+      "event": "q:seattle vs. san francisco:2026-01-05",
+      "p": 0.53,
+      "ask": 0.54,
+      "bid": 0.52,
+      "y": 1,
+      "t": 1766966400,
+      "end": 1767589200.0,
+      "source": "us_settlement_and_early_book_history",
+      "observation_method": "initial_window",
+      "delay_days": 1.792,
+      "listed_end_buffer_days": 7.208
+    },
+    "aec-nfl-car-tb-2026-01-04": {
+      "category": "sports",
+      "event": "q:carolina vs. tampa bay:2026-01-05",
+      "p": 0.3665,
+      "ask": 0.376,
+      "bid": 0.357,
+      "y": 0,
+      "t": 1766880000,
+      "end": 1767589200.0,
+      "source": "us_settlement_and_early_book_history",
+      "observation_method": "initial_window",
+      "delay_days": 0.792,
+      "listed_end_buffer_days": 8.208
     }
   },
   "v31_queue": [
-    {
-      "slug": "aec-nfl-dal-nyg-2026-01-04",
-      "category": "sports",
-      "event": "q:dallas vs. new york g:2026-01-05",
-      "startDate": "2025-12-27T05:00:01Z",
-      "endDate": "2026-01-05T05:00:00Z",
-      "question": "Dallas vs. New York G",
-      "attempts": 0
-    },
-    {
-      "slug": "aec-nfl-was-phi-2026-01-04",
-      "category": "sports",
-      "event": "q:washington vs. philadelphia:2026-01-05",
-      "startDate": "2025-12-27T05:00:01Z",
-      "endDate": "2026-01-05T05:00:00Z",
-      "question": "Washington vs. Philadelphia",
-      "attempts": 0
-    },
-    {
-      "slug": "aec-nfl-bal-pit-2026-01-04",
-      "category": "sports",
-      "event": "q:baltimore vs. pittsburgh:2026-01-05",
-      "startDate": "2025-12-27T05:00:01Z",
-      "endDate": "2026-01-05T05:00:00Z",
-      "question": "Baltimore vs. Pittsburgh",
-      "attempts": 0
-    },
-    {
-      "slug": "aec-nfl-sea-sf-2026-01-04",
-      "category": "sports",
-      "event": "q:seattle vs. san francisco:2026-01-05",
-      "startDate": "2025-12-27T05:00:01Z",
-      "endDate": "2026-01-05T05:00:00Z",
-      "question": "Seattle vs. San Francisco",
-      "attempts": 0
-    },
-    {
-      "slug": "aec-nfl-car-tb-2026-01-04",
-      "category": "sports",
-      "event": "q:carolina vs. tampa bay:2026-01-05",
-      "startDate": "2025-12-27T05:00:01Z",
-      "endDate": "2026-01-05T05:00:00Z",
-      "question": "Carolina vs. Tampa Bay",
-      "attempts": 0
-    },
-    {
-      "slug": "aec-cbb-ncc-pennst-2025-12-29",
-      "category": "sports",
-      "event": "q:north carolina central vs. penn state:2025-12-30",
-      "startDate": "2025-12-27T18:00:04Z",
-      "endDate": "2025-12-30T18:00:00Z",
-      "question": "North Carolina Central vs. Penn State",
-      "attempts": 0
-    },
-    {
-      "slug": "aec-cbb-msrst-del-2025-12-29",
-      "category": "sports",
-      "event": "q:missouri state vs. delaware:2025-12-30",
-      "startDate": "2025-12-27T19:00:07Z",
-      "endDate": "2025-12-30T19:00:00Z",
-      "question": "Missouri State vs. Delaware",
-      "attempts": 0
-    },
-    {
-      "slug": "aec-cbb-merri-sacred-2025-12-29",
-      "category": "sports",
-      "event": "q:merrimack college vs. sacred heart:2025-12-30",
-      "startDate": "2025-12-27T19:00:07Z",
-      "endDate": "2025-12-30T19:00:00Z",
-      "question": "Merrimack College vs. Sacred Heart",
-      "attempts": 0
-    },
-    {
-      "slug": "aec-cbb-south-ill-2025-12-29",
-      "category": "sports",
-      "event": "q:southern vs. illinois:2025-12-30",
-      "startDate": "2025-12-27T20:00:05Z",
-      "endDate": "2025-12-30T20:00:00Z",
-      "question": "Southern vs. Illinois",
-      "attempts": 0
-    },
-    {
-      "slug": "aec-cbb-marist-quin-2025-12-29",
-      "category": "sports",
-      "event": "q:marist vs. quinnipiac:2025-12-30",
-      "startDate": "2025-12-27T21:00:04Z",
-      "endDate": "2025-12-30T21:00:00Z",
-      "question": "Marist vs. Quinnipiac",
-      "attempts": 0
-    },
-    {
-      "slug": "aec-cbb-maslow-iowa-2025-12-29",
-      "category": "sports",
-      "event": "q:massachusetts-lowell vs. iowa:2025-12-30",
-      "startDate": "2025-12-27T22:00:05Z",
-      "endDate": "2025-12-30T22:00:00Z",
-      "question": "Massachusetts-Lowell vs. Iowa",
-      "attempts": 0
-    },
-    {
-      "slug": "aec-cbb-tows-wm-2025-12-29",
-      "category": "sports",
-      "event": "q:towson vs. william & mary:2025-12-30",
-      "startDate": "2025-12-27T22:00:05Z",
-      "endDate": "2025-12-30T22:00:00Z",
-      "question": "Towson vs. William & Mary",
-      "attempts": 0
-    },
     {
       "slug": "aec-cbb-umbc-coppst-2025-12-29",
       "category": "sports",
@@ -20966,7 +20928,14 @@
     "aec-cbb-stmry-loymry-2025-12-28": "no_safe_early_quote:short_market_duration",
     "aec-cbb-neom-ore-2025-12-28": "no_safe_early_quote:short_market_duration",
     "aec-cbb-gnzg-pepp-2025-12-28": "no_safe_early_quote:short_market_duration",
-    "aec-cbb-sf-sea-2025-12-28": "no_safe_early_quote:short_market_duration"
+    "aec-cbb-sf-sea-2025-12-28": "no_safe_early_quote:short_market_duration",
+    "aec-cbb-ncc-pennst-2025-12-29": "no_safe_early_quote:short_market_duration",
+    "aec-cbb-msrst-del-2025-12-29": "no_safe_early_quote:short_market_duration",
+    "aec-cbb-merri-sacred-2025-12-29": "no_safe_early_quote:short_market_duration",
+    "aec-cbb-south-ill-2025-12-29": "no_safe_early_quote:short_market_duration",
+    "aec-cbb-marist-quin-2025-12-29": "no_safe_early_quote:short_market_duration",
+    "aec-cbb-maslow-iowa-2025-12-29": "no_safe_early_quote:short_market_duration",
+    "aec-cbb-tows-wm-2025-12-29": "no_safe_early_quote:short_market_duration"
   },
   "v31_offset": 700,
   "v31_last_list": 1797791713.1690652,
