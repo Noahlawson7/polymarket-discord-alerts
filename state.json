@@ -2,8 +2,8 @@
   "observations": {
     "ipcc-openai-2027-06-30": {
       "anchor": 0.68,
-      "last_seen": 1797962107.8017883,
-      "last_ask": 0.7,
+      "last_seen": 1797979510.747403,
+      "last_ask": 0.68,
       "last_bid": 0.67,
       "stat_edge_active": false
     },
@@ -2799,7 +2799,7 @@
       "settled_at": 0
     }
   },
-  "upgrade_cursor": 105,
+  "upgrade_cursor": 106,
   "upgrade_price_history": {
     "ipcc-2026ipos-stripe": [
       {
@@ -3080,6 +3080,11 @@
       {
         "t": 1797962107.2302535,
         "ask": 0.7,
+        "bid": 0.67
+      },
+      {
+        "t": 1797979510.410794,
+        "ask": 0.68,
         "bid": 0.67
       }
     ],
@@ -5899,9 +5904,9 @@
           "ask": 0.69
         }
       ],
-      "last_seen": 1797962107.2302535,
+      "last_seen": 1797979510.410794,
       "last_bid": 0.67,
-      "last_ask": 0.7
+      "last_ask": 0.68
     },
     "ipcc-openai-2026-12-31": {
       "first_seen": 1795112058.7720532,
@@ -18064,117 +18069,23 @@
       "observation_method": "initial_window",
       "delay_days": 0.792,
       "listed_end_buffer_days": 8.208
+    },
+    "aec-nba-phi-mem-2025-12-30": {
+      "category": "sports",
+      "event": "q:philadelphia vs. memphis:2026-01-01",
+      "p": 0.53,
+      "ask": 0.539,
+      "bid": 0.521,
+      "y": 1,
+      "t": 1766966400,
+      "end": 1767229200.0,
+      "source": "us_settlement_and_early_book_history",
+      "observation_method": "initial_window",
+      "delay_days": 0.958,
+      "listed_end_buffer_days": 3.042
     }
   },
   "v31_queue": [
-    {
-      "slug": "aec-cbb-delst-rutger-2025-12-29",
-      "category": "sports",
-      "event": "q:delaware state vs. rutgers:2025-12-31",
-      "startDate": "2025-12-28T00:00:06Z",
-      "endDate": "2025-12-31T00:00:00Z",
-      "question": "Delaware State vs. Rutgers",
-      "attempts": 0
-    },
-    {
-      "slug": "aec-cbb-nhvn-vand-2025-12-29",
-      "category": "sports",
-      "event": "q:new haven vs. vanderbilt:2025-12-31",
-      "startDate": "2025-12-28T00:00:07Z",
-      "endDate": "2025-12-31T00:00:00Z",
-      "question": "New Haven vs. Vanderbilt",
-      "attempts": 0
-    },
-    {
-      "slug": "aec-cbb-oak-wrght-2025-12-29",
-      "category": "sports",
-      "event": "q:oakland vs. wright state:2025-12-31",
-      "startDate": "2025-12-28T00:00:07Z",
-      "endDate": "2025-12-31T00:00:00Z",
-      "question": "Oakland vs. Wright State",
-      "attempts": 0
-    },
-    {
-      "slug": "aec-nba-phi-mem-2025-12-30",
-      "category": "sports",
-      "event": "q:philadelphia vs. memphis:2026-01-01",
-      "startDate": "2025-12-28T01:00:04Z",
-      "endDate": "2026-01-01T01:00:00Z",
-      "question": "Philadelphia vs. Memphis",
-      "attempts": 0
-    },
-    {
-      "slug": "aec-cbb-utep-loutch-2025-12-29",
-      "category": "sports",
-      "event": "q:utep vs. louisiana tech:2025-12-31",
-      "startDate": "2025-12-28T01:00:07Z",
-      "endDate": "2025-12-31T00:30:00Z",
-      "question": "UTEP vs. Louisiana Tech",
-      "attempts": 0
-    },
-    {
-      "slug": "aec-cbb-alast-mspst-2025-12-29",
-      "category": "sports",
-      "event": "q:alabama state vs. mississippi state:2025-12-31",
-      "startDate": "2025-12-28T01:00:07Z",
-      "endDate": "2025-12-31T00:30:00Z",
-      "question": "Alabama State vs. Mississippi State",
-      "attempts": 0
-    },
-    {
-      "slug": "aec-cbb-lamar-nwst-2025-12-29",
-      "category": "sports",
-      "event": "q:lamar vs. northwestern state:2025-12-31",
-      "startDate": "2025-12-28T01:00:07Z",
-      "endDate": "2025-12-31T00:30:00Z",
-      "question": "Lamar vs. Northwestern State",
-      "attempts": 0
-    },
-    {
-      "slug": "aec-cbb-sfaus-txamc-2025-12-29",
-      "category": "sports",
-      "event": "q:stephen f. austin vs. east texas a&m:2025-12-31",
-      "startDate": "2025-12-28T01:00:07Z",
-      "endDate": "2025-12-31T00:30:00Z",
-      "question": "Stephen F. Austin vs. East Texas A&M",
-      "attempts": 0
-    },
-    {
-      "slug": "aec-cbb-no-utrgv-2025-12-29",
-      "category": "sports",
-      "event": "q:new orleans vs. texas-rio grande valley:2025-12-31",
-      "startDate": "2025-12-28T01:00:08Z",
-      "endDate": "2025-12-31T00:30:00Z",
-      "question": "New Orleans vs. Texas-Rio Grande Valley",
-      "attempts": 0
-    },
-    {
-      "slug": "aec-cbb-yale-ala-2025-12-29",
-      "category": "sports",
-      "event": "q:yale vs. alabama:2025-12-31",
-      "startDate": "2025-12-28T01:00:08Z",
-      "endDate": "2025-12-31T01:00:00Z",
-      "question": "Yale vs. Alabama",
-      "attempts": 0
-    },
-    {
-      "slug": "aec-cbb-jmad-ark-2025-12-29",
-      "category": "sports",
-      "event": "q:james madison vs. arkansas:2025-12-31",
-      "startDate": "2025-12-28T01:00:08Z",
-      "endDate": "2025-12-31T01:00:00Z",
-      "question": "James Madison vs. Arkansas",
-      "attempts": 0
-    },
-    {
-      "slug": "aec-cbb-evans-bradly-2025-12-29",
-      "category": "sports",
-      "event": "q:evansville vs. bradley:2025-12-31",
-      "startDate": "2025-12-28T01:00:08Z",
-      "endDate": "2025-12-31T01:00:00Z",
-      "question": "Evansville vs. Bradley",
-      "attempts": 0
-    },
     {
       "slug": "aec-cbb-mtnst-hou-2025-12-29",
       "category": "sports",
@@ -21628,7 +21539,18 @@
     "aec-cbb-ncw-ncat-2025-12-29": "no_safe_early_quote:short_market_duration",
     "aec-cbb-kentst-pur-2025-12-29": "no_safe_early_quote:short_market_duration",
     "aec-cbb-manh-rider-2025-12-29": "no_safe_early_quote:short_market_duration",
-    "aec-cbb-nkent-robms-2025-12-29": "no_safe_early_quote:short_market_duration"
+    "aec-cbb-nkent-robms-2025-12-29": "no_safe_early_quote:short_market_duration",
+    "aec-cbb-delst-rutger-2025-12-29": "no_safe_early_quote:short_market_duration",
+    "aec-cbb-nhvn-vand-2025-12-29": "no_safe_early_quote:short_market_duration",
+    "aec-cbb-oak-wrght-2025-12-29": "no_safe_early_quote:short_market_duration",
+    "aec-cbb-utep-loutch-2025-12-29": "no_safe_early_quote:short_market_duration",
+    "aec-cbb-alast-mspst-2025-12-29": "no_safe_early_quote:short_market_duration",
+    "aec-cbb-lamar-nwst-2025-12-29": "no_safe_early_quote:short_market_duration",
+    "aec-cbb-sfaus-txamc-2025-12-29": "no_safe_early_quote:short_market_duration",
+    "aec-cbb-no-utrgv-2025-12-29": "no_safe_early_quote:short_market_duration",
+    "aec-cbb-yale-ala-2025-12-29": "no_safe_early_quote:short_market_duration",
+    "aec-cbb-jmad-ark-2025-12-29": "no_safe_early_quote:short_market_duration",
+    "aec-cbb-evans-bradly-2025-12-29": "no_safe_early_quote:short_market_duration"
   },
   "v31_offset": 700,
   "v31_last_list": 1797962106.0586877,
