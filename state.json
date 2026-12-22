@@ -685,6 +685,8 @@
     "tec-nba-eastconf-2027-05-19-w-phi",
     "tec-nba-eastconf-2027-05-19-w-tor",
     "tec-nba-eastconf-2027-05-19-w-was",
+    "tec-nba-westconf-2027-05-29-w-min",
+    "tec-nba-westconf-2027-05-29-w-nop",
     "tec-nba-westconf-2027-05-29-w-okc",
     "tec-nba-westconf-2027-05-29-w-pho",
     "tec-nba-westconf-2027-05-29-w-por",
@@ -1029,7 +1031,7 @@
     "usgcc-aliens-12-31-2026"
   ],
   "initialized": true,
-  "last_digest": 1797894511.0886896,
+  "last_digest": 1797937095.969764,
   "training_samples": {
     "tec-mls-winner-2026-11-07-rsl": {
       "category": "sports",
@@ -2814,7 +2816,7 @@
       "settled_at": 0
     }
   },
-  "upgrade_cursor": 103,
+  "upgrade_cursor": 104,
   "upgrade_price_history": {
     "ipcc-2026ipos-stripe": [
       {
@@ -18083,114 +18085,6 @@
   },
   "v31_queue": [
     {
-      "slug": "aec-cbb-umbc-coppst-2025-12-29",
-      "category": "sports",
-      "event": "q:umbc vs. coppin state:2025-12-30",
-      "startDate": "2025-12-27T23:00:05Z",
-      "endDate": "2025-12-30T23:00:00Z",
-      "question": "UMBC vs. Coppin State",
-      "attempts": 0
-    },
-    {
-      "slug": "aec-cbb-dart-fl-2025-12-29",
-      "category": "sports",
-      "event": "q:dartmouth vs. florida:2025-12-30",
-      "startDate": "2025-12-27T23:00:05Z",
-      "endDate": "2025-12-30T23:00:00Z",
-      "question": "Dartmouth vs. Florida",
-      "attempts": 0
-    },
-    {
-      "slug": "aec-nhl-nj-tor-2025-12-30",
-      "category": "sports",
-      "event": "q:nj devils vs. tor maple leafs:2026-01-01",
-      "startDate": "2025-12-28T00:00:02Z",
-      "endDate": "2026-01-01T00:00:00Z",
-      "question": "NJ Devils vs. TOR Maple Leafs",
-      "attempts": 0
-    },
-    {
-      "slug": "aec-nhl-mon-fla-2025-12-30",
-      "category": "sports",
-      "event": "q:mon canadiens vs. fla panthers:2026-01-01",
-      "startDate": "2025-12-28T00:00:02Z",
-      "endDate": "2026-01-01T00:00:00Z",
-      "question": "MON Canadiens vs. FLA Panthers",
-      "attempts": 0
-    },
-    {
-      "slug": "aec-nhl-car-pit-2025-12-30",
-      "category": "sports",
-      "event": "q:car hurricanes vs. pit penguins:2026-01-01",
-      "startDate": "2025-12-28T00:00:02Z",
-      "endDate": "2026-01-01T00:00:00Z",
-      "question": "CAR Hurricanes vs. PIT Penguins",
-      "attempts": 0
-    },
-    {
-      "slug": "aec-cbb-det-yngst-2025-12-29",
-      "category": "sports",
-      "event": "q:detroit vs. youngstown state:2025-12-30",
-      "startDate": "2025-12-28T00:00:05Z",
-      "endDate": "2025-12-30T23:30:00Z",
-      "question": "Detroit vs. Youngstown State",
-      "attempts": 0
-    },
-    {
-      "slug": "aec-cbb-drexel-char-2025-12-29",
-      "category": "sports",
-      "event": "q:drexel vs. charleston:2025-12-31",
-      "startDate": "2025-12-28T00:00:05Z",
-      "endDate": "2025-12-31T00:00:00Z",
-      "question": "Drexel vs. Charleston",
-      "attempts": 0
-    },
-    {
-      "slug": "aec-cbb-lipsc-cin-2025-12-29",
-      "category": "sports",
-      "event": "q:lipscomb vs. cincinnati:2025-12-31",
-      "startDate": "2025-12-28T00:00:05Z",
-      "endDate": "2025-12-31T00:00:00Z",
-      "question": "Lipscomb vs. Cincinnati",
-      "attempts": 0
-    },
-    {
-      "slug": "aec-cbb-iupui-clvst-2025-12-29",
-      "category": "sports",
-      "event": "q:iu indy vs. cleveland state:2025-12-31",
-      "startDate": "2025-12-28T00:00:05Z",
-      "endDate": "2025-12-31T00:00:00Z",
-      "question": "IU Indy vs. Cleveland State",
-      "attempts": 0
-    },
-    {
-      "slug": "aec-cbb-neast-elon-2025-12-29",
-      "category": "sports",
-      "event": "q:northeastern vs. elon:2025-12-31",
-      "startDate": "2025-12-28T00:00:05Z",
-      "endDate": "2025-12-31T00:00:00Z",
-      "question": "Northeastern vs. Elon",
-      "attempts": 0
-    },
-    {
-      "slug": "aec-cbb-stpete-fair-2025-12-29",
-      "category": "sports",
-      "event": "q:saint peter's vs. fairfield:2025-12-31",
-      "startDate": "2025-12-28T00:00:06Z",
-      "endDate": "2025-12-31T00:00:00Z",
-      "question": "Saint Peter's vs. Fairfield",
-      "attempts": 0
-    },
-    {
-      "slug": "aec-cbb-liub-ga-2025-12-29",
-      "category": "sports",
-      "event": "q:liu vs. georgia:2025-12-31",
-      "startDate": "2025-12-28T00:00:06Z",
-      "endDate": "2025-12-31T00:00:00Z",
-      "question": "LIU vs. Georgia",
-      "attempts": 0
-    },
-    {
       "slug": "aec-cbb-stbr-hamp-2025-12-29",
       "category": "sports",
       "event": "q:stony brook vs. hampton:2025-12-31",
@@ -20935,7 +20829,19 @@
     "aec-cbb-south-ill-2025-12-29": "no_safe_early_quote:short_market_duration",
     "aec-cbb-marist-quin-2025-12-29": "no_safe_early_quote:short_market_duration",
     "aec-cbb-maslow-iowa-2025-12-29": "no_safe_early_quote:short_market_duration",
-    "aec-cbb-tows-wm-2025-12-29": "no_safe_early_quote:short_market_duration"
+    "aec-cbb-tows-wm-2025-12-29": "no_safe_early_quote:short_market_duration",
+    "aec-cbb-umbc-coppst-2025-12-29": "no_safe_early_quote:short_market_duration",
+    "aec-cbb-dart-fl-2025-12-29": "no_safe_early_quote:short_market_duration",
+    "aec-nhl-nj-tor-2025-12-30": "no_safe_early_quote:insufficient_later_history",
+    "aec-nhl-mon-fla-2025-12-30": "no_safe_early_quote:insufficient_later_history",
+    "aec-nhl-car-pit-2025-12-30": "no_safe_early_quote:insufficient_later_history",
+    "aec-cbb-det-yngst-2025-12-29": "no_safe_early_quote:short_market_duration",
+    "aec-cbb-drexel-char-2025-12-29": "no_safe_early_quote:short_market_duration",
+    "aec-cbb-lipsc-cin-2025-12-29": "no_safe_early_quote:short_market_duration",
+    "aec-cbb-iupui-clvst-2025-12-29": "no_safe_early_quote:short_market_duration",
+    "aec-cbb-neast-elon-2025-12-29": "no_safe_early_quote:short_market_duration",
+    "aec-cbb-stpete-fair-2025-12-29": "no_safe_early_quote:short_market_duration",
+    "aec-cbb-liub-ga-2025-12-29": "no_safe_early_quote:short_market_duration"
   },
   "v31_offset": 700,
   "v31_last_list": 1797791713.1690652,
