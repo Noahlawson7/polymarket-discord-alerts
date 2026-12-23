@@ -426,6 +426,20 @@
       "last_ask": 0.99,
       "last_bid": 0.98,
       "stat_edge_active": false
+    },
+    "tec-nfl-oroy-2027-02-11-w-kccon": {
+      "anchor": 0.04,
+      "last_seen": 1798019113.1690295,
+      "last_ask": 0.04,
+      "last_bid": 0.03,
+      "stat_edge_active": false
+    },
+    "tec-nfl-oroy-2027-02-11-w-joncol": {
+      "anchor": 0.05,
+      "last_seen": 1798019113.8272789,
+      "last_ask": 0.05,
+      "last_bid": 0.04,
+      "stat_edge_active": false
     }
   },
   "seen_slugs": [
@@ -1014,7 +1028,7 @@
     "usgcc-aliens-12-31-2026"
   ],
   "initialized": true,
-  "last_digest": 1797962108.2314446,
+  "last_digest": 1798019117.3479497,
   "training_samples": {
     "tec-mls-winner-2026-11-07-rsl": {
       "category": "sports",
@@ -2799,7 +2813,7 @@
       "settled_at": 0
     }
   },
-  "upgrade_cursor": 106,
+  "upgrade_cursor": 107,
   "upgrade_price_history": {
     "ipcc-2026ipos-stripe": [
       {
@@ -2817,9 +2831,9 @@
     ],
     "tec-nfl-oroy-2027-02-11-w-kccon": [
       {
-        "t": 1796446193.8444834,
-        "ask": 0.06,
-        "bid": 0.05
+        "t": 1798019110.397973,
+        "ask": 0.04,
+        "bid": 0.03
       }
     ],
     "ipcc-2026ipos-rippling": [
@@ -2857,14 +2871,9 @@
     ],
     "tec-nfl-oroy-2027-02-11-w-joncol": [
       {
-        "t": 1796446193.8444834,
-        "ask": 0.2,
-        "bid": 0.18
-      },
-      {
-        "t": 1796478774.2006075,
-        "ask": 0.2,
-        "bid": 0.19
+        "t": 1798019110.397973,
+        "ask": 0.05,
+        "bid": 0.04
       }
     ],
     "ipcc-2026ipos-revolut": [
@@ -9439,11 +9448,16 @@
           "day": 20792,
           "bid": 0.05,
           "ask": 0.06
+        },
+        {
+          "day": 20810,
+          "bid": 0.03,
+          "ask": 0.04
         }
       ],
-      "last_seen": 1796446193.8444834,
-      "last_bid": 0.05,
-      "last_ask": 0.06
+      "last_seen": 1798019110.397973,
+      "last_bid": 0.03,
+      "last_ask": 0.04
     },
     "tec-nfl-oroy-2027-02-11-w-joncol": {
       "first_seen": 1796446193.8444834,
@@ -9457,11 +9471,16 @@
           "day": 20792,
           "bid": 0.18,
           "ask": 0.2
+        },
+        {
+          "day": 20810,
+          "bid": 0.04,
+          "ask": 0.05
         }
       ],
-      "last_seen": 1796478774.2006075,
-      "last_bid": 0.19,
-      "last_ask": 0.2
+      "last_seen": 1798019110.397973,
+      "last_bid": 0.04,
+      "last_ask": 0.05
     },
     "tec-nfl-opoy-2027-02-11-w-javwil": {
       "first_seen": 1796584192.8504717,
@@ -18087,114 +18106,6 @@
   },
   "v31_queue": [
     {
-      "slug": "aec-cbb-mtnst-hou-2025-12-29",
-      "category": "sports",
-      "event": "q:middle tennessee vs. houston:2025-12-31",
-      "startDate": "2025-12-28T01:00:08Z",
-      "endDate": "2025-12-31T01:00:00Z",
-      "question": "Middle Tennessee vs. Houston",
-      "attempts": 0
-    },
-    {
-      "slug": "aec-cbb-houbap-iowast-2025-12-29",
-      "category": "sports",
-      "event": "q:houston christian vs. iowa state:2025-12-30",
-      "startDate": "2025-12-28T01:00:08Z",
-      "endDate": "2025-12-30T20:00:00Z",
-      "question": "Houston Christian vs. Iowa State",
-      "attempts": 0
-    },
-    {
-      "slug": "aec-cbb-soumis-lsu-2025-12-29",
-      "category": "sports",
-      "event": "q:southern miss vs. lsu:2025-12-31",
-      "startDate": "2025-12-28T01:00:08Z",
-      "endDate": "2025-12-31T01:00:00Z",
-      "question": "Southern Miss vs. LSU",
-      "attempts": 0
-    },
-    {
-      "slug": "aec-cbb-alcst-miss-2025-12-29",
-      "category": "sports",
-      "event": "q:alcorn state vs. ole miss:2025-12-31",
-      "startDate": "2025-12-28T01:00:08Z",
-      "endDate": "2025-12-31T01:00:00Z",
-      "question": "Alcorn State vs. Ole Miss",
-      "attempts": 0
-    },
-    {
-      "slug": "aec-cbb-valp-niowa-2025-12-29",
-      "category": "sports",
-      "event": "q:valparaiso vs. northern iowa:2025-12-31",
-      "startDate": "2025-12-28T01:00:08Z",
-      "endDate": "2025-12-31T01:00:00Z",
-      "question": "Valparaiso vs. Northern Iowa",
-      "attempts": 0
-    },
-    {
-      "slug": "aec-cbb-msvlst-okl-2025-12-29",
-      "category": "sports",
-      "event": "q:mississippi valley state vs. oklahoma:2025-12-31",
-      "startDate": "2025-12-28T01:00:08Z",
-      "endDate": "2025-12-31T01:00:00Z",
-      "question": "Mississippi Valley State vs. Oklahoma",
-      "attempts": 0
-    },
-    {
-      "slug": "aec-cbb-bcook-okst-2025-12-29",
-      "category": "sports",
-      "event": "q:bethune-cookman vs. oklahoma state:2025-12-31",
-      "startDate": "2025-12-28T01:00:08Z",
-      "endDate": "2025-12-31T01:00:00Z",
-      "question": "Bethune-Cookman vs. Oklahoma State",
-      "attempts": 0
-    },
-    {
-      "slug": "aec-cbb-jackst-tcu-2025-12-29",
-      "category": "sports",
-      "event": "q:jackson state vs. tcu:2025-12-31",
-      "startDate": "2025-12-28T01:00:08Z",
-      "endDate": "2025-12-31T01:00:00Z",
-      "question": "Jackson State vs. TCU",
-      "attempts": 0
-    },
-    {
-      "slug": "aec-cbb-tarl-txa-2025-12-29",
-      "category": "sports",
-      "event": "q:tarleton state vs. ut arlington:2025-12-31",
-      "startDate": "2025-12-28T01:00:08Z",
-      "endDate": "2025-12-31T01:00:00Z",
-      "question": "Tarleton State vs. UT Arlington",
-      "attempts": 0
-    },
-    {
-      "slug": "aec-cbb-pvam-txam-2025-12-29",
-      "category": "sports",
-      "event": "q:prairie view a&m vs. texas a&m:2025-12-31",
-      "startDate": "2025-12-28T01:00:08Z",
-      "endDate": "2025-12-31T01:00:00Z",
-      "question": "Prairie View A&M vs. Texas A&M",
-      "attempts": 0
-    },
-    {
-      "slug": "aec-cbb-cabap-utahv-2025-12-29",
-      "category": "sports",
-      "event": "q:california baptist vs. utah valley:2025-12-31",
-      "startDate": "2025-12-28T01:00:09Z",
-      "endDate": "2025-12-31T01:00:00Z",
-      "question": "California Baptist vs. Utah Valley",
-      "attempts": 0
-    },
-    {
-      "slug": "aec-cbb-ipfw-wbd-2025-12-29",
-      "category": "sports",
-      "event": "q:purdue fort wayne vs. milwaukee:2025-12-31",
-      "startDate": "2025-12-28T01:00:09Z",
-      "endDate": "2025-12-31T01:00:00Z",
-      "question": "Purdue Fort Wayne vs. Milwaukee",
-      "attempts": 0
-    },
-    {
       "slug": "aec-nba-bos-uta-2025-12-30",
       "category": "sports",
       "event": "q:boston vs. utah:2026-01-01",
@@ -21550,7 +21461,19 @@
     "aec-cbb-no-utrgv-2025-12-29": "no_safe_early_quote:short_market_duration",
     "aec-cbb-yale-ala-2025-12-29": "no_safe_early_quote:short_market_duration",
     "aec-cbb-jmad-ark-2025-12-29": "no_safe_early_quote:short_market_duration",
-    "aec-cbb-evans-bradly-2025-12-29": "no_safe_early_quote:short_market_duration"
+    "aec-cbb-evans-bradly-2025-12-29": "no_safe_early_quote:short_market_duration",
+    "aec-cbb-mtnst-hou-2025-12-29": "no_safe_early_quote:short_market_duration",
+    "aec-cbb-houbap-iowast-2025-12-29": "no_safe_early_quote:short_market_duration",
+    "aec-cbb-soumis-lsu-2025-12-29": "no_safe_early_quote:short_market_duration",
+    "aec-cbb-alcst-miss-2025-12-29": "no_safe_early_quote:short_market_duration",
+    "aec-cbb-valp-niowa-2025-12-29": "no_safe_early_quote:short_market_duration",
+    "aec-cbb-msvlst-okl-2025-12-29": "no_safe_early_quote:short_market_duration",
+    "aec-cbb-bcook-okst-2025-12-29": "no_safe_early_quote:short_market_duration",
+    "aec-cbb-jackst-tcu-2025-12-29": "no_safe_early_quote:short_market_duration",
+    "aec-cbb-tarl-txa-2025-12-29": "no_safe_early_quote:short_market_duration",
+    "aec-cbb-pvam-txam-2025-12-29": "no_safe_early_quote:short_market_duration",
+    "aec-cbb-cabap-utahv-2025-12-29": "no_safe_early_quote:short_market_duration",
+    "aec-cbb-ipfw-wbd-2025-12-29": "no_safe_early_quote:short_market_duration"
   },
   "v31_offset": 700,
   "v31_last_list": 1797962106.0586877,
