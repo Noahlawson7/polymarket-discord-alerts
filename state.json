@@ -14,13 +14,6 @@
       "last_bid": 0.01,
       "stat_edge_active": false
     },
-    "tec-nfl-coty-2027-02-11-w-todmon": {
-      "anchor": 0.37,
-      "last_seen": 1797445169.1102061,
-      "last_ask": 0.37,
-      "last_bid": 0.36,
-      "stat_edge_active": false
-    },
     "tec-nfl-coty-2027-02-11-w-kylsha": {
       "anchor": 0.58,
       "last_seen": 1797488337.864518,
@@ -446,6 +439,13 @@
       "last_seen": 1798044817.9952097,
       "last_ask": 0.26,
       "last_bid": 0.25,
+      "stat_edge_active": false
+    },
+    "tec-nfl-oroy-2027-02-11-w-cartat": {
+      "anchor": 0.69,
+      "last_seen": 1798062462.7719526,
+      "last_ask": 0.69,
+      "last_bid": 0.68,
       "stat_edge_active": false
     }
   },
@@ -2820,7 +2820,7 @@
       "settled_at": 0
     }
   },
-  "upgrade_cursor": 108,
+  "upgrade_cursor": 109,
   "upgrade_price_history": {
     "ipcc-2026ipos-stripe": [
       {
@@ -3044,9 +3044,9 @@
     ],
     "tec-nfl-oroy-2027-02-11-w-cartat": [
       {
-        "t": 1796506804.1910636,
-        "ask": 0.29,
-        "bid": 0.28
+        "t": 1798062461.974161,
+        "ask": 0.69,
+        "bid": 0.68
       }
     ],
     "ipcc-2026ipos-canva": [
@@ -5528,11 +5528,16 @@
           "day": 20792,
           "bid": 0.28,
           "ask": 0.29
+        },
+        {
+          "day": 20810,
+          "bid": 0.68,
+          "ask": 0.69
         }
       ],
-      "last_seen": 1796506804.1910636,
-      "last_bid": 0.28,
-      "last_ask": 0.29
+      "last_seen": 1798062461.974161,
+      "last_bid": 0.68,
+      "last_ask": 0.69
     },
     "ipcc-2026ipos-canva": {
       "first_seen": 1795112058.7720532,
@@ -18152,117 +18157,23 @@
       "observation_method": "initial_window",
       "delay_days": 0.917,
       "listed_end_buffer_days": 3.062
+    },
+    "aec-nhl-ott-det-2026-01-18": {
+      "category": "sports",
+      "event": "q:ott senators vs. det red wings:2026-01-19",
+      "p": 0.455,
+      "ask": 0.488,
+      "bid": 0.422,
+      "y": 0,
+      "t": 1768521600,
+      "end": 1768860000.0,
+      "source": "us_settlement_and_early_book_history",
+      "observation_method": "initial_window",
+      "delay_days": 0.042,
+      "listed_end_buffer_days": 3.917
     }
   },
   "v31_queue": [
-    {
-      "slug": "aec-cbb-nebr-nw-2026-01-17",
-      "category": "sports",
-      "event": "q:nebraska vs. northwestern:2026-01-18",
-      "startDate": "2026-01-15T21:00:07Z",
-      "endDate": "2026-01-18T21:00:00Z",
-      "question": "Nebraska vs. Northwestern",
-      "attempts": 0
-    },
-    {
-      "slug": "aec-cbb-mich-ore-2026-01-17",
-      "category": "sports",
-      "event": "q:michigan vs. oregon:2026-01-18",
-      "startDate": "2026-01-15T21:00:07Z",
-      "endDate": "2026-01-18T21:00:00Z",
-      "question": "Michigan vs. Oregon",
-      "attempts": 0
-    },
-    {
-      "slug": "aec-cbb-loulaf-sala-2026-01-17",
-      "category": "sports",
-      "event": "q:louisiana-lafayette vs. south alabama:2026-01-18",
-      "startDate": "2026-01-15T21:00:07Z",
-      "endDate": "2026-01-18T21:00:00Z",
-      "question": "Louisiana-Lafayette vs. South Alabama",
-      "attempts": 0
-    },
-    {
-      "slug": "aec-cbb-char-stbr-2026-01-17",
-      "category": "sports",
-      "event": "q:charleston vs. stony brook:2026-01-18",
-      "startDate": "2026-01-15T21:00:07Z",
-      "endDate": "2026-01-18T21:00:00Z",
-      "question": "Charleston vs. Stony Brook",
-      "attempts": 0
-    },
-    {
-      "slug": "aec-cbb-rich-stlou-2026-01-17",
-      "category": "sports",
-      "event": "q:richmond vs. saint louis:2026-01-18",
-      "startDate": "2026-01-15T21:00:07Z",
-      "endDate": "2026-01-18T21:00:00Z",
-      "question": "Richmond vs. Saint Louis",
-      "attempts": 0
-    },
-    {
-      "slug": "aec-cbb-mhst-tentch-2026-01-17",
-      "category": "sports",
-      "event": "q:morehead state vs. tennessee tech:2026-01-18",
-      "startDate": "2026-01-15T21:00:07Z",
-      "endDate": "2026-01-18T21:00:00Z",
-      "question": "Morehead State vs. Tennessee Tech",
-      "attempts": 0
-    },
-    {
-      "slug": "aec-cbb-arz-ucf-2026-01-17",
-      "category": "sports",
-      "event": "q:arizona vs. ucf:2026-01-18",
-      "startDate": "2026-01-15T21:00:07Z",
-      "endDate": "2026-01-18T21:00:00Z",
-      "question": "Arizona vs. UCF",
-      "attempts": 0
-    },
-    {
-      "slug": "aec-cbb-txa-utahv-2026-01-17",
-      "category": "sports",
-      "event": "q:ut arlington vs. utah valley:2026-01-18",
-      "startDate": "2026-01-15T21:00:07Z",
-      "endDate": "2026-01-18T21:00:00Z",
-      "question": "UT Arlington vs. Utah Valley",
-      "attempts": 0
-    },
-    {
-      "slug": "aec-nhl-ott-det-2026-01-18",
-      "category": "sports",
-      "event": "q:ott senators vs. det red wings:2026-01-19",
-      "startDate": "2026-01-15T23:00:02Z",
-      "endDate": "2026-01-19T22:00:00Z",
-      "question": "OTT Senators vs. DET Red Wings",
-      "attempts": 0
-    },
-    {
-      "slug": "aec-cbb-morgst-delst-2026-01-17",
-      "category": "sports",
-      "event": "q:morgan state vs. delaware state:2026-01-18",
-      "startDate": "2026-01-15T23:00:07Z",
-      "endDate": "2026-01-18T21:30:00Z",
-      "question": "Morgan State vs. Delaware State",
-      "attempts": 0
-    },
-    {
-      "slug": "aec-cbb-txamc-houbap-2026-01-17",
-      "category": "sports",
-      "event": "q:east texas a&m vs. houston christian:2026-01-18",
-      "startDate": "2026-01-15T23:00:07Z",
-      "endDate": "2026-01-18T21:30:00Z",
-      "question": "East Texas A&M vs. Houston Christian",
-      "attempts": 0
-    },
-    {
-      "slug": "aec-cbb-coppst-mdes-2026-01-17",
-      "category": "sports",
-      "event": "q:coppin state vs. maryland eastern shore:2026-01-18",
-      "startDate": "2026-01-15T23:00:07Z",
-      "endDate": "2026-01-18T21:30:00Z",
-      "question": "Coppin State vs. Maryland Eastern Shore",
-      "attempts": 0
-    },
     {
       "slug": "aec-cbb-howrd-ncc-2026-01-17",
       "category": "sports",
@@ -21425,7 +21336,18 @@
     "aec-cbb-jmad-marsh-2026-01-17": "no_safe_early_quote:short_market_duration",
     "aec-cbb-indst-murst-2026-01-17": "no_safe_early_quote:short_market_duration",
     "aec-cbb-merc-ncg-2026-01-17": "no_safe_early_quote:short_market_duration",
-    "aec-cbb-lamar-nichls-2026-01-17": "no_safe_early_quote:short_market_duration"
+    "aec-cbb-lamar-nichls-2026-01-17": "no_safe_early_quote:short_market_duration",
+    "aec-cbb-nebr-nw-2026-01-17": "no_safe_early_quote:short_market_duration",
+    "aec-cbb-mich-ore-2026-01-17": "no_safe_early_quote:short_market_duration",
+    "aec-cbb-loulaf-sala-2026-01-17": "no_safe_early_quote:short_market_duration",
+    "aec-cbb-char-stbr-2026-01-17": "no_safe_early_quote:short_market_duration",
+    "aec-cbb-rich-stlou-2026-01-17": "no_safe_early_quote:short_market_duration",
+    "aec-cbb-mhst-tentch-2026-01-17": "no_safe_early_quote:short_market_duration",
+    "aec-cbb-arz-ucf-2026-01-17": "no_safe_early_quote:short_market_duration",
+    "aec-cbb-txa-utahv-2026-01-17": "no_safe_early_quote:short_market_duration",
+    "aec-cbb-morgst-delst-2026-01-17": "no_safe_early_quote:short_market_duration",
+    "aec-cbb-txamc-houbap-2026-01-17": "no_safe_early_quote:short_market_duration",
+    "aec-cbb-coppst-mdes-2026-01-17": "no_safe_early_quote:short_market_duration"
   },
   "v31_offset": 700,
   "v31_last_list": 1797962106.0586877,
