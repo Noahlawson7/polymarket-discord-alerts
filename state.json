@@ -2,9 +2,9 @@
   "observations": {
     "ipcc-openai-2027-06-30": {
       "anchor": 0.68,
-      "last_seen": 1797979510.747403,
-      "last_ask": 0.68,
-      "last_bid": 0.67,
+      "last_seen": 1798044817.9676797,
+      "last_ask": 0.66,
+      "last_bid": 0.65,
       "stat_edge_active": false
     },
     "ipcc-2026ipos-revolut": {
@@ -436,9 +436,16 @@
     },
     "tec-nfl-oroy-2027-02-11-w-joncol": {
       "anchor": 0.05,
-      "last_seen": 1798019113.8272789,
+      "last_seen": 1798044817.7625074,
       "last_ask": 0.05,
       "last_bid": 0.04,
+      "stat_edge_active": false
+    },
+    "tec-nfl-oroy-2027-02-11-w-fermen": {
+      "anchor": 0.26,
+      "last_seen": 1798044817.9952097,
+      "last_ask": 0.26,
+      "last_bid": 0.25,
       "stat_edge_active": false
     }
   },
@@ -1028,7 +1035,7 @@
     "usgcc-aliens-12-31-2026"
   ],
   "initialized": true,
-  "last_digest": 1798019117.3479497,
+  "last_digest": 1798044819.1241066,
   "training_samples": {
     "tec-mls-winner-2026-11-07-rsl": {
       "category": "sports",
@@ -2813,7 +2820,7 @@
       "settled_at": 0
     }
   },
-  "upgrade_cursor": 107,
+  "upgrade_cursor": 108,
   "upgrade_price_history": {
     "ipcc-2026ipos-stripe": [
       {
@@ -2872,6 +2879,11 @@
     "tec-nfl-oroy-2027-02-11-w-joncol": [
       {
         "t": 1798019110.397973,
+        "ask": 0.05,
+        "bid": 0.04
+      },
+      {
+        "t": 1798044817.6841488,
         "ask": 0.05,
         "bid": 0.04
       }
@@ -2937,9 +2949,9 @@
     ],
     "tec-nfl-oroy-2027-02-11-w-fermen": [
       {
-        "t": 1796478774.2006075,
-        "ask": 0.43,
-        "bid": 0.42
+        "t": 1798044817.6841488,
+        "ask": 0.26,
+        "bid": 0.25
       }
     ],
     "ccrc-sptfy-1-artst-glbl-yr-2026-drake": [
@@ -3082,11 +3094,6 @@
     ],
     "ipcc-openai-2027-06-30": [
       {
-        "t": 1797911645.8452764,
-        "ask": 0.69,
-        "bid": 0.68
-      },
-      {
         "t": 1797962107.2302535,
         "ask": 0.7,
         "bid": 0.67
@@ -3095,6 +3102,11 @@
         "t": 1797979510.410794,
         "ask": 0.68,
         "bid": 0.67
+      },
+      {
+        "t": 1798044817.6841488,
+        "ask": 0.66,
+        "bid": 0.65
       }
     ],
     "ipcc-openai-2026-12-31": [
@@ -4692,11 +4704,16 @@
           "day": 20792,
           "bid": 0.42,
           "ask": 0.43
+        },
+        {
+          "day": 20810,
+          "bid": 0.25,
+          "ask": 0.26
         }
       ],
-      "last_seen": 1796478774.2006075,
-      "last_bid": 0.42,
-      "last_ask": 0.43
+      "last_seen": 1798044817.6841488,
+      "last_bid": 0.25,
+      "last_ask": 0.26
     },
     "ccrc-sptfy-1-artst-glbl-yr-2026-drake": {
       "first_seen": 1795112001.2051296,
@@ -5911,11 +5928,16 @@
           "day": 20809,
           "bid": 0.68,
           "ask": 0.69
+        },
+        {
+          "day": 20810,
+          "bid": 0.65,
+          "ask": 0.66
         }
       ],
-      "last_seen": 1797979510.410794,
-      "last_bid": 0.67,
-      "last_ask": 0.68
+      "last_seen": 1798044817.6841488,
+      "last_bid": 0.65,
+      "last_ask": 0.66
     },
     "ipcc-openai-2026-12-31": {
       "first_seen": 1795112058.7720532,
@@ -9478,7 +9500,7 @@
           "ask": 0.05
         }
       ],
-      "last_seen": 1798019110.397973,
+      "last_seen": 1798044817.6841488,
       "last_bid": 0.04,
       "last_ask": 0.05
     },
@@ -18102,117 +18124,37 @@
       "observation_method": "initial_window",
       "delay_days": 0.958,
       "listed_end_buffer_days": 3.042
+    },
+    "aec-nba-bos-uta-2025-12-30": {
+      "category": "sports",
+      "event": "q:boston vs. utah:2026-01-01",
+      "p": 0.7,
+      "ask": 0.709,
+      "bid": 0.691,
+      "y": 1,
+      "t": 1766966400,
+      "end": 1767232800.0,
+      "source": "us_settlement_and_early_book_history",
+      "observation_method": "initial_window",
+      "delay_days": 0.917,
+      "listed_end_buffer_days": 3.083
+    },
+    "aec-nhl-nyi-chi-2025-12-30": {
+      "category": "sports",
+      "event": "q:nyi islanders vs. chi blackhawks:2026-01-01",
+      "p": 0.569,
+      "ask": 0.579,
+      "bid": 0.559,
+      "y": 1,
+      "t": 1766966400,
+      "end": 1767231000.0,
+      "source": "us_settlement_and_early_book_history",
+      "observation_method": "initial_window",
+      "delay_days": 0.917,
+      "listed_end_buffer_days": 3.062
     }
   },
   "v31_queue": [
-    {
-      "slug": "aec-nba-bos-uta-2025-12-30",
-      "category": "sports",
-      "event": "q:boston vs. utah:2026-01-01",
-      "startDate": "2025-12-28T02:00:01Z",
-      "endDate": "2026-01-01T02:00:00Z",
-      "question": "Boston vs. Utah",
-      "attempts": 0
-    },
-    {
-      "slug": "aec-nhl-nyi-chi-2025-12-30",
-      "category": "sports",
-      "event": "q:nyi islanders vs. chi blackhawks:2026-01-01",
-      "startDate": "2025-12-28T02:00:02Z",
-      "endDate": "2026-01-01T01:30:00Z",
-      "question": "NYI Islanders vs. CHI Blackhawks",
-      "attempts": 0
-    },
-    {
-      "slug": "aec-cbb-nichls-tamu-2025-12-29",
-      "category": "sports",
-      "event": "q:nicholls vs. texas a&m-corpus christi:2025-12-31",
-      "startDate": "2025-12-28T02:00:05Z",
-      "endDate": "2025-12-31T01:30:00Z",
-      "question": "Nicholls vs. Texas A&M-Corpus Christi",
-      "attempts": 0
-    },
-    {
-      "slug": "aec-cbb-sdkst-arz-2025-12-29",
-      "category": "sports",
-      "event": "q:south dakota state vs. arizona:2025-12-31",
-      "startDate": "2025-12-28T02:00:05Z",
-      "endDate": "2025-12-31T02:00:00Z",
-      "question": "South Dakota State vs. Arizona",
-      "attempts": 0
-    },
-    {
-      "slug": "aec-cbb-illst-drake-2025-12-29",
-      "category": "sports",
-      "event": "q:illinois state vs. drake:2025-12-31",
-      "startDate": "2025-12-28T02:00:05Z",
-      "endDate": "2025-12-31T02:00:00Z",
-      "question": "Illinois State vs. Drake",
-      "attempts": 0
-    },
-    {
-      "slug": "aec-cbb-sutah-dxst-2025-12-29",
-      "category": "sports",
-      "event": "q:southern utah vs. utah tech:2025-12-31",
-      "startDate": "2025-12-28T02:00:05Z",
-      "endDate": "2025-12-31T02:00:00Z",
-      "question": "Southern Utah vs. Utah Tech",
-      "attempts": 0
-    },
-    {
-      "slug": "aec-cbb-ark-ga-2026-01-17",
-      "category": "sports",
-      "event": "q:arkansas vs. georgia:2026-01-18",
-      "startDate": "2026-01-15T21:00:06Z",
-      "endDate": "2026-01-18T21:00:00Z",
-      "question": "Arkansas vs. Georgia",
-      "attempts": 0
-    },
-    {
-      "slug": "aec-cbb-pvam-jackst-2026-01-17",
-      "category": "sports",
-      "event": "q:prairie view a&m vs. jackson state:2026-01-18",
-      "startDate": "2026-01-15T21:00:06Z",
-      "endDate": "2026-01-18T21:00:00Z",
-      "question": "Prairie View A&M vs. Jackson State",
-      "attempts": 0
-    },
-    {
-      "slug": "aec-cbb-jmad-marsh-2026-01-17",
-      "category": "sports",
-      "event": "q:james madison vs. marshall:2026-01-18",
-      "startDate": "2026-01-15T21:00:07Z",
-      "endDate": "2026-01-18T21:00:00Z",
-      "question": "James Madison vs. Marshall",
-      "attempts": 0
-    },
-    {
-      "slug": "aec-cbb-indst-murst-2026-01-17",
-      "category": "sports",
-      "event": "q:indiana state vs. murray state:2026-01-18",
-      "startDate": "2026-01-15T21:00:07Z",
-      "endDate": "2026-01-18T21:00:00Z",
-      "question": "Indiana State vs. Murray State",
-      "attempts": 0
-    },
-    {
-      "slug": "aec-cbb-merc-ncg-2026-01-17",
-      "category": "sports",
-      "event": "q:mercer vs. uncg:2026-01-18",
-      "startDate": "2026-01-15T21:00:07Z",
-      "endDate": "2026-01-18T21:00:00Z",
-      "question": "Mercer vs. UNCG",
-      "attempts": 0
-    },
-    {
-      "slug": "aec-cbb-lamar-nichls-2026-01-17",
-      "category": "sports",
-      "event": "q:lamar vs. nicholls:2026-01-18",
-      "startDate": "2026-01-15T21:00:07Z",
-      "endDate": "2026-01-18T21:00:00Z",
-      "question": "Lamar vs. Nicholls",
-      "attempts": 0
-    },
     {
       "slug": "aec-cbb-nebr-nw-2026-01-17",
       "category": "sports",
@@ -21473,7 +21415,17 @@
     "aec-cbb-tarl-txa-2025-12-29": "no_safe_early_quote:short_market_duration",
     "aec-cbb-pvam-txam-2025-12-29": "no_safe_early_quote:short_market_duration",
     "aec-cbb-cabap-utahv-2025-12-29": "no_safe_early_quote:short_market_duration",
-    "aec-cbb-ipfw-wbd-2025-12-29": "no_safe_early_quote:short_market_duration"
+    "aec-cbb-ipfw-wbd-2025-12-29": "no_safe_early_quote:short_market_duration",
+    "aec-cbb-nichls-tamu-2025-12-29": "no_safe_early_quote:short_market_duration",
+    "aec-cbb-sdkst-arz-2025-12-29": "no_safe_early_quote:short_market_duration",
+    "aec-cbb-illst-drake-2025-12-29": "no_safe_early_quote:short_market_duration",
+    "aec-cbb-sutah-dxst-2025-12-29": "no_safe_early_quote:short_market_duration",
+    "aec-cbb-ark-ga-2026-01-17": "no_safe_early_quote:short_market_duration",
+    "aec-cbb-pvam-jackst-2026-01-17": "no_safe_early_quote:short_market_duration",
+    "aec-cbb-jmad-marsh-2026-01-17": "no_safe_early_quote:short_market_duration",
+    "aec-cbb-indst-murst-2026-01-17": "no_safe_early_quote:short_market_duration",
+    "aec-cbb-merc-ncg-2026-01-17": "no_safe_early_quote:short_market_duration",
+    "aec-cbb-lamar-nichls-2026-01-17": "no_safe_early_quote:short_market_duration"
   },
   "v31_offset": 700,
   "v31_last_list": 1797962106.0586877,
