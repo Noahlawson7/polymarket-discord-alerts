@@ -14,13 +14,6 @@
       "last_bid": 0.01,
       "stat_edge_active": false
     },
-    "tec-nfl-coty-2027-02-11-w-joebra": {
-      "anchor": 0.02,
-      "last_seen": 1797514287.3316214,
-      "last_ask": 0.02,
-      "last_bid": 0.01,
-      "stat_edge_active": false
-    },
     "tec-nfl-coty-2027-02-11-w-benjoh": {
       "anchor": 0.06,
       "last_seen": 1797532616.8492806,
@@ -436,9 +429,23 @@
     },
     "tec-nfl-opoy-2027-02-11-w-jaxsmi": {
       "anchor": 0.45,
-      "last_seen": 1798101624.591379,
-      "last_ask": 0.45,
-      "last_bid": 0.44,
+      "last_seen": 1798127774.1341476,
+      "last_ask": 0.44,
+      "last_bid": 0.43,
+      "stat_edge_active": false
+    },
+    "usgcc-aliens-12-31-2026": {
+      "anchor": 0.02,
+      "last_seen": 1798127774.0868099,
+      "last_ask": 0.02,
+      "last_bid": 0.01,
+      "stat_edge_active": false
+    },
+    "tec-nfl-opoy-2027-02-11-w-jahgib": {
+      "anchor": 0.56,
+      "last_seen": 1798127774.518744,
+      "last_ask": 0.56,
+      "last_bid": 0.55,
       "stat_edge_active": false
     }
   },
@@ -1028,7 +1035,7 @@
     "usgcc-aliens-12-31-2026"
   ],
   "initialized": true,
-  "last_digest": 1798101625.3767238,
+  "last_digest": 1798127775.7599597,
   "training_samples": {
     "tec-mls-winner-2026-11-07-rsl": {
       "category": "sports",
@@ -2822,7 +2829,7 @@
       "settled_at": 0
     }
   },
-  "upgrade_cursor": 111,
+  "upgrade_cursor": 112,
   "upgrade_price_history": {
     "ipcc-2026ipos-stripe": [
       {
@@ -2833,7 +2840,7 @@
     ],
     "usgcc-aliens-12-31-2026": [
       {
-        "t": 1797008772.2022355,
+        "t": 1798127774.0126448,
         "ask": 0.02,
         "bid": 0.01
       }
@@ -3159,6 +3166,11 @@
         "t": 1798101623.90596,
         "ask": 0.45,
         "bid": 0.44
+      },
+      {
+        "t": 1798127774.0126448,
+        "ask": 0.44,
+        "bid": 0.43
       }
     ],
     "tec-nfl-opoy-2027-02-11-w-jamcoo": [
@@ -3177,9 +3189,9 @@
     ],
     "tec-nfl-opoy-2027-02-11-w-jahgib": [
       {
-        "t": 1796584192.8504717,
-        "ask": 0.65,
-        "bid": 0.64
+        "t": 1798127774.0126448,
+        "ask": 0.56,
+        "bid": 0.55
       }
     ],
     "tec-nfl-opoy-2027-02-11-w-chrmcc": [
@@ -4685,9 +4697,14 @@
           "day": 20798,
           "bid": 0.01,
           "ask": 0.02
+        },
+        {
+          "day": 20811,
+          "bid": 0.01,
+          "ask": 0.02
         }
       ],
-      "last_seen": 1797008772.2022355,
+      "last_seen": 1798127774.0126448,
       "last_bid": 0.01,
       "last_ask": 0.02
     },
@@ -6275,9 +6292,9 @@
           "ask": 0.45
         }
       ],
-      "last_seen": 1798101623.90596,
-      "last_bid": 0.44,
-      "last_ask": 0.45
+      "last_seen": 1798127774.0126448,
+      "last_bid": 0.43,
+      "last_ask": 0.44
     },
     "tec-nfl-opoy-2027-02-11-w-jamcoo": {
       "first_seen": 1795114221.4148102,
@@ -6332,11 +6349,16 @@
           "day": 20793,
           "bid": 0.64,
           "ask": 0.65
+        },
+        {
+          "day": 20811,
+          "bid": 0.55,
+          "ask": 0.56
         }
       ],
-      "last_seen": 1796584192.8504717,
-      "last_bid": 0.64,
-      "last_ask": 0.65
+      "last_seen": 1798127774.0126448,
+      "last_bid": 0.55,
+      "last_ask": 0.56
     },
     "ipcc-2026ipos-ripple-labs": {
       "first_seen": 1795114769.7414715,
@@ -18198,117 +18220,37 @@
       "observation_method": "initial_window",
       "delay_days": 0.042,
       "listed_end_buffer_days": 3.917
+    },
+    "aec-nba-bkn-chi-2026-01-18": {
+      "category": "sports",
+      "event": "q:brooklyn vs. chicago:2026-01-20",
+      "p": 0.325,
+      "ask": 0.344,
+      "bid": 0.306,
+      "y": 0,
+      "t": 1768608000,
+      "end": 1768867200.0,
+      "source": "us_settlement_and_early_book_history",
+      "observation_method": "initial_window",
+      "delay_days": 1.0,
+      "listed_end_buffer_days": 3.0
+    },
+    "aec-nba-no-hou-2026-01-18": {
+      "category": "sports",
+      "event": "q:new orleans vs. houston:2026-01-20",
+      "p": 0.1815,
+      "ask": 0.208,
+      "bid": 0.155,
+      "y": 0,
+      "t": 1768521600,
+      "end": 1768867200.0,
+      "source": "us_settlement_and_early_book_history",
+      "observation_method": "initial_window",
+      "delay_days": 0.0,
+      "listed_end_buffer_days": 4.0
     }
   },
   "v31_queue": [
-    {
-      "slug": "aec-cbb-duke-stan-2026-01-17",
-      "category": "sports",
-      "event": "q:duke vs. stanford:2026-01-18",
-      "startDate": "2026-01-15T23:00:08Z",
-      "endDate": "2026-01-18T23:00:00Z",
-      "question": "Duke vs. Stanford",
-      "attempts": 0
-    },
-    {
-      "slug": "aec-cbb-txam-tx-2026-01-17",
-      "category": "sports",
-      "event": "q:texas a&m vs. texas:2026-01-18",
-      "startDate": "2026-01-15T23:00:08Z",
-      "endDate": "2026-01-18T23:00:00Z",
-      "question": "Texas A&M vs. Texas",
-      "attempts": 0
-    },
-    {
-      "slug": "aec-cbb-pur-usc-2026-01-17",
-      "category": "sports",
-      "event": "q:purdue vs. usc:2026-01-18",
-      "startDate": "2026-01-15T23:00:08Z",
-      "endDate": "2026-01-18T23:00:00Z",
-      "question": "Purdue vs. USC",
-      "attempts": 0
-    },
-    {
-      "slug": "aec-cbb-col-wvir-2026-01-17",
-      "category": "sports",
-      "event": "q:colorado vs. west virginia:2026-01-18",
-      "startDate": "2026-01-15T23:00:09Z",
-      "endDate": "2026-01-18T23:00:00Z",
-      "question": "Colorado vs. West Virginia",
-      "attempts": 0
-    },
-    {
-      "slug": "aec-nba-bkn-chi-2026-01-18",
-      "category": "sports",
-      "event": "q:brooklyn vs. chicago:2026-01-20",
-      "startDate": "2026-01-16T00:00:02Z",
-      "endDate": "2026-01-20T00:00:00Z",
-      "question": "Brooklyn vs. Chicago",
-      "attempts": 0
-    },
-    {
-      "slug": "aec-nba-no-hou-2026-01-18",
-      "category": "sports",
-      "event": "q:new orleans vs. houston:2026-01-20",
-      "startDate": "2026-01-16T00:00:02Z",
-      "endDate": "2026-01-20T00:00:00Z",
-      "question": "New Orleans vs. Houston",
-      "attempts": 0
-    },
-    {
-      "slug": "aec-cbb-flam-arpb-2026-01-17",
-      "category": "sports",
-      "event": "q:florida a&m vs. arkansas-pine bluff:2026-01-18",
-      "startDate": "2026-01-16T00:00:08Z",
-      "endDate": "2026-01-18T23:30:00Z",
-      "question": "Florida A&M vs. Arkansas-Pine Bluff",
-      "attempts": 0
-    },
-    {
-      "slug": "aec-cbb-bella-ekent-2026-01-17",
-      "category": "sports",
-      "event": "q:bellarmine vs. eastern kentucky:2026-01-19",
-      "startDate": "2026-01-16T00:00:08Z",
-      "endDate": "2026-01-19T00:00:00Z",
-      "question": "Bellarmine vs. Eastern Kentucky",
-      "attempts": 0
-    },
-    {
-      "slug": "aec-cbb-liub-fairdk-2026-01-17",
-      "category": "sports",
-      "event": "q:liu vs. fairleigh dickinson:2026-01-19",
-      "startDate": "2026-01-16T00:00:08Z",
-      "endDate": "2026-01-19T00:00:00Z",
-      "question": "LIU vs. Fairleigh Dickinson",
-      "attempts": 0
-    },
-    {
-      "slug": "aec-cbb-wyom-frest-2026-01-17",
-      "category": "sports",
-      "event": "q:wyoming vs. fresno state:2026-01-19",
-      "startDate": "2026-01-16T00:00:08Z",
-      "endDate": "2026-01-19T00:00:00Z",
-      "question": "Wyoming vs. Fresno State",
-      "attempts": 0
-    },
-    {
-      "slug": "aec-cbb-scup-hpnt-2026-01-17",
-      "category": "sports",
-      "event": "q:usc upstate vs. high point:2026-01-19",
-      "startDate": "2026-01-16T00:00:08Z",
-      "endDate": "2026-01-19T00:00:00Z",
-      "question": "USC Upstate vs. High Point",
-      "attempts": 0
-    },
-    {
-      "slug": "aec-cbb-ausp-lipsc-2026-01-17",
-      "category": "sports",
-      "event": "q:austin peay vs. lipscomb:2026-01-19",
-      "startDate": "2026-01-16T00:00:08Z",
-      "endDate": "2026-01-19T00:00:00Z",
-      "question": "Austin Peay vs. Lipscomb",
-      "attempts": 0
-    },
     {
       "slug": "aec-cbb-camp-ncw-2026-01-17",
       "category": "sports",
@@ -21182,7 +21124,17 @@
     "aec-cbb-bcook-msvlst-2026-01-17": "no_safe_early_quote:short_market_duration",
     "aec-cbb-msrst-mtnst-2026-01-17": "no_safe_early_quote:short_market_duration",
     "aec-cbb-sfaus-no-2026-01-17": "no_safe_early_quote:short_market_duration",
-    "aec-cbb-pacfc-oregst-2026-01-17": "no_safe_early_quote:short_market_duration"
+    "aec-cbb-pacfc-oregst-2026-01-17": "no_safe_early_quote:short_market_duration",
+    "aec-cbb-duke-stan-2026-01-17": "no_safe_early_quote:short_market_duration",
+    "aec-cbb-txam-tx-2026-01-17": "no_safe_early_quote:short_market_duration",
+    "aec-cbb-pur-usc-2026-01-17": "no_safe_early_quote:short_market_duration",
+    "aec-cbb-col-wvir-2026-01-17": "no_safe_early_quote:short_market_duration",
+    "aec-cbb-flam-arpb-2026-01-17": "no_safe_early_quote:short_market_duration",
+    "aec-cbb-bella-ekent-2026-01-17": "no_safe_early_quote:short_market_duration",
+    "aec-cbb-liub-fairdk-2026-01-17": "no_safe_early_quote:short_market_duration",
+    "aec-cbb-wyom-frest-2026-01-17": "no_safe_early_quote:short_market_duration",
+    "aec-cbb-scup-hpnt-2026-01-17": "no_safe_early_quote:short_market_duration",
+    "aec-cbb-ausp-lipsc-2026-01-17": "no_safe_early_quote:short_market_duration"
   },
   "v31_offset": 700,
   "v31_last_list": 1797962106.0586877,
