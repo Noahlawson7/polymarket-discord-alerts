@@ -2,7 +2,7 @@
   "observations": {
     "ipcc-openai-2027-06-30": {
       "anchor": 0.68,
-      "last_seen": 1798044817.9676797,
+      "last_seen": 1798077562.8036082,
       "last_ask": 0.66,
       "last_bid": 0.65,
       "stat_edge_active": false
@@ -1035,7 +1035,7 @@
     "usgcc-aliens-12-31-2026"
   ],
   "initialized": true,
-  "last_digest": 1798044819.1241066,
+  "last_digest": 1798077564.4432092,
   "training_samples": {
     "tec-mls-winner-2026-11-07-rsl": {
       "category": "sports",
@@ -2820,7 +2820,7 @@
       "settled_at": 0
     }
   },
-  "upgrade_cursor": 109,
+  "upgrade_cursor": 110,
   "upgrade_price_history": {
     "ipcc-2026ipos-stripe": [
       {
@@ -3094,17 +3094,12 @@
     ],
     "ipcc-openai-2027-06-30": [
       {
-        "t": 1797962107.2302535,
-        "ask": 0.7,
-        "bid": 0.67
-      },
-      {
-        "t": 1797979510.410794,
-        "ask": 0.68,
-        "bid": 0.67
-      },
-      {
         "t": 1798044817.6841488,
+        "ask": 0.66,
+        "bid": 0.65
+      },
+      {
+        "t": 1798077561.0483253,
         "ask": 0.66,
         "bid": 0.65
       }
@@ -5790,11 +5785,6 @@
       "end_date": "2027-07-15T03:00:00Z",
       "daily": [
         {
-          "day": 20776,
-          "bid": 0.41,
-          "ask": 0.42
-        },
-        {
           "day": 20777,
           "bid": 0.41,
           "ask": 0.42
@@ -5938,9 +5928,14 @@
           "day": 20810,
           "bid": 0.65,
           "ask": 0.66
+        },
+        {
+          "day": 20811,
+          "bid": 0.65,
+          "ask": 0.66
         }
       ],
-      "last_seen": 1798044817.6841488,
+      "last_seen": 1798077561.0483253,
       "last_bid": 0.65,
       "last_ask": 0.66
     },
@@ -18175,114 +18170,6 @@
   },
   "v31_queue": [
     {
-      "slug": "aec-cbb-howrd-ncc-2026-01-17",
-      "category": "sports",
-      "event": "q:howard vs. north carolina central:2026-01-18",
-      "startDate": "2026-01-15T23:00:07Z",
-      "endDate": "2026-01-18T21:30:00Z",
-      "question": "Howard vs. North Carolina Central",
-      "attempts": 0
-    },
-    {
-      "slug": "aec-cbb-norfst-scarst-2026-01-17",
-      "category": "sports",
-      "event": "q:norfolk state vs. south carolina state:2026-01-18",
-      "startDate": "2026-01-15T23:00:07Z",
-      "endDate": "2026-01-18T21:30:00Z",
-      "question": "Norfolk State vs. South Carolina State",
-      "attempts": 0
-    },
-    {
-      "slug": "aec-cbb-selou-tamu-2026-01-17",
-      "category": "sports",
-      "event": "q:southeastern louisiana vs. texas a&m-corpus christi:2026-01-18",
-      "startDate": "2026-01-15T23:00:07Z",
-      "endDate": "2026-01-18T21:30:00Z",
-      "question": "Southeastern Louisiana vs. Texas A&M-Corpus Christi",
-      "attempts": 0
-    },
-    {
-      "slug": "aec-cbb-usi-tenst-2026-01-17",
-      "category": "sports",
-      "event": "q:southern indiana vs. tennessee state:2026-01-18",
-      "startDate": "2026-01-15T23:00:07Z",
-      "endDate": "2026-01-18T21:30:00Z",
-      "question": "Southern Indiana vs. Tennessee State",
-      "attempts": 0
-    },
-    {
-      "slug": "aec-cbb-jac-tmrt-2026-01-17",
-      "category": "sports",
-      "event": "q:lindenwood vs. ut martin:2026-01-18",
-      "startDate": "2026-01-15T23:00:07Z",
-      "endDate": "2026-01-18T21:30:00Z",
-      "question": "Lindenwood vs. UT Martin",
-      "attempts": 0
-    },
-    {
-      "slug": "aec-cbb-arkst-troy-2026-01-17",
-      "category": "sports",
-      "event": "q:arkansas state vs. troy:2026-01-18",
-      "startDate": "2026-01-15T23:00:07Z",
-      "endDate": "2026-01-18T21:30:00Z",
-      "question": "Arkansas State vs. Troy",
-      "attempts": 0
-    },
-    {
-      "slug": "aec-cbb-soumis-txst-2026-01-17",
-      "category": "sports",
-      "event": "q:southern miss vs. texas state:2026-01-18",
-      "startDate": "2026-01-15T23:00:07Z",
-      "endDate": "2026-01-18T21:30:00Z",
-      "question": "Southern Miss vs. Texas State",
-      "attempts": 0
-    },
-    {
-      "slug": "aec-cbb-siue-semst-2026-01-17",
-      "category": "sports",
-      "event": "q:siue vs. southeast missouri state:2026-01-18",
-      "startDate": "2026-01-15T23:00:07Z",
-      "endDate": "2026-01-18T21:45:00Z",
-      "question": "SIUE vs. Southeast Missouri State",
-      "attempts": 0
-    },
-    {
-      "slug": "aec-cbb-woff-furman-2026-01-17",
-      "category": "sports",
-      "event": "q:wofford vs. furman:2026-01-18",
-      "startDate": "2026-01-15T23:00:07Z",
-      "endDate": "2026-01-18T22:00:00Z",
-      "question": "Wofford vs. Furman",
-      "attempts": 0
-    },
-    {
-      "slug": "aec-cbb-south-grmbst-2026-01-17",
-      "category": "sports",
-      "event": "q:southern vs. grambling state:2026-01-18",
-      "startDate": "2026-01-15T23:00:07Z",
-      "endDate": "2026-01-18T22:00:00Z",
-      "question": "Southern vs. Grambling State",
-      "attempts": 0
-    },
-    {
-      "slug": "aec-cbb-nwst-incar-2026-01-17",
-      "category": "sports",
-      "event": "q:northwestern state vs. incarnate word:2026-01-18",
-      "startDate": "2026-01-15T23:00:07Z",
-      "endDate": "2026-01-18T22:00:00Z",
-      "question": "Northwestern State vs. Incarnate Word",
-      "attempts": 0
-    },
-    {
-      "slug": "aec-cbb-loutch-jaxst-2026-01-17",
-      "category": "sports",
-      "event": "q:louisiana tech vs. jacksonville state:2026-01-18",
-      "startDate": "2026-01-15T23:00:07Z",
-      "endDate": "2026-01-18T22:00:00Z",
-      "question": "Louisiana Tech vs. Jacksonville State",
-      "attempts": 0
-    },
-    {
       "slug": "aec-cbb-narz-portst-2026-01-17",
       "category": "sports",
       "event": "q:northern arizona vs. portland state:2026-01-18",
@@ -21347,7 +21234,19 @@
     "aec-cbb-txa-utahv-2026-01-17": "no_safe_early_quote:short_market_duration",
     "aec-cbb-morgst-delst-2026-01-17": "no_safe_early_quote:short_market_duration",
     "aec-cbb-txamc-houbap-2026-01-17": "no_safe_early_quote:short_market_duration",
-    "aec-cbb-coppst-mdes-2026-01-17": "no_safe_early_quote:short_market_duration"
+    "aec-cbb-coppst-mdes-2026-01-17": "no_safe_early_quote:short_market_duration",
+    "aec-cbb-howrd-ncc-2026-01-17": "no_safe_early_quote:short_market_duration",
+    "aec-cbb-norfst-scarst-2026-01-17": "no_safe_early_quote:short_market_duration",
+    "aec-cbb-selou-tamu-2026-01-17": "no_safe_early_quote:short_market_duration",
+    "aec-cbb-usi-tenst-2026-01-17": "no_safe_early_quote:short_market_duration",
+    "aec-cbb-jac-tmrt-2026-01-17": "no_safe_early_quote:short_market_duration",
+    "aec-cbb-arkst-troy-2026-01-17": "no_safe_early_quote:short_market_duration",
+    "aec-cbb-soumis-txst-2026-01-17": "no_safe_early_quote:short_market_duration",
+    "aec-cbb-siue-semst-2026-01-17": "no_safe_early_quote:short_market_duration",
+    "aec-cbb-woff-furman-2026-01-17": "no_safe_early_quote:short_market_duration",
+    "aec-cbb-south-grmbst-2026-01-17": "no_safe_early_quote:short_market_duration",
+    "aec-cbb-nwst-incar-2026-01-17": "no_safe_early_quote:short_market_duration",
+    "aec-cbb-loutch-jaxst-2026-01-17": "no_safe_early_quote:short_market_duration"
   },
   "v31_offset": 700,
   "v31_last_list": 1797962106.0586877,
