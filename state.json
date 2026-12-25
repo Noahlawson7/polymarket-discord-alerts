@@ -7,48 +7,6 @@
       "last_bid": 0.67,
       "stat_edge_active": false
     },
-    "tec-nfl-afcwest-2027-01-10-w-den": {
-      "anchor": 0.66,
-      "last_seen": 1797619517.2865956,
-      "last_ask": 0.66,
-      "last_bid": 0.65,
-      "stat_edge_active": false
-    },
-    "tec-nfl-afcsouth-2027-01-10-w-jax": {
-      "anchor": 0.99,
-      "last_seen": 1797619517.527255,
-      "last_ask": 0.99,
-      "last_bid": 0.98,
-      "stat_edge_active": false
-    },
-    "tec-nfl-afcnorth-2027-01-10-w-pit": {
-      "anchor": 0.11,
-      "last_seen": 1797619517.9894462,
-      "last_ask": 0.11,
-      "last_bid": 0.1,
-      "stat_edge_active": false
-    },
-    "tec-nfl-afcnorth-2027-01-10-w-cle": {
-      "anchor": 0.15,
-      "last_seen": 1797619518.2597404,
-      "last_ask": 0.15,
-      "last_bid": 0.13,
-      "stat_edge_active": false
-    },
-    "tec-nfl-afcnorth-2027-01-10-w-cin": {
-      "anchor": 0.75,
-      "last_seen": 1797619518.450954,
-      "last_ask": 0.75,
-      "last_bid": 0.74,
-      "stat_edge_active": false
-    },
-    "tec-nfl-afcchamp-2027-01-31-w-pitste": {
-      "anchor": 0.05,
-      "last_seen": 1797619519.572822,
-      "last_ask": 0.05,
-      "last_bid": 0.02,
-      "stat_edge_active": false
-    },
     "tec-nfl-afcchamp-2027-01-31-w-newpat": {
       "anchor": 0.02,
       "last_seen": 1797632947.020014,
@@ -2787,7 +2745,7 @@
       "settled_at": 0
     }
   },
-  "upgrade_cursor": 116,
+  "upgrade_cursor": 117,
   "upgrade_price_history": {
     "ipcc-2026ipos-stripe": [
       {
@@ -18496,117 +18454,177 @@
       "observation_method": "initial_window",
       "delay_days": 0.333,
       "listed_end_buffer_days": 6.896
+    },
+    "aec-cbb-stbon-ohio-2025-12-13": {
+      "category": "sports",
+      "event": "q:st. bonaventure vs. ohio:2025-12-14",
+      "p": 0.5,
+      "ask": 0.5,
+      "bid": 0.5,
+      "y": 0,
+      "t": 1765152000,
+      "end": 1765749600.0,
+      "source": "us_settlement_and_early_book_history",
+      "observation_method": "initial_window",
+      "delay_days": 0.333,
+      "listed_end_buffer_days": 6.917
+    },
+    "aec-cbb-kan-ncst-2025-12-13": {
+      "category": "sports",
+      "event": "q:kansas vs. north carolina state:2025-12-14",
+      "p": 0.5,
+      "ask": 0.5,
+      "bid": 0.5,
+      "y": 1,
+      "t": 1765152000,
+      "end": 1765751400.0,
+      "source": "us_settlement_and_early_book_history",
+      "observation_method": "initial_window",
+      "delay_days": 0.333,
+      "listed_end_buffer_days": 6.938
+    },
+    "aec-cbb-nebr-ill-2025-12-13": {
+      "category": "sports",
+      "event": "q:nebraska vs. illinois:2025-12-14",
+      "p": 0.5,
+      "ask": 0.5,
+      "bid": 0.5,
+      "y": 1,
+      "t": 1765152000,
+      "end": 1765746000.0,
+      "source": "us_settlement_and_early_book_history",
+      "observation_method": "initial_window",
+      "delay_days": 0.333,
+      "listed_end_buffer_days": 6.875
+    },
+    "aec-cbb-narz-sd-2025-12-13": {
+      "category": "sports",
+      "event": "q:northern arizona vs. san diego:2025-12-14",
+      "p": 0.5,
+      "ask": 0.5,
+      "bid": 0.5,
+      "y": 0,
+      "t": 1765152000,
+      "end": 1765735200.0,
+      "source": "us_settlement_and_early_book_history",
+      "observation_method": "initial_window",
+      "delay_days": 0.333,
+      "listed_end_buffer_days": 6.75
+    },
+    "aec-cbb-illchi-belm-2025-12-13": {
+      "category": "sports",
+      "event": "q:uic vs. belmont:2025-12-14",
+      "p": 0.5,
+      "ask": 0.5,
+      "bid": 0.5,
+      "y": 0,
+      "t": 1765152000,
+      "end": 1765746000.0,
+      "source": "us_settlement_and_early_book_history",
+      "observation_method": "initial_window",
+      "delay_days": 0.333,
+      "listed_end_buffer_days": 6.875
+    },
+    "aec-cbb-oak-niowa-2025-12-13": {
+      "category": "sports",
+      "event": "q:oakland vs. northern iowa:2025-12-14",
+      "p": 0.5,
+      "ask": 0.5,
+      "bid": 0.5,
+      "y": 0,
+      "t": 1765152000,
+      "end": 1765735200.0,
+      "source": "us_settlement_and_early_book_history",
+      "observation_method": "initial_window",
+      "delay_days": 0.333,
+      "listed_end_buffer_days": 6.75
+    },
+    "aec-cbb-monst-oregst-2025-12-13": {
+      "category": "sports",
+      "event": "q:montana state vs. oregon state:2025-12-14",
+      "p": 0.5,
+      "ask": 0.5,
+      "bid": 0.5,
+      "y": 0,
+      "t": 1765152000,
+      "end": 1765731600.0,
+      "source": "us_settlement_and_early_book_history",
+      "observation_method": "initial_window",
+      "delay_days": 0.333,
+      "listed_end_buffer_days": 6.708
+    },
+    "aec-cbb-selou-houbap-2025-12-13": {
+      "category": "sports",
+      "event": "q:southeastern louisiana vs. houston christian:2025-12-14",
+      "p": 0.5,
+      "ask": 0.5,
+      "bid": 0.5,
+      "y": 1,
+      "t": 1765152000,
+      "end": 1765747800.0,
+      "source": "us_settlement_and_early_book_history",
+      "observation_method": "initial_window",
+      "delay_days": 0.333,
+      "listed_end_buffer_days": 6.896
+    },
+    "aec-cbb-illst-utahst-2025-12-13": {
+      "category": "sports",
+      "event": "q:illinois state vs. utah state:2025-12-14",
+      "p": 0.5,
+      "ask": 0.5,
+      "bid": 0.5,
+      "y": 0,
+      "t": 1765152000,
+      "end": 1765749600.0,
+      "source": "us_settlement_and_early_book_history",
+      "observation_method": "initial_window",
+      "delay_days": 0.333,
+      "listed_end_buffer_days": 6.917
+    },
+    "aec-cbb-csufl-den-2025-12-13": {
+      "category": "sports",
+      "event": "q:cal state fullerton vs. denver:2025-12-14",
+      "p": 0.5,
+      "ask": 0.5,
+      "bid": 0.5,
+      "y": 1,
+      "t": 1765152000,
+      "end": 1765728000.0,
+      "source": "us_settlement_and_early_book_history",
+      "observation_method": "initial_window",
+      "delay_days": 0.333,
+      "listed_end_buffer_days": 6.667
+    },
+    "aec-cbb-lasal-liub-2025-12-13": {
+      "category": "sports",
+      "event": "q:la salle vs. liu:2025-12-14",
+      "p": 0.5,
+      "ask": 0.5,
+      "bid": 0.5,
+      "y": 0,
+      "t": 1765152000,
+      "end": 1765746000.0,
+      "source": "us_settlement_and_early_book_history",
+      "observation_method": "initial_window",
+      "delay_days": 0.333,
+      "listed_end_buffer_days": 6.875
+    },
+    "aec-cbb-nwst-cah-2025-12-13": {
+      "category": "sports",
+      "event": "q:northwestern state vs. california:2025-12-14",
+      "p": 0.5,
+      "ask": 0.5,
+      "bid": 0.5,
+      "y": 0,
+      "t": 1765152000,
+      "end": 1765731600.0,
+      "source": "us_settlement_and_early_book_history",
+      "observation_method": "initial_window",
+      "delay_days": 0.333,
+      "listed_end_buffer_days": 6.708
     }
   },
   "v31_queue": [
-    {
-      "slug": "aec-cbb-stbon-ohio-2025-12-13",
-      "category": "sports",
-      "event": "q:st. bonaventure vs. ohio:2025-12-14",
-      "startDate": "2025-12-07T16:00:07Z",
-      "endDate": "2025-12-14T22:00:00Z",
-      "question": "St. Bonaventure vs. Ohio",
-      "attempts": 0
-    },
-    {
-      "slug": "aec-cbb-kan-ncst-2025-12-13",
-      "category": "sports",
-      "event": "q:kansas vs. north carolina state:2025-12-14",
-      "startDate": "2025-12-07T16:00:07Z",
-      "endDate": "2025-12-14T22:30:00Z",
-      "question": "Kansas vs. North Carolina State",
-      "attempts": 0
-    },
-    {
-      "slug": "aec-cbb-nebr-ill-2025-12-13",
-      "category": "sports",
-      "event": "q:nebraska vs. illinois:2025-12-14",
-      "startDate": "2025-12-07T16:00:07Z",
-      "endDate": "2025-12-14T21:00:00Z",
-      "question": "Nebraska vs. Illinois",
-      "attempts": 0
-    },
-    {
-      "slug": "aec-cbb-narz-sd-2025-12-13",
-      "category": "sports",
-      "event": "q:northern arizona vs. san diego:2025-12-14",
-      "startDate": "2025-12-07T16:00:07Z",
-      "endDate": "2025-12-14T18:00:00Z",
-      "question": "Northern Arizona vs. San Diego",
-      "attempts": 0
-    },
-    {
-      "slug": "aec-cbb-illchi-belm-2025-12-13",
-      "category": "sports",
-      "event": "q:uic vs. belmont:2025-12-14",
-      "startDate": "2025-12-07T16:00:07Z",
-      "endDate": "2025-12-14T21:00:00Z",
-      "question": "UIC vs. Belmont",
-      "attempts": 0
-    },
-    {
-      "slug": "aec-cbb-oak-niowa-2025-12-13",
-      "category": "sports",
-      "event": "q:oakland vs. northern iowa:2025-12-14",
-      "startDate": "2025-12-07T16:00:07Z",
-      "endDate": "2025-12-14T18:00:00Z",
-      "question": "Oakland vs. Northern Iowa",
-      "attempts": 0
-    },
-    {
-      "slug": "aec-cbb-monst-oregst-2025-12-13",
-      "category": "sports",
-      "event": "q:montana state vs. oregon state:2025-12-14",
-      "startDate": "2025-12-07T16:00:07Z",
-      "endDate": "2025-12-14T17:00:00Z",
-      "question": "Montana State vs. Oregon State",
-      "attempts": 0
-    },
-    {
-      "slug": "aec-cbb-selou-houbap-2025-12-13",
-      "category": "sports",
-      "event": "q:southeastern louisiana vs. houston christian:2025-12-14",
-      "startDate": "2025-12-07T16:00:07Z",
-      "endDate": "2025-12-14T21:30:00Z",
-      "question": "Southeastern Louisiana vs. Houston Christian",
-      "attempts": 0
-    },
-    {
-      "slug": "aec-cbb-illst-utahst-2025-12-13",
-      "category": "sports",
-      "event": "q:illinois state vs. utah state:2025-12-14",
-      "startDate": "2025-12-07T16:00:07Z",
-      "endDate": "2025-12-14T22:00:00Z",
-      "question": "Illinois State vs. Utah State",
-      "attempts": 0
-    },
-    {
-      "slug": "aec-cbb-csufl-den-2025-12-13",
-      "category": "sports",
-      "event": "q:cal state fullerton vs. denver:2025-12-14",
-      "startDate": "2025-12-07T16:00:07Z",
-      "endDate": "2025-12-14T16:00:00Z",
-      "question": "Cal State Fullerton vs. Denver",
-      "attempts": 0
-    },
-    {
-      "slug": "aec-cbb-lasal-liub-2025-12-13",
-      "category": "sports",
-      "event": "q:la salle vs. liu:2025-12-14",
-      "startDate": "2025-12-07T16:00:07Z",
-      "endDate": "2025-12-14T21:00:00Z",
-      "question": "La Salle vs. LIU",
-      "attempts": 0
-    },
-    {
-      "slug": "aec-cbb-nwst-cah-2025-12-13",
-      "category": "sports",
-      "event": "q:northwestern state vs. california:2025-12-14",
-      "startDate": "2025-12-07T16:00:07Z",
-      "endDate": "2025-12-14T17:00:00Z",
-      "question": "Northwestern State vs. California",
-      "attempts": 0
-    },
     {
       "slug": "aec-cbb-nfl-day-2025-12-13",
       "category": "sports",
