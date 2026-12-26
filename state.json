@@ -7,41 +7,6 @@
       "last_bid": 0.67,
       "stat_edge_active": false
     },
-    "tec-nba-champ-2027-06-18-w-det": {
-      "anchor": 0.04,
-      "last_seen": 1797701437.4908893,
-      "last_ask": 0.04,
-      "last_bid": 0.03,
-      "stat_edge_active": false
-    },
-    "tec-nba-champ-2027-06-18-w-den": {
-      "anchor": 0.02,
-      "last_seen": 1797701437.8717496,
-      "last_ask": 0.02,
-      "last_bid": 0.01,
-      "stat_edge_active": false
-    },
-    "tec-nba-champ-2027-06-18-w-cle": {
-      "anchor": 0.02,
-      "last_seen": 1797701438.4202125,
-      "last_ask": 0.02,
-      "last_bid": 0.01,
-      "stat_edge_active": false
-    },
-    "tec-nba-champ-2027-06-18-w-bos": {
-      "anchor": 0.11,
-      "last_seen": 1797701439.5726569,
-      "last_ask": 0.11,
-      "last_bid": 0.1,
-      "stat_edge_active": false
-    },
-    "tec-nba-champ-2027-06-18-w-atl": {
-      "anchor": 0.02,
-      "last_seen": 1797701440.243379,
-      "last_ask": 0.02,
-      "last_bid": 0.01,
-      "stat_edge_active": false
-    },
     "aachc-ufc-welterw-2026-12-31-champ-islmak": {
       "anchor": 0.99,
       "last_seen": 1797814458.907225,
@@ -250,6 +215,13 @@
       "last_seen": 1798266974.7646627,
       "last_ask": 0.02,
       "last_bid": 0.01,
+      "stat_edge_active": false
+    },
+    "tec-nfl-mvp-2027-02-11-w-bropur": {
+      "anchor": 0.81,
+      "last_seen": 1798309589.6747105,
+      "last_ask": 0.81,
+      "last_bid": 0.8,
       "stat_edge_active": false
     }
   },
@@ -2633,7 +2605,7 @@
       "settled_at": 0
     }
   },
-  "upgrade_cursor": 120,
+  "upgrade_cursor": 121,
   "upgrade_price_history": {
     "ipcc-2026ipos-stripe": [
       {
@@ -3292,14 +3264,9 @@
     ],
     "tec-nfl-mvp-2027-02-11-w-bropur": [
       {
-        "t": 1797008772.2022355,
-        "ask": 0.63,
-        "bid": 0.62
-      },
-      {
-        "t": 1797065024.4945889,
-        "ask": 0.63,
-        "bid": 0.62
+        "t": 1798309589.4156873,
+        "ask": 0.81,
+        "bid": 0.8
       }
     ],
     "tec-nfl-droy-2027-02-11-w-sonsty": [
@@ -7519,11 +7486,16 @@
           "day": 20799,
           "bid": 0.62,
           "ask": 0.63
+        },
+        {
+          "day": 20813,
+          "bid": 0.8,
+          "ask": 0.81
         }
       ],
-      "last_seen": 1797065024.4945889,
-      "last_bid": 0.62,
-      "last_ask": 0.63
+      "last_seen": 1798309589.4156873,
+      "last_bid": 0.8,
+      "last_ask": 0.81
     },
     "tec-nfl-droy-2027-02-11-w-sonsty": {
       "first_seen": 1795369314.913449,
@@ -19029,117 +19001,177 @@
       "observation_method": "initial_window",
       "delay_days": 0.875,
       "listed_end_buffer_days": 3.125
+    },
+    "aec-cbb-mdes-vtech-2025-12-14": {
+      "category": "sports",
+      "event": "q:maryland eastern shore vs. virginia tech:2025-12-15",
+      "p": 0.5,
+      "ask": 0.5,
+      "bid": 0.5,
+      "y": 0,
+      "t": 1765238400,
+      "end": 1765818000.0,
+      "source": "us_settlement_and_early_book_history",
+      "observation_method": "initial_window",
+      "delay_days": 0.333,
+      "listed_end_buffer_days": 6.708
+    },
+    "aec-cbb-bcook-missr-2025-12-14": {
+      "category": "sports",
+      "event": "q:bethune-cookman vs. missouri:2025-12-15",
+      "p": 0.5,
+      "ask": 0.5,
+      "bid": 0.5,
+      "y": 0,
+      "t": 1765238400,
+      "end": 1765825200.0,
+      "source": "us_settlement_and_early_book_history",
+      "observation_method": "initial_window",
+      "delay_days": 0.333,
+      "listed_end_buffer_days": 6.792
+    },
+    "aec-cbb-wmich-iowa-2025-12-14": {
+      "category": "sports",
+      "event": "q:western michigan vs. iowa:2025-12-15",
+      "p": 0.5,
+      "ask": 0.5,
+      "bid": 0.5,
+      "y": 0,
+      "t": 1765238400,
+      "end": 1765828800.0,
+      "source": "us_settlement_and_early_book_history",
+      "observation_method": "initial_window",
+      "delay_days": 0.333,
+      "listed_end_buffer_days": 6.833
+    },
+    "aec-cbb-buf-ecar-2025-12-14": {
+      "category": "sports",
+      "event": "q:buffalo vs. east carolina:2025-12-15",
+      "p": 0.5,
+      "ask": 0.5,
+      "bid": 0.5,
+      "y": 0,
+      "t": 1765238400,
+      "end": 1765821600.0,
+      "source": "us_settlement_and_early_book_history",
+      "observation_method": "initial_window",
+      "delay_days": 0.333,
+      "listed_end_buffer_days": 6.75
+    },
+    "aec-cbb-eill-iowast-2025-12-14": {
+      "category": "sports",
+      "event": "q:eastern illinois vs. iowa state:2025-12-15",
+      "p": 0.5,
+      "ask": 0.5,
+      "bid": 0.5,
+      "y": 0,
+      "t": 1765238400,
+      "end": 1765821600.0,
+      "source": "us_settlement_and_early_book_history",
+      "observation_method": "initial_window",
+      "delay_days": 0.333,
+      "listed_end_buffer_days": 6.75
+    },
+    "aec-cbb-applst-hpnt-2025-12-14": {
+      "category": "sports",
+      "event": "q:appalachian state vs. high point:2025-12-15",
+      "p": 0.5,
+      "ask": 0.5,
+      "bid": 0.5,
+      "y": 1,
+      "t": 1765238400,
+      "end": 1765825200.0,
+      "source": "us_settlement_and_early_book_history",
+      "observation_method": "initial_window",
+      "delay_days": 0.333,
+      "listed_end_buffer_days": 6.792
+    },
+    "aec-cbb-ballst-camp-2025-12-14": {
+      "category": "sports",
+      "event": "q:ball state vs. campbell:2025-12-15",
+      "p": 0.5,
+      "ask": 0.5,
+      "bid": 0.5,
+      "y": 0,
+      "t": 1765238400,
+      "end": 1765825200.0,
+      "source": "us_settlement_and_early_book_history",
+      "observation_method": "initial_window",
+      "delay_days": 0.333,
+      "listed_end_buffer_days": 6.792
+    },
+    "aec-cbb-charlt-char-2025-12-14": {
+      "category": "sports",
+      "event": "q:charlotte vs. charleston:2025-12-15",
+      "p": 0.5,
+      "ask": 0.5,
+      "bid": 0.5,
+      "y": 0,
+      "t": 1765238400,
+      "end": 1765832400.0,
+      "source": "us_settlement_and_early_book_history",
+      "observation_method": "initial_window",
+      "delay_days": 0.333,
+      "listed_end_buffer_days": 6.875
+    },
+    "aec-cbb-monm-fair-2025-12-14": {
+      "category": "sports",
+      "event": "q:monmouth vs. fairfield:2025-12-15",
+      "p": 0.5,
+      "ask": 0.5,
+      "bid": 0.5,
+      "y": 0,
+      "t": 1765238400,
+      "end": 1765825200.0,
+      "source": "us_settlement_and_early_book_history",
+      "observation_method": "initial_window",
+      "delay_days": 0.333,
+      "listed_end_buffer_days": 6.792
+    },
+    "aec-cbb-coppst-radf-2025-12-14": {
+      "category": "sports",
+      "event": "q:coppin state vs. radford:2025-12-15",
+      "p": 0.5,
+      "ask": 0.5,
+      "bid": 0.5,
+      "y": 0,
+      "t": 1765238400,
+      "end": 1765827000.0,
+      "source": "us_settlement_and_early_book_history",
+      "observation_method": "initial_window",
+      "delay_days": 0.333,
+      "listed_end_buffer_days": 6.812
+    },
+    "aec-cbb-stfpa-templ-2025-12-14": {
+      "category": "sports",
+      "event": "q:st. francis (pa) vs. temple:2025-12-15",
+      "p": 0.5,
+      "ask": 0.5,
+      "bid": 0.5,
+      "y": 0,
+      "t": 1765238400,
+      "end": 1765800000.0,
+      "source": "us_settlement_and_early_book_history",
+      "observation_method": "initial_window",
+      "delay_days": 0.333,
+      "listed_end_buffer_days": 6.5
+    },
+    "aec-cbb-txs-minnst-2025-12-14": {
+      "category": "sports",
+      "event": "q:texas southern vs. minnesota:2025-12-15",
+      "p": 0.5,
+      "ask": 0.5,
+      "bid": 0.5,
+      "y": 0,
+      "t": 1765238400,
+      "end": 1765821600.0,
+      "source": "us_settlement_and_early_book_history",
+      "observation_method": "initial_window",
+      "delay_days": 0.333,
+      "listed_end_buffer_days": 6.75
     }
   },
   "v31_queue": [
-    {
-      "slug": "aec-cbb-mdes-vtech-2025-12-14",
-      "category": "sports",
-      "event": "q:maryland eastern shore vs. virginia tech:2025-12-15",
-      "startDate": "2025-12-08T16:00:05Z",
-      "endDate": "2025-12-15T17:00:00Z",
-      "question": "Maryland Eastern Shore vs. Virginia Tech",
-      "attempts": 0
-    },
-    {
-      "slug": "aec-cbb-bcook-missr-2025-12-14",
-      "category": "sports",
-      "event": "q:bethune-cookman vs. missouri:2025-12-15",
-      "startDate": "2025-12-08T16:00:05Z",
-      "endDate": "2025-12-15T19:00:00Z",
-      "question": "Bethune-Cookman vs. Missouri",
-      "attempts": 0
-    },
-    {
-      "slug": "aec-cbb-wmich-iowa-2025-12-14",
-      "category": "sports",
-      "event": "q:western michigan vs. iowa:2025-12-15",
-      "startDate": "2025-12-08T16:00:05Z",
-      "endDate": "2025-12-15T20:00:00Z",
-      "question": "Western Michigan vs. Iowa",
-      "attempts": 0
-    },
-    {
-      "slug": "aec-cbb-buf-ecar-2025-12-14",
-      "category": "sports",
-      "event": "q:buffalo vs. east carolina:2025-12-15",
-      "startDate": "2025-12-08T16:00:05Z",
-      "endDate": "2025-12-15T18:00:00Z",
-      "question": "Buffalo vs. East Carolina",
-      "attempts": 0
-    },
-    {
-      "slug": "aec-cbb-eill-iowast-2025-12-14",
-      "category": "sports",
-      "event": "q:eastern illinois vs. iowa state:2025-12-15",
-      "startDate": "2025-12-08T16:00:05Z",
-      "endDate": "2025-12-15T18:00:00Z",
-      "question": "Eastern Illinois vs. Iowa State",
-      "attempts": 0
-    },
-    {
-      "slug": "aec-cbb-applst-hpnt-2025-12-14",
-      "category": "sports",
-      "event": "q:appalachian state vs. high point:2025-12-15",
-      "startDate": "2025-12-08T16:00:05Z",
-      "endDate": "2025-12-15T19:00:00Z",
-      "question": "Appalachian State vs. High Point",
-      "attempts": 0
-    },
-    {
-      "slug": "aec-cbb-ballst-camp-2025-12-14",
-      "category": "sports",
-      "event": "q:ball state vs. campbell:2025-12-15",
-      "startDate": "2025-12-08T16:00:05Z",
-      "endDate": "2025-12-15T19:00:00Z",
-      "question": "Ball State vs. Campbell",
-      "attempts": 0
-    },
-    {
-      "slug": "aec-cbb-charlt-char-2025-12-14",
-      "category": "sports",
-      "event": "q:charlotte vs. charleston:2025-12-15",
-      "startDate": "2025-12-08T16:00:05Z",
-      "endDate": "2025-12-15T21:00:00Z",
-      "question": "Charlotte vs. Charleston",
-      "attempts": 0
-    },
-    {
-      "slug": "aec-cbb-monm-fair-2025-12-14",
-      "category": "sports",
-      "event": "q:monmouth vs. fairfield:2025-12-15",
-      "startDate": "2025-12-08T16:00:05Z",
-      "endDate": "2025-12-15T19:00:00Z",
-      "question": "Monmouth vs. Fairfield",
-      "attempts": 0
-    },
-    {
-      "slug": "aec-cbb-coppst-radf-2025-12-14",
-      "category": "sports",
-      "event": "q:coppin state vs. radford:2025-12-15",
-      "startDate": "2025-12-08T16:00:05Z",
-      "endDate": "2025-12-15T19:30:00Z",
-      "question": "Coppin State vs. Radford",
-      "attempts": 0
-    },
-    {
-      "slug": "aec-cbb-stfpa-templ-2025-12-14",
-      "category": "sports",
-      "event": "q:st. francis (pa) vs. temple:2025-12-15",
-      "startDate": "2025-12-08T16:00:05Z",
-      "endDate": "2025-12-15T12:00:00Z",
-      "question": "St. Francis (PA) vs. Temple",
-      "attempts": 0
-    },
-    {
-      "slug": "aec-cbb-txs-minnst-2025-12-14",
-      "category": "sports",
-      "event": "q:texas southern vs. minnesota:2025-12-15",
-      "startDate": "2025-12-08T16:00:05Z",
-      "endDate": "2025-12-15T18:00:00Z",
-      "question": "Texas Southern vs. Minnesota",
-      "attempts": 0
-    },
     {
       "slug": "aec-cbb-flgc-nmx-2025-12-14",
       "category": "sports",
@@ -21986,14 +22018,14 @@
     "aec-cbb-ntx-tulane-2026-01-18": "no_safe_early_quote:short_market_duration",
     "aec-cbb-utsa-mphs-2026-01-18": "no_safe_early_quote:short_market_duration"
   },
-  "v31_offset": 700,
-  "v31_last_list": 1798146344.3600066,
+  "v31_offset": 800,
+  "v31_last_list": 1798309587.3937054,
   "v321_legacy_recheck_done": true,
   "v322_diagnostic_recheck_done": true,
   "v33_recovery_recheck_done": true,
   "v33_discovery_lanes": [
     {
-      "offset": 700,
+      "offset": 800,
       "exhausted": false
     },
     {
@@ -22009,5 +22041,5 @@
       "exhausted": false
     }
   ],
-  "v33_next_lane": 0
+  "v33_next_lane": 1
 }
