@@ -2,44 +2,9 @@
   "observations": {
     "ipcc-openai-2027-06-30": {
       "anchor": 0.68,
-      "last_seen": 1798184677.5460346,
+      "last_seen": 1798245271.1712077,
       "last_ask": 0.68,
       "last_bid": 0.67,
-      "stat_edge_active": false
-    },
-    "tec-nfl-afcchamp-2027-01-31-w-newpat": {
-      "anchor": 0.02,
-      "last_seen": 1797632947.020014,
-      "last_ask": 0.02,
-      "last_bid": 0.01,
-      "stat_edge_active": false
-    },
-    "tec-nfl-afcchamp-2027-01-31-w-kanchi": {
-      "anchor": 0.17,
-      "last_seen": 1797632947.2829323,
-      "last_ask": 0.17,
-      "last_bid": 0.16,
-      "stat_edge_active": false
-    },
-    "tec-nfl-afcchamp-2027-01-31-w-jacjag": {
-      "anchor": 0.16,
-      "last_seen": 1797632947.3548615,
-      "last_ask": 0.16,
-      "last_bid": 0.15,
-      "stat_edge_active": false
-    },
-    "tec-nfl-afcchamp-2027-01-31-w-denbro": {
-      "anchor": 0.14,
-      "last_seen": 1797632947.587528,
-      "last_ask": 0.14,
-      "last_bid": 0.13,
-      "stat_edge_active": false
-    },
-    "tec-nfl-afcchamp-2027-01-31-w-clebro": {
-      "anchor": 0.02,
-      "last_seen": 1797632947.6613255,
-      "last_ask": 0.02,
-      "last_bid": 0.01,
       "stat_edge_active": false
     },
     "tec-nfl-afcchamp-2027-01-31-w-cinben": {
@@ -362,6 +327,27 @@
       "last_seen": 1798211733.3667562,
       "last_ask": 0.05,
       "last_bid": 0.04,
+      "stat_edge_active": false
+    },
+    "tec-nfl-mvp-2027-02-11-w-josall": {
+      "anchor": 0.07,
+      "last_seen": 1798245271.3622022,
+      "last_ask": 0.07,
+      "last_bid": 0.05,
+      "stat_edge_active": false
+    },
+    "tec-nfl-mvp-2027-02-11-w-joebur": {
+      "anchor": 0.02,
+      "last_seen": 1798245271.5928173,
+      "last_ask": 0.02,
+      "last_bid": 0.01,
+      "stat_edge_active": false
+    },
+    "tec-nfl-mvp-2027-02-11-w-jaxsmi": {
+      "anchor": 0.04,
+      "last_seen": 1798245271.8184016,
+      "last_ask": 0.04,
+      "last_bid": 0.02,
       "stat_edge_active": false
     }
   },
@@ -951,7 +937,7 @@
     "usgcc-aliens-12-31-2026"
   ],
   "initialized": true,
-  "last_digest": 1798211734.2006073,
+  "last_digest": 1798245272.3942885,
   "training_samples": {
     "tec-mls-winner-2026-11-07-rsl": {
       "category": "sports",
@@ -2745,7 +2731,7 @@
       "settled_at": 0
     }
   },
-  "upgrade_cursor": 117,
+  "upgrade_cursor": 118,
   "upgrade_price_history": {
     "ipcc-2026ipos-stripe": [
       {
@@ -3019,17 +3005,12 @@
     ],
     "ipcc-openai-2027-06-30": [
       {
-        "t": 1798101623.90596,
-        "ask": 0.66,
-        "bid": 0.65
-      },
-      {
-        "t": 1798146345.6698346,
-        "ask": 0.67,
-        "bid": 0.66
-      },
-      {
         "t": 1798184676.1188564,
+        "ask": 0.68,
+        "bid": 0.67
+      },
+      {
+        "t": 1798245270.8801656,
         "ask": 0.68,
         "bid": 0.67
       }
@@ -3369,9 +3350,9 @@
     ],
     "tec-nfl-mvp-2027-02-11-w-josall": [
       {
-        "t": 1796890189.2813456,
-        "ask": 0.04,
-        "bid": 0.03
+        "t": 1798245270.8801656,
+        "ask": 0.07,
+        "bid": 0.05
       }
     ],
     "tec-nfl-mvp-2027-02-11-w-jorlov": [
@@ -3383,21 +3364,16 @@
     ],
     "tec-nfl-mvp-2027-02-11-w-joebur": [
       {
-        "t": 1796890189.2813456,
-        "ask": 0.17,
-        "bid": 0.16
+        "t": 1798245270.8801656,
+        "ask": 0.02,
+        "bid": 0.01
       }
     ],
     "tec-nfl-mvp-2027-02-11-w-jaxsmi": [
       {
-        "t": 1796890189.2813456,
-        "ask": 0.02,
-        "bid": 0.01
-      },
-      {
-        "t": 1796952792.3474293,
-        "ask": 0.02,
-        "bid": 0.01
+        "t": 1798245270.8801656,
+        "ask": 0.04,
+        "bid": 0.02
       }
     ],
     "tec-nfl-mvp-2027-02-11-w-calwil": [
@@ -5727,11 +5703,6 @@
       "end_date": "2027-07-15T03:00:00Z",
       "daily": [
         {
-          "day": 20778,
-          "bid": 0.37,
-          "ask": 0.39
-        },
-        {
           "day": 20779,
           "bid": 0.46,
           "ask": 0.47
@@ -5875,9 +5846,14 @@
           "day": 20812,
           "bid": 0.67,
           "ask": 0.68
+        },
+        {
+          "day": 20813,
+          "bid": 0.67,
+          "ask": 0.68
         }
       ],
-      "last_seen": 1798184676.1188564,
+      "last_seen": 1798245270.8801656,
       "last_bid": 0.67,
       "last_ask": 0.68
     },
@@ -7501,11 +7477,16 @@
           "day": 20797,
           "bid": 0.03,
           "ask": 0.04
+        },
+        {
+          "day": 20813,
+          "bid": 0.05,
+          "ask": 0.07
         }
       ],
-      "last_seen": 1796890189.2813456,
-      "last_bid": 0.03,
-      "last_ask": 0.04
+      "last_seen": 1798245270.8801656,
+      "last_bid": 0.05,
+      "last_ask": 0.07
     },
     "tec-nfl-mvp-2027-02-11-w-jorlov": {
       "first_seen": 1795255380.27413,
@@ -7542,11 +7523,16 @@
           "day": 20797,
           "bid": 0.16,
           "ask": 0.17
+        },
+        {
+          "day": 20813,
+          "bid": 0.01,
+          "ask": 0.02
         }
       ],
-      "last_seen": 1796890189.2813456,
-      "last_bid": 0.16,
-      "last_ask": 0.17
+      "last_seen": 1798245270.8801656,
+      "last_bid": 0.01,
+      "last_ask": 0.02
     },
     "tec-nfl-mvp-2027-02-11-w-jaxsmi": {
       "first_seen": 1795281858.8097444,
@@ -7570,11 +7556,16 @@
           "day": 20798,
           "bid": 0.01,
           "ask": 0.02
+        },
+        {
+          "day": 20813,
+          "bid": 0.02,
+          "ask": 0.04
         }
       ],
-      "last_seen": 1796952792.3474293,
-      "last_bid": 0.01,
-      "last_ask": 0.02
+      "last_seen": 1798245270.8801656,
+      "last_bid": 0.02,
+      "last_ask": 0.04
     },
     "tec-nfl-mvp-2027-02-11-w-calwil": {
       "first_seen": 1795314019.5577142,
@@ -18622,117 +18613,177 @@
       "observation_method": "initial_window",
       "delay_days": 0.333,
       "listed_end_buffer_days": 6.708
+    },
+    "aec-cbb-nfl-day-2025-12-13": {
+      "category": "sports",
+      "event": "q:north florida vs. dayton:2025-12-15",
+      "p": 0.5,
+      "ask": 0.5,
+      "bid": 0.5,
+      "y": 0,
+      "t": 1765152000,
+      "end": 1765756800.0,
+      "source": "us_settlement_and_early_book_history",
+      "observation_method": "initial_window",
+      "delay_days": 0.333,
+      "listed_end_buffer_days": 7.0
+    },
+    "aec-cbb-sanclr-arzst-2025-12-13": {
+      "category": "sports",
+      "event": "q:santa clara vs. arizona state:2025-12-15",
+      "p": 0.5,
+      "ask": 0.5,
+      "bid": 0.5,
+      "y": 0,
+      "t": 1765152000,
+      "end": 1765756800.0,
+      "source": "us_settlement_and_early_book_history",
+      "observation_method": "initial_window",
+      "delay_days": 0.333,
+      "listed_end_buffer_days": 7.0
+    },
+    "aec-cbb-stan-sjst-2025-12-13": {
+      "category": "sports",
+      "event": "q:stanford vs. san jose state:2025-12-15",
+      "p": 0.5,
+      "ask": 0.5,
+      "bid": 0.5,
+      "y": 1,
+      "t": 1765152000,
+      "end": 1765756800.0,
+      "source": "us_settlement_and_early_book_history",
+      "observation_method": "initial_window",
+      "delay_days": 0.333,
+      "listed_end_buffer_days": 7.0
+    },
+    "aec-cbb-mstm-loymd-2025-12-13": {
+      "category": "sports",
+      "event": "q:mount st. mary's vs. loyola maryland:2025-12-14",
+      "p": 0.5,
+      "ask": 0.5,
+      "bid": 0.5,
+      "y": 1,
+      "t": 1765152000,
+      "end": 1765735200.0,
+      "source": "us_settlement_and_early_book_history",
+      "observation_method": "initial_window",
+      "delay_days": 0.333,
+      "listed_end_buffer_days": 6.75
+    },
+    "aec-cbb-sutah-wash-2025-12-13": {
+      "category": "sports",
+      "event": "q:southern utah vs. washington:2025-12-14",
+      "p": 0.5,
+      "ask": 0.5,
+      "bid": 0.5,
+      "y": 0,
+      "t": 1765152000,
+      "end": 1765753200.0,
+      "source": "us_settlement_and_early_book_history",
+      "observation_method": "initial_window",
+      "delay_days": 0.333,
+      "listed_end_buffer_days": 6.958
+    },
+    "aec-cbb-cark-vand-2025-12-13": {
+      "category": "sports",
+      "event": "q:central arkansas vs. vanderbilt:2025-12-14",
+      "p": 0.5,
+      "ask": 0.5,
+      "bid": 0.5,
+      "y": 0,
+      "t": 1765152000,
+      "end": 1765755000.0,
+      "source": "us_settlement_and_early_book_history",
+      "observation_method": "initial_window",
+      "delay_days": 0.333,
+      "listed_end_buffer_days": 6.979
+    },
+    "aec-cbb-sill-rich-2025-12-13": {
+      "category": "sports",
+      "event": "q:southern illinois vs. richmond:2025-12-14",
+      "p": 0.5,
+      "ask": 0.5,
+      "bid": 0.5,
+      "y": 0,
+      "t": 1765152000,
+      "end": 1765753200.0,
+      "source": "us_settlement_and_early_book_history",
+      "observation_method": "initial_window",
+      "delay_days": 0.333,
+      "listed_end_buffer_days": 6.958
+    },
+    "aec-cbb-cita-sc-2025-12-13": {
+      "category": "sports",
+      "event": "q:the citadel vs. south carolina:2025-12-15",
+      "p": 0.5,
+      "ask": 0.5,
+      "bid": 0.5,
+      "y": 0,
+      "t": 1765152000,
+      "end": 1765756800.0,
+      "source": "us_settlement_and_early_book_history",
+      "observation_method": "initial_window",
+      "delay_days": 0.333,
+      "listed_end_buffer_days": 7.0
+    },
+    "aec-nhl-nsh-col-2025-12-14": {
+      "category": "sports",
+      "event": "q:predators vs. avalanche:2025-12-15",
+      "p": 0.5,
+      "ask": 0.5,
+      "bid": 0.5,
+      "y": 0,
+      "t": 1765152000,
+      "end": 1765764000.0,
+      "source": "us_settlement_and_early_book_history",
+      "observation_method": "initial_window",
+      "delay_days": 0.0,
+      "listed_end_buffer_days": 7.083
+    },
+    "aec-nhl-cal-lak-2025-12-14": {
+      "category": "sports",
+      "event": "q:flames vs. kings:2025-12-15",
+      "p": 0.5,
+      "ask": 0.5,
+      "bid": 0.5,
+      "y": 1,
+      "t": 1765152000,
+      "end": 1765767600.0,
+      "source": "us_settlement_and_early_book_history",
+      "observation_method": "initial_window",
+      "delay_days": 0.0,
+      "listed_end_buffer_days": 7.125
+    },
+    "aec-nhl-det-chi-2025-12-14": {
+      "category": "sports",
+      "event": "q:red wings vs. blackhawks:2025-12-15",
+      "p": 0.5,
+      "ask": 0.5,
+      "bid": 0.5,
+      "y": 1,
+      "t": 1765152000,
+      "end": 1765760400.0,
+      "source": "us_settlement_and_early_book_history",
+      "observation_method": "initial_window",
+      "delay_days": 0.0,
+      "listed_end_buffer_days": 7.042
+    },
+    "aec-nhl-utah-pit-2025-12-14": {
+      "category": "sports",
+      "event": "q:mammoth vs. penguins:2025-12-15",
+      "p": 0.5,
+      "ask": 0.5,
+      "bid": 0.5,
+      "y": 1,
+      "t": 1765152000,
+      "end": 1765828800.0,
+      "source": "us_settlement_and_early_book_history",
+      "observation_method": "initial_window",
+      "delay_days": 0.0,
+      "listed_end_buffer_days": 7.833
     }
   },
   "v31_queue": [
-    {
-      "slug": "aec-cbb-nfl-day-2025-12-13",
-      "category": "sports",
-      "event": "q:north florida vs. dayton:2025-12-15",
-      "startDate": "2025-12-07T16:00:08Z",
-      "endDate": "2025-12-15T00:00:00Z",
-      "question": "North Florida vs. Dayton",
-      "attempts": 0
-    },
-    {
-      "slug": "aec-cbb-sanclr-arzst-2025-12-13",
-      "category": "sports",
-      "event": "q:santa clara vs. arizona state:2025-12-15",
-      "startDate": "2025-12-07T16:00:08Z",
-      "endDate": "2025-12-15T00:00:00Z",
-      "question": "Santa Clara vs. Arizona State",
-      "attempts": 0
-    },
-    {
-      "slug": "aec-cbb-stan-sjst-2025-12-13",
-      "category": "sports",
-      "event": "q:stanford vs. san jose state:2025-12-15",
-      "startDate": "2025-12-07T16:00:08Z",
-      "endDate": "2025-12-15T00:00:00Z",
-      "question": "Stanford vs. San Jose State",
-      "attempts": 0
-    },
-    {
-      "slug": "aec-cbb-mstm-loymd-2025-12-13",
-      "category": "sports",
-      "event": "q:mount st. mary's vs. loyola maryland:2025-12-14",
-      "startDate": "2025-12-07T16:00:08Z",
-      "endDate": "2025-12-14T18:00:00Z",
-      "question": "Mount St. Mary's vs. Loyola Maryland",
-      "attempts": 0
-    },
-    {
-      "slug": "aec-cbb-sutah-wash-2025-12-13",
-      "category": "sports",
-      "event": "q:southern utah vs. washington:2025-12-14",
-      "startDate": "2025-12-07T16:00:07Z",
-      "endDate": "2025-12-14T23:00:00Z",
-      "question": "Southern Utah vs. Washington",
-      "attempts": 0
-    },
-    {
-      "slug": "aec-cbb-cark-vand-2025-12-13",
-      "category": "sports",
-      "event": "q:central arkansas vs. vanderbilt:2025-12-14",
-      "startDate": "2025-12-07T16:00:08Z",
-      "endDate": "2025-12-14T23:30:00Z",
-      "question": "Central Arkansas vs. Vanderbilt",
-      "attempts": 0
-    },
-    {
-      "slug": "aec-cbb-sill-rich-2025-12-13",
-      "category": "sports",
-      "event": "q:southern illinois vs. richmond:2025-12-14",
-      "startDate": "2025-12-07T16:00:08Z",
-      "endDate": "2025-12-14T23:00:00Z",
-      "question": "Southern Illinois vs. Richmond",
-      "attempts": 0
-    },
-    {
-      "slug": "aec-cbb-cita-sc-2025-12-13",
-      "category": "sports",
-      "event": "q:the citadel vs. south carolina:2025-12-15",
-      "startDate": "2025-12-07T16:00:08Z",
-      "endDate": "2025-12-15T00:00:00Z",
-      "question": "The Citadel vs. South Carolina",
-      "attempts": 0
-    },
-    {
-      "slug": "aec-nhl-nsh-col-2025-12-14",
-      "category": "sports",
-      "event": "q:predators vs. avalanche:2025-12-15",
-      "startDate": "2025-12-08T00:00:02Z",
-      "endDate": "2025-12-15T02:00:00Z",
-      "question": "Predators vs. Avalanche",
-      "attempts": 0
-    },
-    {
-      "slug": "aec-nhl-cal-lak-2025-12-14",
-      "category": "sports",
-      "event": "q:flames vs. kings:2025-12-15",
-      "startDate": "2025-12-08T00:00:02Z",
-      "endDate": "2025-12-15T03:00:00Z",
-      "question": "Flames vs. Kings",
-      "attempts": 0
-    },
-    {
-      "slug": "aec-nhl-det-chi-2025-12-14",
-      "category": "sports",
-      "event": "q:red wings vs. blackhawks:2025-12-15",
-      "startDate": "2025-12-08T00:00:02Z",
-      "endDate": "2025-12-15T01:00:00Z",
-      "question": "Red Wings vs. Blackhawks",
-      "attempts": 0
-    },
-    {
-      "slug": "aec-nhl-utah-pit-2025-12-14",
-      "category": "sports",
-      "event": "q:mammoth vs. penguins:2025-12-15",
-      "startDate": "2025-12-08T00:00:02Z",
-      "endDate": "2025-12-15T20:00:00Z",
-      "question": "Mammoth vs. Penguins",
-      "attempts": 0
-    },
     {
       "slug": "aec-nhl-phi-car-2025-12-14",
       "category": "sports",
