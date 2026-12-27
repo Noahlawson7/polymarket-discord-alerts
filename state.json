@@ -237,6 +237,20 @@
       "last_ask": 0.03,
       "last_bid": 0.01,
       "stat_edge_active": false
+    },
+    "tec-nfl-droy-2027-02-11-w-davbai": {
+      "anchor": 0.9,
+      "last_seen": 1798335656.1758482,
+      "last_ask": 0.9,
+      "last_bid": 0.89,
+      "stat_edge_active": false
+    },
+    "tec-nfl-droy-2027-02-11-w-arvree": {
+      "anchor": 0.04,
+      "last_seen": 1798335657.500714,
+      "last_ask": 0.04,
+      "last_bid": 0.02,
+      "stat_edge_active": false
     }
   },
   "seen_slugs": [
@@ -2619,7 +2633,7 @@
       "settled_at": 0
     }
   },
-  "upgrade_cursor": 122,
+  "upgrade_cursor": 123,
   "upgrade_price_history": {
     "ipcc-2026ipos-stripe": [
       {
@@ -3311,14 +3325,9 @@
     ],
     "tec-nfl-droy-2027-02-11-w-davbai": [
       {
-        "t": 1797122220.498133,
-        "ask": 0.86,
-        "bid": 0.85
-      },
-      {
-        "t": 1797169982.5494807,
-        "ask": 0.86,
-        "bid": 0.85
+        "t": 1798335655.3497553,
+        "ask": 0.9,
+        "bid": 0.89
       }
     ],
     "tec-nfl-droy-2027-02-11-w-caldow": [
@@ -3337,9 +3346,9 @@
     ],
     "tec-nfl-droy-2027-02-11-w-arvree": [
       {
-        "t": 1797169982.5494807,
-        "ask": 0.1,
-        "bid": 0.09
+        "t": 1798335655.3497553,
+        "ask": 0.04,
+        "bid": 0.02
       }
     ],
     "tec-nfl-droy-2027-02-11-w-akhmes": [
@@ -7607,11 +7616,16 @@
           "day": 20800,
           "bid": 0.85,
           "ask": 0.86
+        },
+        {
+          "day": 20814,
+          "bid": 0.89,
+          "ask": 0.9
         }
       ],
-      "last_seen": 1797169982.5494807,
-      "last_bid": 0.85,
-      "last_ask": 0.86
+      "last_seen": 1798335655.3497553,
+      "last_bid": 0.89,
+      "last_ask": 0.9
     },
     "tec-nfl-droy-2027-02-11-w-caldow": {
       "first_seen": 1795403782.0206528,
@@ -7666,11 +7680,16 @@
           "day": 20800,
           "bid": 0.09,
           "ask": 0.1
+        },
+        {
+          "day": 20814,
+          "bid": 0.02,
+          "ask": 0.04
         }
       ],
-      "last_seen": 1797169982.5494807,
-      "last_bid": 0.09,
-      "last_ask": 0.1
+      "last_seen": 1798335655.3497553,
+      "last_bid": 0.02,
+      "last_ask": 0.04
     },
     "tec-nfl-droy-2027-02-11-w-akhmes": {
       "first_seen": 1795403782.0206528,
@@ -19361,117 +19380,149 @@
       "observation_method": "initial_window",
       "delay_days": 0.0,
       "listed_end_buffer_days": 8.0
+    },
+    "aec-nhl-buf-sea-2025-12-15": {
+      "category": "sports",
+      "event": "q:sabres vs. kraken:2025-12-16",
+      "p": 0.5,
+      "ask": 0.5,
+      "bid": 0.5,
+      "y": 1,
+      "t": 1765238400,
+      "end": 1765846800.0,
+      "source": "us_settlement_and_early_book_history",
+      "observation_method": "initial_window",
+      "delay_days": 0.0,
+      "listed_end_buffer_days": 7.042
+    },
+    "aec-nhl-ana-nyr-2025-12-16": {
+      "category": "sports",
+      "event": "q:ducks vs. rangers:2025-12-17",
+      "p": 0.5,
+      "ask": 0.5,
+      "bid": 0.5,
+      "y": 1,
+      "t": 1765238400,
+      "end": 1765929600.0,
+      "source": "us_settlement_and_early_book_history",
+      "observation_method": "initial_window",
+      "delay_days": 0.0,
+      "listed_end_buffer_days": 8.0
+    },
+    "aec-cbb-washst-usc-2025-12-14": {
+      "category": "sports",
+      "event": "q:washington state vs. usc:2025-12-16",
+      "p": 0.5,
+      "ask": 0.5,
+      "bid": 0.5,
+      "y": 0,
+      "t": 1765238400,
+      "end": 1765845000.0,
+      "source": "us_settlement_and_early_book_history",
+      "observation_method": "initial_window",
+      "delay_days": 0.0,
+      "listed_end_buffer_days": 7.021
+    },
+    "aec-nba-bos-mil-2025-12-11": {
+      "category": "sports",
+      "event": "q:celtics vs. bucks:2025-12-13",
+      "p": 0.769,
+      "ask": 0.777,
+      "bid": 0.761,
+      "y": 0,
+      "t": 1765324800,
+      "end": 1765587600.0,
+      "source": "us_settlement_and_early_book_history",
+      "observation_method": "initial_window",
+      "delay_days": 0.958,
+      "listed_end_buffer_days": 3.042
+    },
+    "aec-nba-por-no-2025-12-11": {
+      "category": "sports",
+      "event": "q:trail blazers vs. pelicans:2025-12-13",
+      "p": 0.6345,
+      "ask": 0.639,
+      "bid": 0.63,
+      "y": 0,
+      "t": 1765324800,
+      "end": 1765587600.0,
+      "source": "us_settlement_and_early_book_history",
+      "observation_method": "initial_window",
+      "delay_days": 0.958,
+      "listed_end_buffer_days": 3.042
+    },
+    "aec-nba-lac-hou-2025-12-11": {
+      "category": "sports",
+      "event": "q:clippers vs. rockets:2025-12-13",
+      "p": 0.2155,
+      "ask": 0.22,
+      "bid": 0.211,
+      "y": 0,
+      "t": 1765324800,
+      "end": 1765587600.0,
+      "source": "us_settlement_and_early_book_history",
+      "observation_method": "initial_window",
+      "delay_days": 0.958,
+      "listed_end_buffer_days": 3.042
+    },
+    "aec-nba-den-sac-2025-12-11": {
+      "category": "sports",
+      "event": "q:nuggets vs. kings:2025-12-13",
+      "p": 0.776,
+      "ask": 0.786,
+      "bid": 0.766,
+      "y": 1,
+      "t": 1765324800,
+      "end": 1765594800.0,
+      "source": "us_settlement_and_early_book_history",
+      "observation_method": "initial_window",
+      "delay_days": 0.875,
+      "listed_end_buffer_days": 3.125
+    },
+    "aec-cbb-woff-gardwb-2025-12-15": {
+      "category": "sports",
+      "event": "q:wofford vs. gardner-webb:2025-12-17",
+      "p": 0.5,
+      "ask": 0.5,
+      "bid": 0.5,
+      "y": 1,
+      "t": 1765324800,
+      "end": 1765929600.0,
+      "source": "us_settlement_and_early_book_history",
+      "observation_method": "initial_window",
+      "delay_days": 0.333,
+      "listed_end_buffer_days": 7.0
+    },
+    "aec-cbb-niagra-vcu-2025-12-15": {
+      "category": "sports",
+      "event": "q:niagara vs. vcu:2025-12-17",
+      "p": 0.5,
+      "ask": 0.5,
+      "bid": 0.5,
+      "y": 0,
+      "t": 1765324800,
+      "end": 1765929600.0,
+      "source": "us_settlement_and_early_book_history",
+      "observation_method": "initial_window",
+      "delay_days": 0.333,
+      "listed_end_buffer_days": 7.0
+    },
+    "aec-cbb-txamc-selou-2025-12-15": {
+      "category": "sports",
+      "event": "q:east texas a&m vs. southeastern louisiana:2025-12-17",
+      "p": 0.5,
+      "ask": 0.5,
+      "bid": 0.5,
+      "y": 1,
+      "t": 1765324800,
+      "end": 1765929600.0,
+      "source": "us_settlement_and_early_book_history",
+      "observation_method": "initial_window",
+      "delay_days": 0.333,
+      "listed_end_buffer_days": 7.0
     }
   },
   "v31_queue": [
-    {
-      "slug": "aec-nhl-buf-sea-2025-12-15",
-      "category": "sports",
-      "event": "q:sabres vs. kraken:2025-12-16",
-      "startDate": "2025-12-09T00:00:02Z",
-      "endDate": "2025-12-16T01:00:00Z",
-      "question": "Sabres vs. Kraken",
-      "attempts": 0
-    },
-    {
-      "slug": "aec-nhl-ana-nyr-2025-12-16",
-      "category": "sports",
-      "event": "q:ducks vs. rangers:2025-12-17",
-      "startDate": "2025-12-09T00:00:02Z",
-      "endDate": "2025-12-17T00:00:00Z",
-      "question": "Ducks vs. Rangers",
-      "attempts": 0
-    },
-    {
-      "slug": "aec-cbb-washst-usc-2025-12-14",
-      "category": "sports",
-      "event": "q:washington state vs. usc:2025-12-16",
-      "startDate": "2025-12-09T00:00:06Z",
-      "endDate": "2025-12-16T00:30:00Z",
-      "question": "Washington State vs. USC",
-      "attempts": 0
-    },
-    {
-      "slug": "aec-nba-bos-mil-2025-12-11",
-      "category": "sports",
-      "event": "q:celtics vs. bucks:2025-12-13",
-      "startDate": "2025-12-09T01:00:00Z",
-      "endDate": "2025-12-13T01:00:00Z",
-      "question": "Celtics vs. Bucks",
-      "attempts": 0
-    },
-    {
-      "slug": "aec-nba-por-no-2025-12-11",
-      "category": "sports",
-      "event": "q:trail blazers vs. pelicans:2025-12-13",
-      "startDate": "2025-12-09T01:00:00Z",
-      "endDate": "2025-12-13T01:00:00Z",
-      "question": "Trail Blazers vs. Pelicans",
-      "attempts": 0
-    },
-    {
-      "slug": "aec-nba-lac-hou-2025-12-11",
-      "category": "sports",
-      "event": "q:clippers vs. rockets:2025-12-13",
-      "startDate": "2025-12-09T01:00:00Z",
-      "endDate": "2025-12-13T01:00:00Z",
-      "question": "Clippers vs. Rockets",
-      "attempts": 0
-    },
-    {
-      "slug": "aec-nba-den-sac-2025-12-11",
-      "category": "sports",
-      "event": "q:nuggets vs. kings:2025-12-13",
-      "startDate": "2025-12-09T03:00:00Z",
-      "endDate": "2025-12-13T03:00:00Z",
-      "question": "Nuggets vs. Kings",
-      "attempts": 0
-    },
-    {
-      "slug": "aec-cbb-woff-gardwb-2025-12-15",
-      "category": "sports",
-      "event": "q:wofford vs. gardner-webb:2025-12-17",
-      "startDate": "2025-12-09T16:00:05Z",
-      "endDate": "2025-12-17T00:00:00Z",
-      "question": "Wofford vs. Gardner-Webb",
-      "attempts": 0
-    },
-    {
-      "slug": "aec-cbb-niagra-vcu-2025-12-15",
-      "category": "sports",
-      "event": "q:niagara vs. vcu:2025-12-17",
-      "startDate": "2025-12-09T16:00:05Z",
-      "endDate": "2025-12-17T00:00:00Z",
-      "question": "Niagara vs. VCU",
-      "attempts": 0
-    },
-    {
-      "slug": "aec-cbb-txamc-selou-2025-12-15",
-      "category": "sports",
-      "event": "q:east texas a&m vs. southeastern louisiana:2025-12-17",
-      "startDate": "2025-12-09T16:00:05Z",
-      "endDate": "2025-12-17T00:00:00Z",
-      "question": "East Texas A&M vs. Southeastern Louisiana",
-      "attempts": 0
-    },
-    {
-      "slug": "aec-nba-chi-cha-2025-12-12",
-      "category": "sports",
-      "event": "q:bulls vs. hornets:2025-12-14",
-      "startDate": "2025-12-10T00:00:00Z",
-      "endDate": "2025-12-14T00:00:00Z",
-      "question": "Bulls vs. Hornets",
-      "attempts": 0
-    },
-    {
-      "slug": "aec-nba-atl-det-2025-12-12",
-      "category": "sports",
-      "event": "q:hawks vs. pistons:2025-12-14",
-      "startDate": "2025-12-10T00:00:00Z",
-      "endDate": "2025-12-14T00:00:00Z",
-      "question": "Hawks vs. Pistons",
-      "attempts": 0
-    },
     {
       "slug": "aec-nba-ind-phi-2025-12-12",
       "category": "sports",
@@ -22991,7 +23042,9 @@
     "aec-cbb-wichst-sfl-2026-01-18": "no_safe_early_quote:short_market_duration",
     "aec-cbb-tulsa-uab-2026-01-18": "no_safe_early_quote:short_market_duration",
     "aec-cbb-ntx-tulane-2026-01-18": "no_safe_early_quote:short_market_duration",
-    "aec-cbb-utsa-mphs-2026-01-18": "no_safe_early_quote:short_market_duration"
+    "aec-cbb-utsa-mphs-2026-01-18": "no_safe_early_quote:short_market_duration",
+    "aec-nba-chi-cha-2025-12-12": "no_safe_early_quote:insufficient_later_history",
+    "aec-nba-atl-det-2025-12-12": "no_safe_early_quote:insufficient_later_history"
   },
   "v31_offset": 800,
   "v31_last_list": 1798323389.9152231,
