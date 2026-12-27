@@ -261,7 +261,7 @@
     },
     "tec-nfl-dpoy-2027-02-11-w-tjwatt": {
       "anchor": 0.04,
-      "last_seen": 1798357714.6809285,
+      "last_seen": 1798383163.4783506,
       "last_ask": 0.04,
       "last_bid": 0.03,
       "stat_edge_active": false
@@ -854,7 +854,7 @@
     "usgcc-aliens-12-31-2026"
   ],
   "initialized": true,
-  "last_digest": 1798357715.5678575,
+  "last_digest": 1798383165.4694314,
   "training_samples": {
     "tec-mls-winner-2026-11-07-rsl": {
       "category": "sports",
@@ -2648,7 +2648,7 @@
       "settled_at": 0
     }
   },
-  "upgrade_cursor": 124,
+  "upgrade_cursor": 125,
   "upgrade_price_history": {
     "ipcc-2026ipos-stripe": [
       {
@@ -3402,6 +3402,11 @@
     "tec-nfl-dpoy-2027-02-11-w-tjwatt": [
       {
         "t": 1798357711.4693754,
+        "ask": 0.04,
+        "bid": 0.03
+      },
+      {
+        "t": 1798383162.907885,
         "ask": 0.04,
         "bid": 0.03
       }
@@ -7817,7 +7822,7 @@
           "ask": 0.04
         }
       ],
-      "last_seen": 1798357711.4693754,
+      "last_seen": 1798383162.907885,
       "last_bid": 0.03,
       "last_ask": 0.04
     },
@@ -19662,117 +19667,93 @@
       "observation_method": "initial_window",
       "delay_days": 1.042,
       "listed_end_buffer_days": 2.958
+    },
+    "aec-nhl-phi-van-2025-12-30": {
+      "category": "sports",
+      "event": "q:phi flyers vs. van canucks:2026-01-01",
+      "p": 0.54,
+      "ask": 0.549,
+      "bid": 0.531,
+      "y": 1,
+      "t": 1767052800,
+      "end": 1767236400.0,
+      "source": "us_settlement_and_early_book_history",
+      "observation_method": "initial_window",
+      "delay_days": 1.875,
+      "listed_end_buffer_days": 2.125
+    },
+    "aec-nba-det-lal-2025-12-30": {
+      "category": "sports",
+      "event": "q:detroit vs. los angeles l:2026-01-01",
+      "p": 0.54,
+      "ask": 0.549,
+      "bid": 0.531,
+      "y": 1,
+      "t": 1766966400,
+      "end": 1767238200.0,
+      "source": "us_settlement_and_early_book_history",
+      "observation_method": "initial_window",
+      "delay_days": 0.833,
+      "listed_end_buffer_days": 3.146
+    },
+    "aec-nba-sac-lac-2025-12-30": {
+      "category": "sports",
+      "event": "q:sacramento vs. los angeles c:2026-01-01",
+      "p": 0.27,
+      "ask": 0.279,
+      "bid": 0.261,
+      "y": 0,
+      "t": 1766966400,
+      "end": 1767240000.0,
+      "source": "us_settlement_and_early_book_history",
+      "observation_method": "initial_window",
+      "delay_days": 0.833,
+      "listed_end_buffer_days": 3.167
+    },
+    "aec-nhl-nyr-was-2025-12-31": {
+      "category": "sports",
+      "event": "q:nyr rangers vs. was capitals:2026-01-01",
+      "p": 0.4115,
+      "ask": 0.419,
+      "bid": 0.404,
+      "y": 0,
+      "t": 1767052800,
+      "end": 1767288600.0,
+      "source": "us_settlement_and_early_book_history",
+      "observation_method": "initial_window",
+      "delay_days": 1.25,
+      "listed_end_buffer_days": 2.729
+    },
+    "aec-nba-gs-cha-2025-12-31": {
+      "category": "sports",
+      "event": "q:golden state vs. charlotte:2026-01-01",
+      "p": 0.71,
+      "ask": 0.719,
+      "bid": 0.701,
+      "y": 1,
+      "t": 1767052800,
+      "end": 1767290400.0,
+      "source": "us_settlement_and_early_book_history",
+      "observation_method": "initial_window",
+      "delay_days": 1.25,
+      "listed_end_buffer_days": 2.75
+    },
+    "aec-nba-min-atl-2025-12-31": {
+      "category": "sports",
+      "event": "q:minnesota vs. atlanta:2026-01-01",
+      "p": 0.6195,
+      "ask": 0.629,
+      "bid": 0.61,
+      "y": 0,
+      "t": 1767052800,
+      "end": 1767297600.0,
+      "source": "us_settlement_and_early_book_history",
+      "observation_method": "initial_window",
+      "delay_days": 1.167,
+      "listed_end_buffer_days": 2.833
     }
   },
   "v31_queue": [
-    {
-      "slug": "aec-nba-no-chi-2025-12-14",
-      "category": "sports",
-      "event": "q:pelicans vs. bulls:2025-12-16",
-      "startDate": "2025-12-12T00:00:00Z",
-      "endDate": "2025-12-16T00:00:00Z",
-      "question": "Pelicans vs. Bulls",
-      "attempts": 0
-    },
-    {
-      "slug": "aec-nba-sac-min-2025-12-14",
-      "category": "sports",
-      "event": "q:kings vs. timberwolves:2025-12-16",
-      "startDate": "2025-12-12T00:00:01Z",
-      "endDate": "2025-12-16T00:00:00Z",
-      "question": "Kings vs. Timberwolves",
-      "attempts": 0
-    },
-    {
-      "slug": "aec-cbb-fairdk-minnst-2025-12-29",
-      "category": "sports",
-      "event": "q:fairleigh dickinson vs. minnesota:2025-12-31",
-      "startDate": "2025-12-28T02:00:05Z",
-      "endDate": "2025-12-31T02:00:00Z",
-      "question": "Fairleigh Dickinson vs. Minnesota",
-      "attempts": 0
-    },
-    {
-      "slug": "aec-nhl-phi-van-2025-12-30",
-      "category": "sports",
-      "event": "q:phi flyers vs. van canucks:2026-01-01",
-      "startDate": "2025-12-28T03:00:02Z",
-      "endDate": "2026-01-01T03:00:00Z",
-      "question": "PHI Flyers vs. VAN Canucks",
-      "attempts": 0
-    },
-    {
-      "slug": "aec-cbb-queen-aubrn-2025-12-29",
-      "category": "sports",
-      "event": "q:queens (nc) vs. auburn:2025-12-31",
-      "startDate": "2025-12-28T03:00:06Z",
-      "endDate": "2025-12-31T03:00:00Z",
-      "question": "Queens (NC) vs. Auburn",
-      "attempts": 0
-    },
-    {
-      "slug": "aec-nba-det-lal-2025-12-30",
-      "category": "sports",
-      "event": "q:detroit vs. los angeles l:2026-01-01",
-      "startDate": "2025-12-28T04:00:01Z",
-      "endDate": "2026-01-01T03:30:00Z",
-      "question": "Detroit vs. Los Angeles L",
-      "attempts": 0
-    },
-    {
-      "slug": "aec-nba-sac-lac-2025-12-30",
-      "category": "sports",
-      "event": "q:sacramento vs. los angeles c:2026-01-01",
-      "startDate": "2025-12-28T04:00:01Z",
-      "endDate": "2026-01-01T04:00:00Z",
-      "question": "Sacramento vs. Los Angeles C",
-      "attempts": 0
-    },
-    {
-      "slug": "aec-cbb-utah-wash-2025-12-29",
-      "category": "sports",
-      "event": "q:utah vs. washington:2025-12-31",
-      "startDate": "2025-12-28T04:00:06Z",
-      "endDate": "2025-12-31T04:00:00Z",
-      "question": "Utah vs. Washington",
-      "attempts": 0
-    },
-    {
-      "slug": "aec-nhl-nyr-was-2025-12-31",
-      "category": "sports",
-      "event": "q:nyr rangers vs. was capitals:2026-01-01",
-      "startDate": "2025-12-28T18:00:04Z",
-      "endDate": "2026-01-01T17:30:00Z",
-      "question": "NYR Rangers vs. WAS Capitals",
-      "attempts": 0
-    },
-    {
-      "slug": "aec-nba-gs-cha-2025-12-31",
-      "category": "sports",
-      "event": "q:golden state vs. charlotte:2026-01-01",
-      "startDate": "2025-12-28T18:00:04Z",
-      "endDate": "2026-01-01T18:00:00Z",
-      "question": "Golden State vs. Charlotte",
-      "attempts": 0
-    },
-    {
-      "slug": "aec-cbb-verm-prnce-2025-12-30",
-      "category": "sports",
-      "event": "q:vermont vs. princeton:2025-12-31",
-      "startDate": "2025-12-28T18:00:08Z",
-      "endDate": "2025-12-31T18:00:00Z",
-      "question": "Vermont vs. Princeton",
-      "attempts": 0
-    },
-    {
-      "slug": "aec-nba-min-atl-2025-12-31",
-      "category": "sports",
-      "event": "q:minnesota vs. atlanta:2026-01-01",
-      "startDate": "2025-12-28T20:00:02Z",
-      "endDate": "2026-01-01T20:00:00Z",
-      "question": "Minnesota vs. Atlanta",
-      "attempts": 0
-    },
     {
       "slug": "aec-nba-orl-ind-2025-12-31",
       "category": "sports",
@@ -23082,7 +23063,13 @@
     "aec-nba-ind-phi-2025-12-12": "no_safe_early_quote:insufficient_later_history",
     "aec-nba-cle-was-2025-12-12": "no_safe_early_quote:insufficient_later_history",
     "aec-nba-cha-cle-2025-12-14": "no_safe_early_quote:early_spread_above_10c",
-    "aec-nba-phi-atl-2025-12-14": "no_safe_early_quote:early_spread_above_10c"
+    "aec-nba-phi-atl-2025-12-14": "no_safe_early_quote:early_spread_above_10c",
+    "aec-nba-no-chi-2025-12-14": "no_safe_early_quote:insufficient_later_history",
+    "aec-nba-sac-min-2025-12-14": "no_safe_early_quote:insufficient_later_history",
+    "aec-cbb-fairdk-minnst-2025-12-29": "no_safe_early_quote:short_market_duration",
+    "aec-cbb-queen-aubrn-2025-12-29": "no_safe_early_quote:short_market_duration",
+    "aec-cbb-utah-wash-2025-12-29": "no_safe_early_quote:short_market_duration",
+    "aec-cbb-verm-prnce-2025-12-30": "no_safe_early_quote:short_market_duration"
   },
   "v31_offset": 800,
   "v31_last_list": 1798323389.9152231,
