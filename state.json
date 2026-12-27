@@ -2648,7 +2648,7 @@
       "settled_at": 0
     }
   },
-  "upgrade_cursor": 125,
+  "upgrade_cursor": 126,
   "upgrade_price_history": {
     "ipcc-2026ipos-stripe": [
       {
@@ -19751,117 +19751,79 @@
       "observation_method": "initial_window",
       "delay_days": 1.167,
       "listed_end_buffer_days": 2.833
+    },
+    "aec-nba-orl-ind-2025-12-31": {
+      "category": "sports",
+      "event": "q:orlando vs. indiana:2026-01-01",
+      "p": 0.63,
+      "ask": 0.639,
+      "bid": 0.621,
+      "y": 1,
+      "t": 1767052800,
+      "end": 1767297600.0,
+      "source": "us_settlement_and_early_book_history",
+      "observation_method": "initial_window",
+      "delay_days": 1.167,
+      "listed_end_buffer_days": 2.833
+    },
+    "aec-nba-pho-cle-2025-12-31": {
+      "category": "sports",
+      "event": "q:phoenix vs. cleveland:2026-01-01",
+      "p": 0.3495,
+      "ask": 0.359,
+      "bid": 0.34,
+      "y": 0,
+      "t": 1767052800,
+      "end": 1767299400.0,
+      "source": "us_settlement_and_early_book_history",
+      "observation_method": "initial_window",
+      "delay_days": 1.125,
+      "listed_end_buffer_days": 2.854
+    },
+    "aec-nhl-tb-ana-2025-12-31": {
+      "category": "sports",
+      "event": "q:tb lightning vs. ana ducks:2026-01-01",
+      "p": 0.571,
+      "ask": 0.58,
+      "bid": 0.562,
+      "y": 1,
+      "t": 1767052800,
+      "end": 1767301200.0,
+      "source": "us_settlement_and_early_book_history",
+      "observation_method": "initial_window",
+      "delay_days": 1.125,
+      "listed_end_buffer_days": 2.875
+    },
+    "aec-nhl-min-sj-2025-12-31": {
+      "category": "sports",
+      "event": "q:min wild vs. sj sharks:2026-01-01",
+      "p": 0.6155,
+      "ask": 0.62,
+      "bid": 0.611,
+      "y": 0,
+      "t": 1767052800,
+      "end": 1767301200.0,
+      "source": "us_settlement_and_early_book_history",
+      "observation_method": "initial_window",
+      "delay_days": 1.125,
+      "listed_end_buffer_days": 2.875
+    },
+    "aec-nhl-wpg-det-2025-12-31": {
+      "category": "sports",
+      "event": "q:wpg jets vs. det red wings:2026-01-01",
+      "p": 0.4565,
+      "ask": 0.459,
+      "bid": 0.454,
+      "y": 0,
+      "t": 1767052800,
+      "end": 1767310200.0,
+      "source": "us_settlement_and_early_book_history",
+      "observation_method": "initial_window",
+      "delay_days": 1.0,
+      "listed_end_buffer_days": 2.979
     }
   },
   "v31_queue": [
-    {
-      "slug": "aec-nba-orl-ind-2025-12-31",
-      "category": "sports",
-      "event": "q:orlando vs. indiana:2026-01-01",
-      "startDate": "2025-12-28T20:00:02Z",
-      "endDate": "2026-01-01T20:00:00Z",
-      "question": "Orlando vs. Indiana",
-      "attempts": 0
-    },
-    {
-      "slug": "aec-nhl-nas-veg-2025-12-31",
-      "category": "sports",
-      "event": "q:nas predators vs. veg golden knights:2026-01-01",
-      "startDate": "2025-12-28T20:00:02Z",
-      "endDate": "2026-01-01T20:00:00Z",
-      "question": "NAS Predators vs. VEG Golden Knights",
-      "attempts": 0
-    },
-    {
-      "slug": "aec-cbb-ohio-cmich-2025-12-30",
-      "category": "sports",
-      "event": "q:ohio vs. central michigan:2025-12-31",
-      "startDate": "2025-12-28T20:00:06Z",
-      "endDate": "2025-12-31T20:00:00Z",
-      "question": "Ohio vs. Central Michigan",
-      "attempts": 0
-    },
-    {
-      "slug": "aec-nba-pho-cle-2025-12-31",
-      "category": "sports",
-      "event": "q:phoenix vs. cleveland:2026-01-01",
-      "startDate": "2025-12-28T21:00:01Z",
-      "endDate": "2026-01-01T20:30:00Z",
-      "question": "Phoenix vs. Cleveland",
-      "attempts": 0
-    },
-    {
-      "slug": "aec-nhl-tb-ana-2025-12-31",
-      "category": "sports",
-      "event": "q:tb lightning vs. ana ducks:2026-01-01",
-      "startDate": "2025-12-28T21:00:02Z",
-      "endDate": "2026-01-01T21:00:00Z",
-      "question": "TB Lightning vs. ANA Ducks",
-      "attempts": 0
-    },
-    {
-      "slug": "aec-nhl-min-sj-2025-12-31",
-      "category": "sports",
-      "event": "q:min wild vs. sj sharks:2026-01-01",
-      "startDate": "2025-12-28T21:00:02Z",
-      "endDate": "2026-01-01T21:00:00Z",
-      "question": "MIN Wild vs. SJ Sharks",
-      "attempts": 0
-    },
-    {
-      "slug": "aec-cbb-wyom-airf-2025-12-30",
-      "category": "sports",
-      "event": "q:wyoming vs. air force:2025-12-31",
-      "startDate": "2025-12-28T21:00:05Z",
-      "endDate": "2025-12-31T21:00:00Z",
-      "question": "Wyoming vs. Air Force",
-      "attempts": 0
-    },
-    {
-      "slug": "aec-cbb-howrd-nw-2025-12-30",
-      "category": "sports",
-      "event": "q:howard vs. northwestern:2025-12-31",
-      "startDate": "2025-12-28T22:00:05Z",
-      "endDate": "2025-12-31T22:00:00Z",
-      "question": "Howard vs. Northwestern",
-      "attempts": 0
-    },
-    {
-      "slug": "aec-cbb-etnst-cita-2025-12-30",
-      "category": "sports",
-      "event": "q:east tennessee state vs. the citadel:2025-12-31",
-      "startDate": "2025-12-28T23:00:06Z",
-      "endDate": "2025-12-31T23:00:00Z",
-      "question": "East Tennessee State vs. The Citadel",
-      "attempts": 0
-    },
-    {
-      "slug": "aec-cbb-selou-incar-2025-12-30",
-      "category": "sports",
-      "event": "q:southeastern louisiana vs. incarnate word:2025-12-31",
-      "startDate": "2025-12-28T23:00:06Z",
-      "endDate": "2025-12-31T23:00:00Z",
-      "question": "Southeastern Louisiana vs. Incarnate Word",
-      "attempts": 0
-    },
-    {
-      "slug": "aec-cbb-albny-sc-2025-12-30",
-      "category": "sports",
-      "event": "q:albany vs. south carolina:2025-12-31",
-      "startDate": "2025-12-28T23:00:06Z",
-      "endDate": "2025-12-31T23:00:00Z",
-      "question": "Albany vs. South Carolina",
-      "attempts": 0
-    },
-    {
-      "slug": "aec-nhl-wpg-det-2025-12-31",
-      "category": "sports",
-      "event": "q:wpg jets vs. det red wings:2026-01-01",
-      "startDate": "2025-12-29T00:00:01Z",
-      "endDate": "2026-01-01T23:30:00Z",
-      "question": "WPG Jets vs. DET Red Wings",
-      "attempts": 0
-    },
     {
       "slug": "aec-nhl-nj-cbj-2025-12-31",
       "category": "sports",
@@ -23069,7 +23031,14 @@
     "aec-cbb-fairdk-minnst-2025-12-29": "no_safe_early_quote:short_market_duration",
     "aec-cbb-queen-aubrn-2025-12-29": "no_safe_early_quote:short_market_duration",
     "aec-cbb-utah-wash-2025-12-29": "no_safe_early_quote:short_market_duration",
-    "aec-cbb-verm-prnce-2025-12-30": "no_safe_early_quote:short_market_duration"
+    "aec-cbb-verm-prnce-2025-12-30": "no_safe_early_quote:short_market_duration",
+    "aec-nhl-nas-veg-2025-12-31": "no_safe_early_quote:early_spread_above_10c",
+    "aec-cbb-ohio-cmich-2025-12-30": "no_safe_early_quote:short_market_duration",
+    "aec-cbb-wyom-airf-2025-12-30": "no_safe_early_quote:short_market_duration",
+    "aec-cbb-howrd-nw-2025-12-30": "no_safe_early_quote:short_market_duration",
+    "aec-cbb-etnst-cita-2025-12-30": "no_safe_early_quote:short_market_duration",
+    "aec-cbb-selou-incar-2025-12-30": "no_safe_early_quote:short_market_duration",
+    "aec-cbb-albny-sc-2025-12-30": "no_safe_early_quote:short_market_duration"
   },
   "v31_offset": 800,
   "v31_last_list": 1798323389.9152231,
