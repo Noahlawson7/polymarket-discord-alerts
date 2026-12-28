@@ -7,20 +7,6 @@
       "last_bid": 0.74,
       "stat_edge_active": false
     },
-    "aachc-ufc-lightw-2026-12-31-champ-maxhol": {
-      "anchor": 0.02,
-      "last_seen": 1797835771.6831248,
-      "last_ask": 0.02,
-      "last_bid": 0.01,
-      "stat_edge_active": false
-    },
-    "aachc-ufc-lightw-2026-12-31-champ-jusgae": {
-      "anchor": 0.99,
-      "last_seen": 1797835772.0964637,
-      "last_ask": 0.99,
-      "last_bid": 0.98,
-      "stat_edge_active": false
-    },
     "tec-nfl-oroy-2027-02-11-w-kccon": {
       "anchor": 0.04,
       "last_seen": 1798019113.1690295,
@@ -271,6 +257,27 @@
       "last_seen": 1798425935.8861935,
       "last_ask": 0.46,
       "last_bid": 0.44,
+      "stat_edge_active": false
+    },
+    "ipcc-2026ipos-openai": {
+      "anchor": 0.02,
+      "last_seen": 1798453667.103468,
+      "last_ask": 0.02,
+      "last_bid": 0.01,
+      "stat_edge_active": false
+    },
+    "tec-nfl-dpoy-2027-02-11-w-abdcar": {
+      "anchor": 0.02,
+      "last_seen": 1798453668.349659,
+      "last_ask": 0.02,
+      "last_bid": 0.01,
+      "stat_edge_active": false
+    },
+    "tec-nfl-coty-2027-02-11-w-todmon": {
+      "anchor": 0.07,
+      "last_seen": 1798453668.897633,
+      "last_ask": 0.07,
+      "last_bid": 0.06,
       "stat_edge_active": false
     }
   },
@@ -861,7 +868,7 @@
     "usgcc-aliens-12-31-2026"
   ],
   "initialized": true,
-  "last_digest": 1798412415.818987,
+  "last_digest": 1798453671.3385704,
   "training_samples": {
     "tec-mls-winner-2026-11-07-rsl": {
       "category": "sports",
@@ -2653,9 +2660,18 @@
       "result": null,
       "last_check": 0,
       "settled_at": 0
+    },
+    "tec-nfl-dpoy-2027-02-11-w-abdcar": {
+      "category": "sports",
+      "p": 0.015,
+      "first_seen": 1798453668.3496463,
+      "end_ts": 1803614400.0,
+      "result": null,
+      "last_check": 0,
+      "settled_at": 0
     }
   },
-  "upgrade_cursor": 128,
+  "upgrade_cursor": 129,
   "upgrade_price_history": {
     "ipcc-2026ipos-stripe": [
       {
@@ -2765,7 +2781,7 @@
     ],
     "ipcc-2026ipos-openai": [
       {
-        "t": 1796890189.2813456,
+        "t": 1798453666.5027626,
         "ask": 0.02,
         "bid": 0.01
       }
@@ -3498,9 +3514,9 @@
     ],
     "tec-nfl-coty-2027-02-11-w-todmon": [
       {
-        "t": 1797445166.708556,
-        "ask": 0.37,
-        "bid": 0.36
+        "t": 1798453666.5027626,
+        "ask": 0.07,
+        "bid": 0.06
       }
     ],
     "tec-nfl-coty-2027-02-11-w-liacoe": [
@@ -4297,6 +4313,13 @@
     "tec-nfl-opoy-2027-02-11-w-josall": [
       {
         "t": 1798101623.90596,
+        "ask": 0.02,
+        "bid": 0.01
+      }
+    ],
+    "tec-nfl-dpoy-2027-02-11-w-abdcar": [
+      {
+        "t": 1798453666.5027626,
         "ask": 0.02,
         "bid": 0.01
       }
@@ -6605,9 +6628,14 @@
           "day": 20797,
           "bid": 0.01,
           "ask": 0.02
+        },
+        {
+          "day": 20815,
+          "bid": 0.01,
+          "ask": 0.02
         }
       ],
-      "last_seen": 1796890189.2813456,
+      "last_seen": 1798453666.5027626,
       "last_bid": 0.01,
       "last_ask": 0.02
     },
@@ -8058,11 +8086,16 @@
           "day": 20803,
           "bid": 0.36,
           "ask": 0.37
+        },
+        {
+          "day": 20815,
+          "bid": 0.06,
+          "ask": 0.07
         }
       ],
-      "last_seen": 1797445166.708556,
-      "last_bid": 0.36,
-      "last_ask": 0.37
+      "last_seen": 1798453666.5027626,
+      "last_bid": 0.06,
+      "last_ask": 0.07
     },
     "tec-nfl-coty-2027-02-11-w-liacoe": {
       "first_seen": 1795704480.5712943,
@@ -10084,6 +10117,24 @@
         }
       ],
       "last_seen": 1798101623.90596,
+      "last_bid": 0.01,
+      "last_ask": 0.02
+    },
+    "tec-nfl-dpoy-2027-02-11-w-abdcar": {
+      "first_seen": 1798453666.5027626,
+      "first_bid": 0.01,
+      "first_ask": 0.02,
+      "category": "sports",
+      "contract": "Pro Football Defensive Player of the Year \u2014 Abdul Carter",
+      "end_date": "2027-02-26T04:00:00Z",
+      "daily": [
+        {
+          "day": 20815,
+          "bid": 0.01,
+          "ask": 0.02
+        }
+      ],
+      "last_seen": 1798453666.5027626,
       "last_bid": 0.01,
       "last_ask": 0.02
     }
@@ -19950,117 +20001,37 @@
       "observation_method": "initial_window",
       "delay_days": 0.917,
       "listed_end_buffer_days": 3.083
+    },
+    "aec-nhl-bos-edm-2025-12-31": {
+      "category": "sports",
+      "event": "q:bos bruins vs. edm oilers:2026-01-02",
+      "p": 0.358,
+      "ask": 0.366,
+      "bid": 0.35,
+      "y": 1,
+      "t": 1767052800,
+      "end": 1767321000.0,
+      "source": "us_settlement_and_early_book_history",
+      "observation_method": "initial_window",
+      "delay_days": 0.875,
+      "listed_end_buffer_days": 3.104
+    },
+    "aec-nhl-phi-cgy-2025-12-31": {
+      "category": "sports",
+      "event": "q:phi flyers vs. cgy flames:2026-01-02",
+      "p": 0.447,
+      "ask": 0.458,
+      "bid": 0.436,
+      "y": 0,
+      "t": 1767052800,
+      "end": 1767321000.0,
+      "source": "us_settlement_and_early_book_history",
+      "observation_method": "initial_window",
+      "delay_days": 0.875,
+      "listed_end_buffer_days": 3.104
     }
   },
   "v31_queue": [
-    {
-      "slug": "aec-cbb-nhamp-nebr-2025-12-30",
-      "category": "sports",
-      "event": "q:new hampshire vs. nebraska:2026-01-01",
-      "startDate": "2025-12-29T02:00:07Z",
-      "endDate": "2026-01-01T02:00:00Z",
-      "question": "New Hampshire vs. Nebraska",
-      "attempts": 0
-    },
-    {
-      "slug": "aec-cbb-stmry-pepp-2025-12-30",
-      "category": "sports",
-      "event": "q:saint mary's vs. pepperdine:2026-01-01",
-      "startDate": "2025-12-29T02:00:07Z",
-      "endDate": "2026-01-01T02:00:00Z",
-      "question": "Saint Mary's vs. Pepperdine",
-      "attempts": 0
-    },
-    {
-      "slug": "aec-cbb-nd-stan-2025-12-30",
-      "category": "sports",
-      "event": "q:notre dame vs. stanford:2026-01-01",
-      "startDate": "2025-12-29T02:00:07Z",
-      "endDate": "2026-01-01T02:00:00Z",
-      "question": "Notre Dame vs. Stanford",
-      "attempts": 0
-    },
-    {
-      "slug": "aec-nhl-bos-edm-2025-12-31",
-      "category": "sports",
-      "event": "q:bos bruins vs. edm oilers:2026-01-02",
-      "startDate": "2025-12-29T03:00:02Z",
-      "endDate": "2026-01-02T02:30:00Z",
-      "question": "BOS Bruins vs. EDM Oilers",
-      "attempts": 0
-    },
-    {
-      "slug": "aec-nhl-phi-cgy-2025-12-31",
-      "category": "sports",
-      "event": "q:phi flyers vs. cgy flames:2026-01-02",
-      "startDate": "2025-12-29T03:00:02Z",
-      "endDate": "2026-01-02T02:30:00Z",
-      "question": "PHI Flyers vs. CGY Flames",
-      "attempts": 0
-    },
-    {
-      "slug": "aec-cbb-gnzg-sd-2025-12-30",
-      "category": "sports",
-      "event": "q:gonzaga vs. san diego:2026-01-01",
-      "startDate": "2025-12-29T03:00:06Z",
-      "endDate": "2026-01-01T02:30:00Z",
-      "question": "Gonzaga vs. San Diego",
-      "attempts": 0
-    },
-    {
-      "slug": "aec-cbb-pacfc-loymry-2025-12-30",
-      "category": "sports",
-      "event": "q:pacific vs. loyola marymount:2026-01-01",
-      "startDate": "2025-12-29T03:00:06Z",
-      "endDate": "2026-01-01T03:00:00Z",
-      "question": "Pacific vs. Loyola Marymount",
-      "attempts": 0
-    },
-    {
-      "slug": "aec-cbb-sf-oregst-2025-12-30",
-      "category": "sports",
-      "event": "q:san francisco vs. oregon state:2026-01-01",
-      "startDate": "2025-12-29T03:00:06Z",
-      "endDate": "2026-01-01T03:00:00Z",
-      "question": "San Francisco vs. Oregon State",
-      "attempts": 0
-    },
-    {
-      "slug": "aec-cbb-sanclr-port-2025-12-30",
-      "category": "sports",
-      "event": "q:santa clara vs. portland:2026-01-01",
-      "startDate": "2025-12-29T03:00:06Z",
-      "endDate": "2026-01-01T03:00:00Z",
-      "question": "Santa Clara vs. Portland",
-      "attempts": 0
-    },
-    {
-      "slug": "aec-cbb-washst-sea-2025-12-30",
-      "category": "sports",
-      "event": "q:washington state vs. seattle:2026-01-01",
-      "startDate": "2025-12-29T03:00:06Z",
-      "endDate": "2026-01-01T03:00:00Z",
-      "question": "Washington State vs. Seattle",
-      "attempts": 0
-    },
-    {
-      "slug": "aec-cbb-sdst-sjst-2025-12-30",
-      "category": "sports",
-      "event": "q:san diego state vs. san jose state:2026-01-01",
-      "startDate": "2025-12-29T03:00:06Z",
-      "endDate": "2026-01-01T03:00:00Z",
-      "question": "San Diego State vs. San Jose State",
-      "attempts": 0
-    },
-    {
-      "slug": "aec-cbb-nmx-boise-2025-12-30",
-      "category": "sports",
-      "event": "q:new mexico vs. boise state:2026-01-01",
-      "startDate": "2025-12-29T04:00:06Z",
-      "endDate": "2026-01-01T04:00:00Z",
-      "question": "New Mexico vs. Boise State",
-      "attempts": 0
-    },
     {
       "slug": "aec-nfl-car-tb-2026-01-03",
       "category": "sports",
@@ -22967,7 +22938,17 @@
     "aec-cbb-lou-cah-2025-12-30": "no_safe_early_quote:short_market_duration",
     "aec-cbb-nevada-colst-2025-12-30": "no_safe_early_quote:short_market_duration",
     "aec-cbb-butl-creigh-2025-12-30": "no_safe_early_quote:short_market_duration",
-    "aec-cbb-utahst-frest-2025-12-30": "no_safe_early_quote:short_market_duration"
+    "aec-cbb-utahst-frest-2025-12-30": "no_safe_early_quote:short_market_duration",
+    "aec-cbb-nhamp-nebr-2025-12-30": "no_safe_early_quote:short_market_duration",
+    "aec-cbb-stmry-pepp-2025-12-30": "no_safe_early_quote:short_market_duration",
+    "aec-cbb-nd-stan-2025-12-30": "no_safe_early_quote:short_market_duration",
+    "aec-cbb-gnzg-sd-2025-12-30": "no_safe_early_quote:short_market_duration",
+    "aec-cbb-pacfc-loymry-2025-12-30": "no_safe_early_quote:short_market_duration",
+    "aec-cbb-sf-oregst-2025-12-30": "no_safe_early_quote:short_market_duration",
+    "aec-cbb-sanclr-port-2025-12-30": "no_safe_early_quote:short_market_duration",
+    "aec-cbb-washst-sea-2025-12-30": "no_safe_early_quote:short_market_duration",
+    "aec-cbb-sdst-sjst-2025-12-30": "no_safe_early_quote:short_market_duration",
+    "aec-cbb-nmx-boise-2025-12-30": "no_safe_early_quote:short_market_duration"
   },
   "v31_offset": 800,
   "v31_last_list": 1798323389.9152231,
