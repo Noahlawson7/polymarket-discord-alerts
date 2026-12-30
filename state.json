@@ -7,13 +7,6 @@
       "last_bid": 0.67,
       "stat_edge_active": false
     },
-    "tec-nfl-oroy-2027-02-11-w-kccon": {
-      "anchor": 0.04,
-      "last_seen": 1798019113.1690295,
-      "last_ask": 0.04,
-      "last_bid": 0.03,
-      "stat_edge_active": false
-    },
     "tec-nfl-oroy-2027-02-11-w-joncol": {
       "anchor": 0.05,
       "last_seen": 1798044817.7625074,
@@ -418,6 +411,34 @@
       "last_seen": 1798614867.2176821,
       "last_ask": 0.69,
       "last_bid": 0.68,
+      "stat_edge_active": false
+    },
+    "tec-nfl-cbpoty-2027-02-11-w-geokit": {
+      "anchor": 0.28,
+      "last_seen": 1798643797.9591887,
+      "last_ask": 0.28,
+      "last_bid": 0.27,
+      "stat_edge_active": false
+    },
+    "tec-nfl-cbpoty-2027-02-11-w-frewar": {
+      "anchor": 0.05,
+      "last_seen": 1798643798.2211215,
+      "last_ask": 0.05,
+      "last_bid": 0.04,
+      "stat_edge_active": false
+    },
+    "tec-nfl-afcwest-2027-01-10-w-kc": {
+      "anchor": 0.16,
+      "last_seen": 1798643799.3300924,
+      "last_ask": 0.16,
+      "last_bid": 0.15,
+      "stat_edge_active": false
+    },
+    "tec-nfl-afcwest-2027-01-10-w-den": {
+      "anchor": 0.85,
+      "last_seen": 1798643799.5652788,
+      "last_ask": 0.85,
+      "last_bid": 0.84,
       "stat_edge_active": false
     }
   },
@@ -1008,7 +1029,7 @@
     "usgcc-aliens-12-31-2026"
   ],
   "initialized": true,
-  "last_digest": 1798614868.2991707,
+  "last_digest": 1798643800.9324782,
   "training_samples": {
     "tec-mls-winner-2026-11-07-rsl": {
       "category": "sports",
@@ -2811,7 +2832,7 @@
       "settled_at": 0
     }
   },
-  "upgrade_cursor": 135,
+  "upgrade_cursor": 136,
   "upgrade_price_history": {
     "ipcc-2026ipos-stripe": [
       {
@@ -3902,16 +3923,16 @@
     ],
     "tec-nfl-cbpoty-2027-02-11-w-geokit": [
       {
-        "t": 1797602337.7460515,
-        "ask": 0.27,
-        "bid": 0.26
+        "t": 1798643796.1943097,
+        "ask": 0.28,
+        "bid": 0.27
       }
     ],
     "tec-nfl-cbpoty-2027-02-11-w-frewar": [
       {
-        "t": 1797602337.7460515,
-        "ask": 0.07,
-        "bid": 0.05
+        "t": 1798643796.1943097,
+        "ask": 0.05,
+        "bid": 0.04
       }
     ],
     "tec-nfl-afcwest-2027-01-10-w-lv": [
@@ -3923,21 +3944,16 @@
     ],
     "tec-nfl-afcwest-2027-01-10-w-kc": [
       {
-        "t": 1797602337.7460515,
-        "ask": 0.35,
-        "bid": 0.34
+        "t": 1798643796.1943097,
+        "ask": 0.16,
+        "bid": 0.15
       }
     ],
     "tec-nfl-afcwest-2027-01-10-w-den": [
       {
-        "t": 1797602337.7460515,
-        "ask": 0.66,
-        "bid": 0.65
-      },
-      {
-        "t": 1797619516.896334,
-        "ask": 0.66,
-        "bid": 0.65
+        "t": 1798643796.1943097,
+        "ask": 0.85,
+        "bid": 0.84
       }
     ],
     "tec-nfl-afcsouth-2027-01-10-w-jax": [
@@ -8983,11 +8999,16 @@
           "day": 20805,
           "bid": 0.26,
           "ask": 0.27
+        },
+        {
+          "day": 20817,
+          "bid": 0.27,
+          "ask": 0.28
         }
       ],
-      "last_seen": 1797602337.7460515,
-      "last_bid": 0.26,
-      "last_ask": 0.27
+      "last_seen": 1798643796.1943097,
+      "last_bid": 0.27,
+      "last_ask": 0.28
     },
     "tec-nfl-cbpoty-2027-02-11-w-frewar": {
       "first_seen": 1795949872.9203575,
@@ -9006,11 +9027,16 @@
           "day": 20805,
           "bid": 0.05,
           "ask": 0.07
+        },
+        {
+          "day": 20817,
+          "bid": 0.04,
+          "ask": 0.05
         }
       ],
-      "last_seen": 1797602337.7460515,
-      "last_bid": 0.05,
-      "last_ask": 0.07
+      "last_seen": 1798643796.1943097,
+      "last_bid": 0.04,
+      "last_ask": 0.05
     },
     "tec-nfl-afcwest-2027-01-10-w-lv": {
       "first_seen": 1795979146.2968183,
@@ -9047,11 +9073,16 @@
           "day": 20805,
           "bid": 0.34,
           "ask": 0.35
+        },
+        {
+          "day": 20817,
+          "bid": 0.15,
+          "ask": 0.16
         }
       ],
-      "last_seen": 1797602337.7460515,
-      "last_bid": 0.34,
-      "last_ask": 0.35
+      "last_seen": 1798643796.1943097,
+      "last_bid": 0.15,
+      "last_ask": 0.16
     },
     "tec-nfl-afcwest-2027-01-10-w-den": {
       "first_seen": 1795979146.2968183,
@@ -9070,11 +9101,16 @@
           "day": 20805,
           "bid": 0.65,
           "ask": 0.66
+        },
+        {
+          "day": 20817,
+          "bid": 0.84,
+          "ask": 0.85
         }
       ],
-      "last_seen": 1797619516.896334,
-      "last_bid": 0.65,
-      "last_ask": 0.66
+      "last_seen": 1798643796.1943097,
+      "last_bid": 0.84,
+      "last_ask": 0.85
     },
     "tec-nfl-afcsouth-2027-01-10-w-jax": {
       "first_seen": 1795979146.2968183,
@@ -20486,117 +20522,135 @@
       "observation_method": "initial_window",
       "delay_days": 0.875,
       "listed_end_buffer_days": 3.125
+    },
+    "aec-ufc-jusgae-padpim-2026-01-24": {
+      "category": "sports",
+      "event": "q:justin gaethje vs. paddy pimblett:2026-01-25",
+      "p": 0.5,
+      "ask": 0.5,
+      "bid": 0.5,
+      "y": 1,
+      "t": 1768694400,
+      "end": 1769378400.0,
+      "source": "us_settlement_and_early_book_history",
+      "observation_method": "initial_window",
+      "delay_days": 0.042,
+      "listed_end_buffer_days": 7.917
+    },
+    "aec-ufc-sonyad-seao'm-2026-01-24": {
+      "category": "sports",
+      "event": "q:song yadong vs. sean o'malley:2026-01-25",
+      "p": 0.5,
+      "ask": 0.5,
+      "bid": 0.5,
+      "y": 0,
+      "t": 1768694400,
+      "end": 1769360400.0,
+      "source": "us_settlement_and_early_book_history",
+      "observation_method": "initial_window",
+      "delay_days": 0.042,
+      "listed_end_buffer_days": 7.708
+    },
+    "aec-ufc-derlew-walcor-2026-01-24": {
+      "category": "sports",
+      "event": "q:derrick lewis vs. waldo cortes-acosta:2026-01-25",
+      "p": 0.5,
+      "ask": 0.5,
+      "bid": 0.5,
+      "y": 0,
+      "t": 1768694400,
+      "end": 1769378400.0,
+      "source": "us_settlement_and_early_book_history",
+      "observation_method": "initial_window",
+      "delay_days": 0.042,
+      "listed_end_buffer_days": 7.917
+    },
+    "aec-ufc-rosnam-natsil-2026-01-24": {
+      "category": "sports",
+      "event": "q:rose namajunas vs. natalia silva:2026-01-25",
+      "p": 0.5,
+      "ask": 0.5,
+      "bid": 0.5,
+      "y": 0,
+      "t": 1768694400,
+      "end": 1769378400.0,
+      "source": "us_settlement_and_early_book_history",
+      "observation_method": "initial_window",
+      "delay_days": 0.042,
+      "listed_end_buffer_days": 7.917
+    },
+    "aec-ufc-arnall-jeasil-2026-01-24": {
+      "category": "sports",
+      "event": "q:arnold allen vs. jean silva:2026-01-25",
+      "p": 0.5,
+      "ask": 0.5,
+      "bid": 0.5,
+      "y": 0,
+      "t": 1768694400,
+      "end": 1769378400.0,
+      "source": "us_settlement_and_early_book_history",
+      "observation_method": "initial_window",
+      "delay_days": 0.042,
+      "listed_end_buffer_days": 7.917
+    },
+    "aec-ufc-deifig-umanur-2026-01-24": {
+      "category": "sports",
+      "event": "q:deiveson figueiredo vs. umar nurmagomedov:2026-01-25",
+      "p": 0.5,
+      "ask": 0.5,
+      "bid": 0.5,
+      "y": 0,
+      "t": 1768694400,
+      "end": 1769378400.0,
+      "source": "us_settlement_and_early_book_history",
+      "observation_method": "initial_window",
+      "delay_days": 0.042,
+      "listed_end_buffer_days": 7.917
+    },
+    "aec-ufc-andpul-ategau-2026-01-24": {
+      "category": "sports",
+      "event": "q:andrey pulyaev vs. ateba gautier:2026-01-25",
+      "p": 0.5,
+      "ask": 0.5,
+      "bid": 0.5,
+      "y": 0,
+      "t": 1768694400,
+      "end": 1769378400.0,
+      "source": "us_settlement_and_early_book_history",
+      "observation_method": "initial_window",
+      "delay_days": 0.042,
+      "listed_end_buffer_days": 7.917
+    },
+    "aec-ufc-nikkry-modbuk-2026-01-24": {
+      "category": "sports",
+      "event": "q:nikita krylov vs. modestas bukauskas:2026-01-25",
+      "p": 0.5,
+      "ask": 0.5,
+      "bid": 0.5,
+      "y": 1,
+      "t": 1768694400,
+      "end": 1769378400.0,
+      "source": "us_settlement_and_early_book_history",
+      "observation_method": "initial_window",
+      "delay_days": 0.042,
+      "listed_end_buffer_days": 7.917
+    },
+    "aec-ufc-aleper-chajoh-2026-01-24": {
+      "category": "sports",
+      "event": "q:alex perez vs. charles johnson:2026-01-25",
+      "p": 0.5,
+      "ask": 0.5,
+      "bid": 0.5,
+      "y": 1,
+      "t": 1768694400,
+      "end": 1769378400.0,
+      "source": "us_settlement_and_early_book_history",
+      "observation_method": "initial_window",
+      "delay_days": 0.042,
+      "listed_end_buffer_days": 7.917
     }
   },
   "v31_queue": [
-    {
-      "slug": "aec-cbb-liub-lemyn-2026-01-19",
-      "category": "sports",
-      "event": "q:liu vs. le moyne:2026-01-20",
-      "startDate": "2026-01-17T20:00:07Z",
-      "endDate": "2026-01-20T20:00:00Z",
-      "question": "LIU vs. Le Moyne",
-      "attempts": 0
-    },
-    {
-      "slug": "aec-cbb-stjoe-vcu-2026-01-19",
-      "category": "sports",
-      "event": "q:saint joseph's vs. vcu:2026-01-20",
-      "startDate": "2026-01-17T20:00:07Z",
-      "endDate": "2026-01-20T20:00:00Z",
-      "question": "Saint Joseph's vs. VCU",
-      "attempts": 0
-    },
-    {
-      "slug": "aec-cbb-mcnst-tamu-2026-01-19",
-      "category": "sports",
-      "event": "q:mcneese state vs. texas a&m-corpus christi:2026-01-20",
-      "startDate": "2026-01-17T21:00:07Z",
-      "endDate": "2026-01-20T21:00:00Z",
-      "question": "McNeese State vs. Texas A&M-Corpus Christi",
-      "attempts": 0
-    },
-    {
-      "slug": "aec-ufc-jusgae-padpim-2026-01-24",
-      "category": "sports",
-      "event": "q:justin gaethje vs. paddy pimblett:2026-01-25",
-      "startDate": "2026-01-17T23:00:00Z",
-      "endDate": "2026-01-25T22:00:00Z",
-      "question": "Justin Gaethje vs. Paddy Pimblett",
-      "attempts": 0
-    },
-    {
-      "slug": "aec-ufc-sonyad-seao'm-2026-01-24",
-      "category": "sports",
-      "event": "q:song yadong vs. sean o'malley:2026-01-25",
-      "startDate": "2026-01-17T23:00:00Z",
-      "endDate": "2026-01-25T17:00:00Z",
-      "question": "Song Yadong vs. Sean O'Malley",
-      "attempts": 0
-    },
-    {
-      "slug": "aec-ufc-derlew-walcor-2026-01-24",
-      "category": "sports",
-      "event": "q:derrick lewis vs. waldo cortes-acosta:2026-01-25",
-      "startDate": "2026-01-17T23:00:00Z",
-      "endDate": "2026-01-25T22:00:00Z",
-      "question": "Derrick Lewis vs. Waldo Cortes-Acosta",
-      "attempts": 0
-    },
-    {
-      "slug": "aec-ufc-rosnam-natsil-2026-01-24",
-      "category": "sports",
-      "event": "q:rose namajunas vs. natalia silva:2026-01-25",
-      "startDate": "2026-01-17T23:00:01Z",
-      "endDate": "2026-01-25T22:00:00Z",
-      "question": "Rose Namajunas vs. Natalia Silva",
-      "attempts": 0
-    },
-    {
-      "slug": "aec-ufc-arnall-jeasil-2026-01-24",
-      "category": "sports",
-      "event": "q:arnold allen vs. jean silva:2026-01-25",
-      "startDate": "2026-01-17T23:00:01Z",
-      "endDate": "2026-01-25T22:00:00Z",
-      "question": "Arnold Allen vs. Jean Silva",
-      "attempts": 0
-    },
-    {
-      "slug": "aec-ufc-deifig-umanur-2026-01-24",
-      "category": "sports",
-      "event": "q:deiveson figueiredo vs. umar nurmagomedov:2026-01-25",
-      "startDate": "2026-01-17T23:00:01Z",
-      "endDate": "2026-01-25T22:00:00Z",
-      "question": "Deiveson Figueiredo vs. Umar Nurmagomedov",
-      "attempts": 0
-    },
-    {
-      "slug": "aec-ufc-andpul-ategau-2026-01-24",
-      "category": "sports",
-      "event": "q:andrey pulyaev vs. ateba gautier:2026-01-25",
-      "startDate": "2026-01-17T23:00:01Z",
-      "endDate": "2026-01-25T22:00:00Z",
-      "question": "Andrey Pulyaev vs. Ateba Gautier",
-      "attempts": 0
-    },
-    {
-      "slug": "aec-ufc-nikkry-modbuk-2026-01-24",
-      "category": "sports",
-      "event": "q:nikita krylov vs. modestas bukauskas:2026-01-25",
-      "startDate": "2026-01-17T23:00:02Z",
-      "endDate": "2026-01-25T22:00:00Z",
-      "question": "Nikita Krylov vs. Modestas Bukauskas",
-      "attempts": 0
-    },
-    {
-      "slug": "aec-ufc-aleper-chajoh-2026-01-24",
-      "category": "sports",
-      "event": "q:alex perez vs. charles johnson:2026-01-25",
-      "startDate": "2026-01-17T23:00:02Z",
-      "endDate": "2026-01-25T22:00:00Z",
-      "question": "Alex Perez vs. Charles Johnson",
-      "attempts": 0
-    },
     {
       "slug": "aec-ufc-micjoh-aleher-2026-01-24",
       "category": "sports",
@@ -23716,7 +23770,10 @@
     "aec-cbb-sacred-rider-2026-01-19": "no_safe_early_quote:short_market_duration",
     "aec-cbb-fair-siena-2026-01-19": "no_safe_early_quote:short_market_duration",
     "aec-cbb-iona-stpete-2026-01-19": "no_safe_early_quote:short_market_duration",
-    "aec-cbb-colmb-yale-2026-01-19": "no_safe_early_quote:short_market_duration"
+    "aec-cbb-colmb-yale-2026-01-19": "no_safe_early_quote:short_market_duration",
+    "aec-cbb-liub-lemyn-2026-01-19": "no_safe_early_quote:short_market_duration",
+    "aec-cbb-stjoe-vcu-2026-01-19": "no_safe_early_quote:short_market_duration",
+    "aec-cbb-mcnst-tamu-2026-01-19": "no_safe_early_quote:short_market_duration"
   },
   "v31_offset": 800,
   "v31_last_list": 1798491714.6948862,
