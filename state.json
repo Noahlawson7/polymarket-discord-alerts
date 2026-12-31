@@ -7,13 +7,6 @@
       "last_bid": 0.67,
       "stat_edge_active": false
     },
-    "tec-nfl-opoy-2027-02-11-w-josall": {
-      "anchor": 0.02,
-      "last_seen": 1798101624.3429258,
-      "last_ask": 0.02,
-      "last_bid": 0.01,
-      "stat_edge_active": false
-    },
     "tec-nfl-opoy-2027-02-11-w-jaxsmi": {
       "anchor": 0.45,
       "last_seen": 1798127774.1341476,
@@ -513,9 +506,58 @@
     },
     "tec-nba-westconf-2027-05-29-w-okc": {
       "anchor": 0.1,
-      "last_seen": 1798681982.9836557,
+      "last_seen": 1798707047.917779,
       "last_ask": 0.1,
       "last_bid": 0.09,
+      "stat_edge_active": false
+    },
+    "tec-nba-westconf-2027-05-29-w-min": {
+      "anchor": 0.13,
+      "last_seen": 1798707048.0442908,
+      "last_ask": 0.13,
+      "last_bid": 0.11,
+      "stat_edge_active": false
+    },
+    "tec-nba-westconf-2027-05-29-w-mem": {
+      "anchor": 0.02,
+      "last_seen": 1798707048.105432,
+      "last_ask": 0.02,
+      "last_bid": 0.01,
+      "stat_edge_active": false
+    },
+    "tec-nba-westconf-2027-05-29-w-lal": {
+      "anchor": 0.09,
+      "last_seen": 1798707048.1669786,
+      "last_ask": 0.09,
+      "last_bid": 0.08,
+      "stat_edge_active": false
+    },
+    "tec-nba-westconf-2027-05-29-w-hou": {
+      "anchor": 0.11,
+      "last_seen": 1798707048.3057542,
+      "last_ask": 0.11,
+      "last_bid": 0.1,
+      "stat_edge_active": false
+    },
+    "tec-nba-westconf-2027-05-29-w-gsw": {
+      "anchor": 0.09,
+      "last_seen": 1798707048.3678174,
+      "last_ask": 0.09,
+      "last_bid": 0.08,
+      "stat_edge_active": false
+    },
+    "tec-nba-eastconf-2027-05-19-w-tor": {
+      "anchor": 0.04,
+      "last_seen": 1798707048.5075805,
+      "last_ask": 0.04,
+      "last_bid": 0.03,
+      "stat_edge_active": false
+    },
+    "tec-nba-eastconf-2027-05-19-w-phi": {
+      "anchor": 0.15,
+      "last_seen": 1798707048.5673788,
+      "last_ask": 0.15,
+      "last_bid": 0.14,
       "stat_edge_active": false
     }
   },
@@ -1106,7 +1148,7 @@
     "usgcc-aliens-12-31-2026"
   ],
   "initialized": true,
-  "last_digest": 1798666135.0447714,
+  "last_digest": 1798707049.6439228,
   "training_samples": {
     "tec-mls-winner-2026-11-07-rsl": {
       "category": "sports",
@@ -2934,9 +2976,72 @@
       "result": null,
       "last_check": 0,
       "settled_at": 0
+    },
+    "tec-nba-westconf-2027-05-29-w-min": {
+      "category": "sports",
+      "p": 0.12,
+      "first_seen": 1798707048.04428,
+      "end_ts": 1812855600.0,
+      "result": null,
+      "last_check": 0,
+      "settled_at": 0
+    },
+    "tec-nba-westconf-2027-05-29-w-mem": {
+      "category": "sports",
+      "p": 0.015,
+      "first_seen": 1798707048.1054227,
+      "end_ts": 1812855600.0,
+      "result": null,
+      "last_check": 0,
+      "settled_at": 0
+    },
+    "tec-nba-westconf-2027-05-29-w-lal": {
+      "category": "sports",
+      "p": 0.085,
+      "first_seen": 1798707048.166971,
+      "end_ts": 1812855600.0,
+      "result": null,
+      "last_check": 0,
+      "settled_at": 0
+    },
+    "tec-nba-westconf-2027-05-29-w-hou": {
+      "category": "sports",
+      "p": 0.105,
+      "first_seen": 1798707048.3057456,
+      "end_ts": 1812855600.0,
+      "result": null,
+      "last_check": 0,
+      "settled_at": 0
+    },
+    "tec-nba-westconf-2027-05-29-w-gsw": {
+      "category": "sports",
+      "p": 0.085,
+      "first_seen": 1798707048.3678093,
+      "end_ts": 1812855600.0,
+      "result": null,
+      "last_check": 0,
+      "settled_at": 0
+    },
+    "tec-nba-eastconf-2027-05-19-w-tor": {
+      "category": "sports",
+      "p": 0.035,
+      "first_seen": 1798707048.5075717,
+      "end_ts": 1812855600.0,
+      "result": null,
+      "last_check": 0,
+      "settled_at": 0
+    },
+    "tec-nba-eastconf-2027-05-19-w-phi": {
+      "category": "sports",
+      "p": 0.145,
+      "first_seen": 1798707048.5673697,
+      "end_ts": 1812855600.0,
+      "result": null,
+      "last_check": 0,
+      "settled_at": 0
     }
   },
-  "upgrade_cursor": 138,
+  "upgrade_cursor": 139,
   "upgrade_price_history": {
     "ipcc-2026ipos-stripe": [
       {
@@ -4633,6 +4738,60 @@
         "t": 1798681980.7465115,
         "ask": 0.1,
         "bid": 0.09
+      },
+      {
+        "t": 1798707047.765206,
+        "ask": 0.1,
+        "bid": 0.09
+      }
+    ],
+    "tec-nba-westconf-2027-05-29-w-min": [
+      {
+        "t": 1798707047.765206,
+        "ask": 0.13,
+        "bid": 0.11
+      }
+    ],
+    "tec-nba-westconf-2027-05-29-w-mem": [
+      {
+        "t": 1798707047.765206,
+        "ask": 0.02,
+        "bid": 0.01
+      }
+    ],
+    "tec-nba-westconf-2027-05-29-w-lal": [
+      {
+        "t": 1798707047.765206,
+        "ask": 0.09,
+        "bid": 0.08
+      }
+    ],
+    "tec-nba-westconf-2027-05-29-w-hou": [
+      {
+        "t": 1798707047.765206,
+        "ask": 0.11,
+        "bid": 0.1
+      }
+    ],
+    "tec-nba-westconf-2027-05-29-w-gsw": [
+      {
+        "t": 1798707047.765206,
+        "ask": 0.09,
+        "bid": 0.08
+      }
+    ],
+    "tec-nba-eastconf-2027-05-19-w-tor": [
+      {
+        "t": 1798707047.765206,
+        "ask": 0.04,
+        "bid": 0.03
+      }
+    ],
+    "tec-nba-eastconf-2027-05-19-w-phi": [
+      {
+        "t": 1798707047.765206,
+        "ask": 0.15,
+        "bid": 0.14
       }
     ]
   },
@@ -10699,9 +10858,135 @@
           "ask": 0.1
         }
       ],
-      "last_seen": 1798681980.7465115,
+      "last_seen": 1798707047.765206,
       "last_bid": 0.09,
       "last_ask": 0.1
+    },
+    "tec-nba-westconf-2027-05-29-w-min": {
+      "first_seen": 1798707047.765206,
+      "first_bid": 0.11,
+      "first_ask": 0.13,
+      "category": "sports",
+      "contract": "NBA Western Conference Champion \u2014 min \u2014 Minnesota Timberwolves",
+      "end_date": "2027-06-13T03:00:00Z",
+      "daily": [
+        {
+          "day": 20818,
+          "bid": 0.11,
+          "ask": 0.13
+        }
+      ],
+      "last_seen": 1798707047.765206,
+      "last_bid": 0.11,
+      "last_ask": 0.13
+    },
+    "tec-nba-westconf-2027-05-29-w-mem": {
+      "first_seen": 1798707047.765206,
+      "first_bid": 0.01,
+      "first_ask": 0.02,
+      "category": "sports",
+      "contract": "NBA Western Conference Champion \u2014 mem \u2014 Memphis Grizzlies",
+      "end_date": "2027-06-13T03:00:00Z",
+      "daily": [
+        {
+          "day": 20818,
+          "bid": 0.01,
+          "ask": 0.02
+        }
+      ],
+      "last_seen": 1798707047.765206,
+      "last_bid": 0.01,
+      "last_ask": 0.02
+    },
+    "tec-nba-westconf-2027-05-29-w-lal": {
+      "first_seen": 1798707047.765206,
+      "first_bid": 0.08,
+      "first_ask": 0.09,
+      "category": "sports",
+      "contract": "NBA Western Conference Champion \u2014 lal \u2014 Los Angeles Lakers",
+      "end_date": "2027-06-13T03:00:00Z",
+      "daily": [
+        {
+          "day": 20818,
+          "bid": 0.08,
+          "ask": 0.09
+        }
+      ],
+      "last_seen": 1798707047.765206,
+      "last_bid": 0.08,
+      "last_ask": 0.09
+    },
+    "tec-nba-westconf-2027-05-29-w-hou": {
+      "first_seen": 1798707047.765206,
+      "first_bid": 0.1,
+      "first_ask": 0.11,
+      "category": "sports",
+      "contract": "NBA Western Conference Champion \u2014 hou \u2014 Houston Rockets",
+      "end_date": "2027-06-13T03:00:00Z",
+      "daily": [
+        {
+          "day": 20818,
+          "bid": 0.1,
+          "ask": 0.11
+        }
+      ],
+      "last_seen": 1798707047.765206,
+      "last_bid": 0.1,
+      "last_ask": 0.11
+    },
+    "tec-nba-westconf-2027-05-29-w-gsw": {
+      "first_seen": 1798707047.765206,
+      "first_bid": 0.08,
+      "first_ask": 0.09,
+      "category": "sports",
+      "contract": "NBA Western Conference Champion \u2014 gsw \u2014 Golden State Warriors",
+      "end_date": "2027-06-13T03:00:00Z",
+      "daily": [
+        {
+          "day": 20818,
+          "bid": 0.08,
+          "ask": 0.09
+        }
+      ],
+      "last_seen": 1798707047.765206,
+      "last_bid": 0.08,
+      "last_ask": 0.09
+    },
+    "tec-nba-eastconf-2027-05-19-w-tor": {
+      "first_seen": 1798707047.765206,
+      "first_bid": 0.03,
+      "first_ask": 0.04,
+      "category": "sports",
+      "contract": "NBA Eastern Conference Champion \u2014 tor \u2014 Toronto Raptors",
+      "end_date": "2027-06-13T03:00:00Z",
+      "daily": [
+        {
+          "day": 20818,
+          "bid": 0.03,
+          "ask": 0.04
+        }
+      ],
+      "last_seen": 1798707047.765206,
+      "last_bid": 0.03,
+      "last_ask": 0.04
+    },
+    "tec-nba-eastconf-2027-05-19-w-phi": {
+      "first_seen": 1798707047.765206,
+      "first_bid": 0.14,
+      "first_ask": 0.15,
+      "category": "sports",
+      "contract": "NBA Eastern Conference Champion \u2014 phi \u2014 Philadelphia 76ers",
+      "end_date": "2027-06-13T03:00:00Z",
+      "daily": [
+        {
+          "day": 20818,
+          "bid": 0.14,
+          "ask": 0.15
+        }
+      ],
+      "last_seen": 1798707047.765206,
+      "last_bid": 0.14,
+      "last_ask": 0.15
     }
   },
   "v31_archive": {
@@ -21056,117 +21341,79 @@
       "observation_method": "initial_window",
       "delay_days": 0.958,
       "listed_end_buffer_days": 3.042
+    },
+    "aec-nba-min-uta-2026-01-20": {
+      "category": "sports",
+      "event": "q:minnesota vs. utah:2026-01-22",
+      "p": 0.821,
+      "ask": 0.853,
+      "bid": 0.789,
+      "y": 0,
+      "t": 1768780800,
+      "end": 1769047200.0,
+      "source": "us_settlement_and_early_book_history",
+      "observation_method": "initial_window",
+      "delay_days": 0.917,
+      "listed_end_buffer_days": 3.083
+    },
+    "aec-nba-lal-den-2026-01-20": {
+      "category": "sports",
+      "event": "q:los angeles l vs. denver:2026-01-22",
+      "p": 0.5365,
+      "ask": 0.553,
+      "bid": 0.52,
+      "y": 1,
+      "t": 1768780800,
+      "end": 1769050800.0,
+      "source": "us_settlement_and_early_book_history",
+      "observation_method": "initial_window",
+      "delay_days": 0.875,
+      "listed_end_buffer_days": 3.125
+    },
+    "aec-nhl-nj-edm-2026-01-20": {
+      "category": "sports",
+      "event": "q:nj devils vs. edm oilers:2026-01-22",
+      "p": 0.4055,
+      "ask": 0.416,
+      "bid": 0.395,
+      "y": 1,
+      "t": 1768780800,
+      "end": 1769050800.0,
+      "source": "us_settlement_and_early_book_history",
+      "observation_method": "initial_window",
+      "delay_days": 0.875,
+      "listed_end_buffer_days": 3.125
+    },
+    "aec-nba-tor-gs-2026-01-20": {
+      "category": "sports",
+      "event": "q:toronto vs. golden state:2026-01-22",
+      "p": 0.3355,
+      "ask": 0.359,
+      "bid": 0.312,
+      "y": 1,
+      "t": 1768780800,
+      "end": 1769050800.0,
+      "source": "us_settlement_and_early_book_history",
+      "observation_method": "initial_window",
+      "delay_days": 0.875,
+      "listed_end_buffer_days": 3.125
+    },
+    "aec-nhl-nyr-la-2026-01-20": {
+      "category": "sports",
+      "event": "q:nyr rangers vs. la kings:2026-01-22",
+      "p": 0.3615,
+      "ask": 0.372,
+      "bid": 0.351,
+      "y": 0,
+      "t": 1768780800,
+      "end": 1769050800.0,
+      "source": "us_settlement_and_early_book_history",
+      "observation_method": "initial_window",
+      "delay_days": 0.875,
+      "listed_end_buffer_days": 3.125
     }
   },
   "v31_queue": [
-    {
-      "slug": "aec-cbb-nwst-houbap-2026-01-19",
-      "category": "sports",
-      "event": "q:northwestern state vs. houston christian:2026-01-21",
-      "startDate": "2026-01-18T01:00:33Z",
-      "endDate": "2026-01-21T01:00:00Z",
-      "question": "Northwestern State vs. Houston Christian",
-      "attempts": 0
-    },
-    {
-      "slug": "aec-cbb-txs-jackst-2026-01-19",
-      "category": "sports",
-      "event": "q:texas southern vs. jackson state:2026-01-21",
-      "startDate": "2026-01-18T01:00:35Z",
-      "endDate": "2026-01-21T01:00:00Z",
-      "question": "Texas Southern vs. Jackson State",
-      "attempts": 0
-    },
-    {
-      "slug": "aec-cbb-flam-msvlst-2026-01-19",
-      "category": "sports",
-      "event": "q:florida a&m vs. mississippi valley state:2026-01-21",
-      "startDate": "2026-01-18T01:00:37Z",
-      "endDate": "2026-01-21T01:00:00Z",
-      "question": "Florida A&M vs. Mississippi Valley State",
-      "attempts": 0
-    },
-    {
-      "slug": "aec-cbb-mont-narz-2026-01-19",
-      "category": "sports",
-      "event": "q:montana vs. northern arizona:2026-01-21",
-      "startDate": "2026-01-18T01:00:39Z",
-      "endDate": "2026-01-21T01:00:00Z",
-      "question": "Montana vs. Northern Arizona",
-      "attempts": 0
-    },
-    {
-      "slug": "aec-cbb-monst-ncol-2026-01-19",
-      "category": "sports",
-      "event": "q:montana state vs. northern colorado:2026-01-21",
-      "startDate": "2026-01-18T01:00:41Z",
-      "endDate": "2026-01-21T01:00:00Z",
-      "question": "Montana State vs. Northern Colorado",
-      "attempts": 0
-    },
-    {
-      "slug": "aec-cbb-lamar-no-2026-01-19",
-      "category": "sports",
-      "event": "q:lamar vs. new orleans:2026-01-21",
-      "startDate": "2026-01-18T01:00:43Z",
-      "endDate": "2026-01-21T01:00:00Z",
-      "question": "Lamar vs. New Orleans",
-      "attempts": 0
-    },
-    {
-      "slug": "aec-nba-min-uta-2026-01-20",
-      "category": "sports",
-      "event": "q:minnesota vs. utah:2026-01-22",
-      "startDate": "2026-01-18T02:00:03Z",
-      "endDate": "2026-01-22T02:00:00Z",
-      "question": "Minnesota vs. Utah",
-      "attempts": 0
-    },
-    {
-      "slug": "aec-cbb-ncat-hamp-2026-01-19",
-      "category": "sports",
-      "event": "q:north carolina a&t vs. hampton:2026-01-21",
-      "startDate": "2026-01-18T02:00:11Z",
-      "endDate": "2026-01-21T02:00:00Z",
-      "question": "North Carolina A&T vs. Hampton",
-      "attempts": 0
-    },
-    {
-      "slug": "aec-nba-lal-den-2026-01-20",
-      "category": "sports",
-      "event": "q:los angeles l vs. denver:2026-01-22",
-      "startDate": "2026-01-18T03:00:01Z",
-      "endDate": "2026-01-22T03:00:00Z",
-      "question": "Los Angeles L vs. Denver",
-      "attempts": 0
-    },
-    {
-      "slug": "aec-nhl-nj-edm-2026-01-20",
-      "category": "sports",
-      "event": "q:nj devils vs. edm oilers:2026-01-22",
-      "startDate": "2026-01-18T03:00:02Z",
-      "endDate": "2026-01-22T03:00:00Z",
-      "question": "NJ Devils vs. EDM Oilers",
-      "attempts": 0
-    },
-    {
-      "slug": "aec-nba-tor-gs-2026-01-20",
-      "category": "sports",
-      "event": "q:toronto vs. golden state:2026-01-22",
-      "startDate": "2026-01-18T03:00:02Z",
-      "endDate": "2026-01-22T03:00:00Z",
-      "question": "Toronto vs. Golden State",
-      "attempts": 0
-    },
-    {
-      "slug": "aec-nhl-nyr-la-2026-01-20",
-      "category": "sports",
-      "event": "q:nyr rangers vs. la kings:2026-01-22",
-      "startDate": "2026-01-18T03:00:03Z",
-      "endDate": "2026-01-22T03:00:00Z",
-      "question": "NYR Rangers vs. LA Kings",
-      "attempts": 0
-    },
     {
       "slug": "aec-nba-mia-sac-2026-01-20",
       "category": "sports",
@@ -24878,7 +25125,14 @@
     "aec-cbb-loymd-lehi-2026-01-19": "no_safe_early_quote:short_market_duration",
     "aec-cbb-sfaus-nichls-2026-01-19": "no_safe_early_quote:short_market_duration",
     "aec-cbb-selou-utrgv-2026-01-19": "no_safe_early_quote:short_market_duration",
-    "aec-cbb-pvam-alcst-2026-01-19": "no_safe_early_quote:short_market_duration"
+    "aec-cbb-pvam-alcst-2026-01-19": "no_safe_early_quote:short_market_duration",
+    "aec-cbb-nwst-houbap-2026-01-19": "no_safe_early_quote:short_market_duration",
+    "aec-cbb-txs-jackst-2026-01-19": "no_safe_early_quote:short_market_duration",
+    "aec-cbb-flam-msvlst-2026-01-19": "no_safe_early_quote:short_market_duration",
+    "aec-cbb-mont-narz-2026-01-19": "no_safe_early_quote:short_market_duration",
+    "aec-cbb-monst-ncol-2026-01-19": "no_safe_early_quote:short_market_duration",
+    "aec-cbb-lamar-no-2026-01-19": "no_safe_early_quote:short_market_duration",
+    "aec-cbb-ncat-hamp-2026-01-19": "no_safe_early_quote:short_market_duration"
   },
   "v31_offset": 800,
   "v31_last_list": 1798681977.470353,
