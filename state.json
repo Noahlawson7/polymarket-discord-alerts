@@ -1,10 +1,10 @@
 {
   "observations": {
     "ipcc-openai-2027-06-30": {
-      "anchor": 0.62,
-      "last_seen": 1798772239.9568064,
-      "last_ask": 0.62,
-      "last_bid": 0.61,
+      "anchor": 0.68,
+      "last_seen": 1798800647.540274,
+      "last_ask": 0.68,
+      "last_bid": 0.67,
       "stat_edge_active": false
     },
     "ipcc-openai-2026-12-31": {
@@ -12,62 +12,6 @@
       "last_seen": 1798211733.1315308,
       "last_ask": 0.02,
       "last_bid": 0.01,
-      "stat_edge_active": false
-    },
-    "tec-nfl-nfcnorth-2027-01-10-w-min": {
-      "anchor": 0.15,
-      "last_seen": 1798184676.3935406,
-      "last_ask": 0.15,
-      "last_bid": 0.14,
-      "stat_edge_active": false
-    },
-    "tec-nfl-nfcnorth-2027-01-10-w-det": {
-      "anchor": 0.41,
-      "last_seen": 1798184676.5365775,
-      "last_ask": 0.41,
-      "last_bid": 0.4,
-      "stat_edge_active": false
-    },
-    "tec-nfl-nfcnorth-2027-01-10-w-chi": {
-      "anchor": 0.44,
-      "last_seen": 1798184676.6687143,
-      "last_ask": 0.45,
-      "last_bid": 0.44,
-      "stat_edge_active": false
-    },
-    "tec-nfl-nfceast-2027-01-10-w-was": {
-      "anchor": 0.06,
-      "last_seen": 1798184676.822942,
-      "last_ask": 0.06,
-      "last_bid": 0.05,
-      "stat_edge_active": false
-    },
-    "tec-nfl-nfceast-2027-01-10-w-nyg": {
-      "anchor": 0.95,
-      "last_seen": 1798184676.9729667,
-      "last_ask": 0.95,
-      "last_bid": 0.94,
-      "stat_edge_active": false
-    },
-    "tec-nfl-nfcchamp-2027-01-31-w-sf": {
-      "anchor": 0.48,
-      "last_seen": 1798184677.3137665,
-      "last_ask": 0.48,
-      "last_bid": 0.47,
-      "stat_edge_active": false
-    },
-    "tec-nfl-nfcchamp-2027-01-31-w-sea": {
-      "anchor": 0.1,
-      "last_seen": 1798184677.464989,
-      "last_ask": 0.1,
-      "last_bid": 0.09,
-      "stat_edge_active": false
-    },
-    "tec-nfl-nfcchamp-2027-01-31-w-nyg": {
-      "anchor": 0.03,
-      "last_seen": 1798184677.6373665,
-      "last_ask": 0.03,
-      "last_bid": 0.02,
       "stat_edge_active": false
     },
     "tec-nfl-nfcchamp-2027-01-31-w-min": {
@@ -650,6 +594,55 @@
       "last_ask": 0.04,
       "last_bid": 0.03,
       "stat_edge_active": false
+    },
+    "ewc-pres-fra-2027-04-11-marlep": {
+      "anchor": 0.51,
+      "last_seen": 1798800647.5948005,
+      "last_ask": 0.51,
+      "last_bid": 0.5,
+      "stat_edge_active": false
+    },
+    "ewc-pres-fra-2027-04-11-jorbar": {
+      "anchor": 0.02,
+      "last_seen": 1798800647.6941347,
+      "last_ask": 0.02,
+      "last_bid": 0.01,
+      "stat_edge_active": false
+    },
+    "ewc-pres-fra-2027-04-11-jeamel": {
+      "anchor": 0.08,
+      "last_seen": 1798800647.791592,
+      "last_ask": 0.08,
+      "last_bid": 0.07,
+      "stat_edge_active": false
+    },
+    "ewc-pres-fra-2027-04-11-frahol": {
+      "anchor": 0.06,
+      "last_seen": 1798800647.989066,
+      "last_ask": 0.06,
+      "last_bid": 0.05,
+      "stat_edge_active": false
+    },
+    "ewc-pres-fra-2027-04-11-edophi": {
+      "anchor": 0.02,
+      "last_seen": 1798800648.0612552,
+      "last_ask": 0.02,
+      "last_bid": 0.01,
+      "stat_edge_active": false
+    },
+    "ewc-pres-fra-2027-04-11-davlis": {
+      "anchor": 0.29,
+      "last_seen": 1798800648.2604234,
+      "last_ask": 0.29,
+      "last_bid": 0.28,
+      "stat_edge_active": false
+    },
+    "ewc-pres-fra-2027-04-11-rapglu": {
+      "anchor": 0.03,
+      "last_seen": 1798800648.5212731,
+      "last_ask": 0.03,
+      "last_bid": 0.02,
+      "stat_edge_active": false
     }
   },
   "seen_slugs": [
@@ -798,6 +791,17 @@
     "ccrc-sptfy-1-artst-glbl-yr-2026-sabcar",
     "ccrc-sptfy-1-artst-glbl-yr-2026-tayswi",
     "ccrc-sptfy-1-artst-glbl-yr-2026-thewee",
+    "ewc-pres-fra-2027-04-11-bruret",
+    "ewc-pres-fra-2027-04-11-davlis",
+    "ewc-pres-fra-2027-04-11-domvil",
+    "ewc-pres-fra-2027-04-11-edophi",
+    "ewc-pres-fra-2027-04-11-frahol",
+    "ewc-pres-fra-2027-04-11-gabatt",
+    "ewc-pres-fra-2027-04-11-jeamel",
+    "ewc-pres-fra-2027-04-11-jorbar",
+    "ewc-pres-fra-2027-04-11-marlep",
+    "ewc-pres-fra-2027-04-11-rapglu",
+    "ewc-pres-fra-2027-04-11-sarkna",
     "ipcc-2026ipos-anduril",
     "ipcc-2026ipos-anthropic",
     "ipcc-2026ipos-applied-intuition",
@@ -825,6 +829,12 @@
     "ipcc-openai-2026-11-30",
     "ipcc-openai-2026-12-31",
     "ipcc-openai-2027-06-30",
+    "tec-cfb-champ-2027-01-25-w-byu",
+    "tec-cfb-champ-2027-01-25-w-iowa",
+    "tec-cfb-champ-2027-01-25-w-nd",
+    "tec-cfb-champ-2027-01-25-w-tex",
+    "tec-cfb-champ-2027-01-25-w-uga",
+    "tec-cfb-champ-2027-01-25-w-utah",
     "tec-mls-winner-2026-11-07-chi",
     "tec-mls-winner-2026-11-07-clb",
     "tec-mls-winner-2026-11-07-clt",
@@ -888,6 +898,41 @@
     "tec-nba-eastconf-2027-05-19-w-phi",
     "tec-nba-eastconf-2027-05-19-w-tor",
     "tec-nba-eastconf-2027-05-19-w-was",
+    "tec-nba-mvp-2027-05-17-w-alpsen",
+    "tec-nba-mvp-2027-05-17-w-antdav",
+    "tec-nba-mvp-2027-05-17-w-antedw",
+    "tec-nba-mvp-2027-05-17-w-ausrea",
+    "tec-nba-mvp-2027-05-17-w-bamade",
+    "tec-nba-mvp-2027-05-17-w-cadcun",
+    "tec-nba-mvp-2027-05-17-w-coofla",
+    "tec-nba-mvp-2027-05-17-w-denavd",
+    "tec-nba-mvp-2027-05-17-w-devboo",
+    "tec-nba-mvp-2027-05-17-w-donmit",
+    "tec-nba-mvp-2027-05-17-w-evamob",
+    "tec-nba-mvp-2027-05-17-w-giaant",
+    "tec-nba-mvp-2027-05-17-w-jalbru",
+    "tec-nba-mvp-2027-05-17-w-jaljoh",
+    "tec-nba-mvp-2027-05-17-w-jammur",
+    "tec-nba-mvp-2027-05-17-w-jaybro",
+    "tec-nba-mvp-2027-05-17-w-jaytat",
+    "tec-nba-mvp-2027-05-17-w-joeemb",
+    "tec-nba-mvp-2027-05-17-w-kartow",
+    "tec-nba-mvp-2027-05-17-w-kawleo",
+    "tec-nba-mvp-2027-05-17-w-kevdur",
+    "tec-nba-mvp-2027-05-17-w-lambal",
+    "tec-nba-mvp-2027-05-17-w-lebjam",
+    "tec-nba-mvp-2027-05-17-w-lukdon",
+    "tec-nba-mvp-2027-05-17-w-nikjok",
+    "tec-nba-mvp-2027-05-17-w-paoban",
+    "tec-nba-mvp-2027-05-17-w-scobar",
+    "tec-nba-mvp-2027-05-17-w-shagil",
+    "tec-nba-mvp-2027-05-17-w-stecur",
+    "tec-nba-mvp-2027-05-17-w-tyrhal",
+    "tec-nba-mvp-2027-05-17-w-tyrmax",
+    "tec-nba-mvp-2027-05-17-w-vicwem",
+    "tec-nba-mvp-2027-05-17-w-ziowil",
+    "tec-nba-westconf-2027-05-29-w-dal",
+    "tec-nba-westconf-2027-05-29-w-den",
     "tec-nba-westconf-2027-05-29-w-gsw",
     "tec-nba-westconf-2027-05-29-w-hou",
     "tec-nba-westconf-2027-05-29-w-lac",
@@ -1236,10 +1281,118 @@
     "tec-nfl-oroy-2027-02-11-w-omacoo",
     "tec-nfl-oroy-2027-02-11-w-tysim",
     "tec-nfl-oroy-2027-02-11-w-zacbra",
+    "tec-nhl-champ-2027-06-18-w-ana",
+    "tec-nhl-champ-2027-06-18-w-bos",
+    "tec-nhl-champ-2027-06-18-w-buf",
+    "tec-nhl-champ-2027-06-18-w-car",
+    "tec-nhl-champ-2027-06-18-w-cbj",
+    "tec-nhl-champ-2027-06-18-w-cgy",
+    "tec-nhl-champ-2027-06-18-w-chi",
+    "tec-nhl-champ-2027-06-18-w-col",
+    "tec-nhl-champ-2027-06-18-w-dal",
+    "tec-nhl-champ-2027-06-18-w-det",
+    "tec-nhl-champ-2027-06-18-w-edm",
+    "tec-nhl-champ-2027-06-18-w-fla",
+    "tec-nhl-champ-2027-06-18-w-la",
+    "tec-nhl-champ-2027-06-18-w-min",
+    "tec-nhl-champ-2027-06-18-w-mon",
+    "tec-nhl-champ-2027-06-18-w-nas",
+    "tec-nhl-champ-2027-06-18-w-nj",
+    "tec-nhl-champ-2027-06-18-w-nyi",
+    "tec-nhl-champ-2027-06-18-w-nyr",
+    "tec-nhl-champ-2027-06-18-w-ott",
+    "tec-nhl-champ-2027-06-18-w-phi",
+    "tec-nhl-champ-2027-06-18-w-pit",
+    "tec-nhl-champ-2027-06-18-w-sea",
+    "tec-nhl-champ-2027-06-18-w-sj",
+    "tec-nhl-champ-2027-06-18-w-stl",
+    "tec-nhl-champ-2027-06-18-w-tb",
+    "tec-nhl-champ-2027-06-18-w-tor",
+    "tec-nhl-champ-2027-06-18-w-uta",
+    "tec-nhl-champ-2027-06-18-w-van",
+    "tec-nhl-champ-2027-06-18-w-veg",
+    "tec-nhl-champ-2027-06-18-w-was",
+    "tec-nhl-champ-2027-06-18-w-wpg",
+    "tec-nhl-eastconf-2027-05-19-w-bos",
+    "tec-nhl-eastconf-2027-05-19-w-buf",
+    "tec-nhl-eastconf-2027-05-19-w-car",
+    "tec-nhl-eastconf-2027-05-19-w-cbj",
+    "tec-nhl-eastconf-2027-05-19-w-det",
+    "tec-nhl-eastconf-2027-05-19-w-fla",
+    "tec-nhl-eastconf-2027-05-19-w-mon",
+    "tec-nhl-eastconf-2027-05-19-w-nj",
+    "tec-nhl-eastconf-2027-05-19-w-nyi",
+    "tec-nhl-eastconf-2027-05-19-w-nyr",
+    "tec-nhl-eastconf-2027-05-19-w-ott",
+    "tec-nhl-eastconf-2027-05-19-w-phi",
+    "tec-nhl-eastconf-2027-05-19-w-pit",
+    "tec-nhl-eastconf-2027-05-19-w-tb",
+    "tec-nhl-eastconf-2027-05-19-w-tor",
+    "tec-nhl-eastconf-2027-05-19-w-was",
+    "tec-nhl-hart-2027-06-09-w-ausmat",
+    "tec-nhl-hart-2027-06-09-w-calmak",
+    "tec-nhl-hart-2027-06-09-w-conmcd",
+    "tec-nhl-hart-2027-06-09-w-davpas",
+    "tec-nhl-hart-2027-06-09-w-jachug",
+    "tec-nhl-hart-2027-06-09-w-kirikap",
+    "tec-nhl-hart-2027-06-09-w-leodra",
+    "tec-nhl-hart-2027-06-09-w-maccel",
+    "tec-nhl-hart-2027-06-09-w-natmac",
+    "tec-nhl-hart-2027-06-09-w-nikkuc",
+    "tec-nhl-westconf-2027-05-19-w-ana",
+    "tec-nhl-westconf-2027-05-19-w-cgy",
+    "tec-nhl-westconf-2027-05-19-w-chi",
+    "tec-nhl-westconf-2027-05-19-w-col",
+    "tec-nhl-westconf-2027-05-19-w-dal",
+    "tec-nhl-westconf-2027-05-19-w-edm",
+    "tec-nhl-westconf-2027-05-19-w-la",
+    "tec-nhl-westconf-2027-05-19-w-min",
+    "tec-nhl-westconf-2027-05-19-w-nas",
+    "tec-nhl-westconf-2027-05-19-w-sea",
+    "tec-nhl-westconf-2027-05-19-w-sj",
+    "tec-nhl-westconf-2027-05-19-w-stl",
+    "tec-nhl-westconf-2027-05-19-w-uta",
+    "tec-nhl-westconf-2027-05-19-w-van",
+    "tec-nhl-westconf-2027-05-19-w-veg",
+    "tec-nhl-westconf-2027-05-19-w-wpg",
+    "tec-sea-title-2027-05-30-w-nap",
+    "tec-sea-title-2027-05-30-w-par",
+    "tec-sea-title-2027-05-30-w-rom",
+    "tec-sea-title-2027-05-30-w-sas",
+    "tec-sea-title-2027-05-30-w-tor",
+    "tec-sea-title-2027-05-30-w-udi",
+    "tec-sea-title-2027-05-30-w-ven",
+    "tec-ucl-final-2026-06-05-w-ars",
+    "tec-ucl-final-2026-06-05-w-ast",
+    "tec-ucl-final-2026-06-05-w-atm",
+    "tec-ucl-final-2026-06-05-w-bay",
+    "tec-ucl-final-2026-06-05-w-bru",
+    "tec-ucl-final-2026-06-05-w-bvb",
+    "tec-ucl-final-2026-06-05-w-fcb",
+    "tec-ucl-final-2026-06-05-w-fey",
+    "tec-ucl-final-2026-06-05-w-gal",
+    "tec-ucl-final-2026-06-05-w-int",
+    "tec-ucl-final-2026-06-05-w-lil",
+    "tec-ucl-final-2026-06-05-w-liv",
+    "tec-ucl-final-2026-06-05-w-mnc",
+    "tec-ucl-final-2026-06-05-w-mnu",
+    "tec-ucl-final-2026-06-05-w-nap",
+    "tec-ucl-final-2026-06-05-w-por",
+    "tec-ucl-final-2026-06-05-w-psg",
+    "tec-ucl-final-2026-06-05-w-psv",
+    "tec-ucl-final-2026-06-05-w-rbl",
+    "tec-ucl-final-2026-06-05-w-rcl",
+    "tec-ucl-final-2026-06-05-w-rma",
+    "tec-ucl-final-2026-06-05-w-rom",
+    "tec-ucl-final-2026-06-05-w-shd",
+    "tec-ucl-final-2026-06-05-w-slp",
+    "tec-ucl-final-2026-06-05-w-spo",
+    "tec-ucl-final-2026-06-05-w-stu",
+    "tec-ucl-final-2026-06-05-w-vil",
     "usgcc-aliens-12-31-2026"
   ],
   "initialized": true,
-  "last_digest": 1798772242.2154963,
+  "last_digest": 1798800649.7531958,
   "training_samples": {
     "tec-mls-winner-2026-11-07-rsl": {
       "category": "sports",
@@ -3202,9 +3355,72 @@
       "result": null,
       "last_check": 0,
       "settled_at": 0
+    },
+    "ewc-pres-fra-2027-04-11-marlep": {
+      "category": "politics",
+      "p": 0.505,
+      "first_seen": 1798800647.5947886,
+      "end_ts": 1808708400.0,
+      "result": null,
+      "last_check": 0,
+      "settled_at": 0
+    },
+    "ewc-pres-fra-2027-04-11-jorbar": {
+      "category": "politics",
+      "p": 0.015,
+      "first_seen": 1798800647.6941257,
+      "end_ts": 1808708400.0,
+      "result": null,
+      "last_check": 0,
+      "settled_at": 0
+    },
+    "ewc-pres-fra-2027-04-11-jeamel": {
+      "category": "politics",
+      "p": 0.075,
+      "first_seen": 1798800647.7915835,
+      "end_ts": 1808708400.0,
+      "result": null,
+      "last_check": 0,
+      "settled_at": 0
+    },
+    "ewc-pres-fra-2027-04-11-frahol": {
+      "category": "politics",
+      "p": 0.055,
+      "first_seen": 1798800647.989057,
+      "end_ts": 1808708400.0,
+      "result": null,
+      "last_check": 0,
+      "settled_at": 0
+    },
+    "ewc-pres-fra-2027-04-11-edophi": {
+      "category": "politics",
+      "p": 0.015,
+      "first_seen": 1798800648.0612473,
+      "end_ts": 1808708400.0,
+      "result": null,
+      "last_check": 0,
+      "settled_at": 0
+    },
+    "ewc-pres-fra-2027-04-11-davlis": {
+      "category": "politics",
+      "p": 0.285,
+      "first_seen": 1798800648.260415,
+      "end_ts": 1808708400.0,
+      "result": null,
+      "last_check": 0,
+      "settled_at": 0
+    },
+    "ewc-pres-fra-2027-04-11-rapglu": {
+      "category": "politics",
+      "p": 0.025,
+      "first_seen": 1798800648.5212648,
+      "end_ts": 1808708400.0,
+      "result": null,
+      "last_check": 0,
+      "settled_at": 0
     }
   },
-  "upgrade_cursor": 142,
+  "upgrade_cursor": 143,
   "upgrade_price_history": {
     "ipcc-2026ipos-stripe": [
       {
@@ -3486,6 +3702,11 @@
         "t": 1798772238.8404603,
         "ask": 0.62,
         "bid": 0.61
+      },
+      {
+        "t": 1798800647.4891362,
+        "ask": 0.68,
+        "bid": 0.67
       }
     ],
     "ipcc-openai-2026-12-31": [
@@ -5012,6 +5233,55 @@
         "ask": 0.04,
         "bid": 0.03
       }
+    ],
+    "ewc-pres-fra-2027-04-11-marlep": [
+      {
+        "t": 1798800647.4891362,
+        "ask": 0.51,
+        "bid": 0.5
+      }
+    ],
+    "ewc-pres-fra-2027-04-11-jorbar": [
+      {
+        "t": 1798800647.4891362,
+        "ask": 0.02,
+        "bid": 0.01
+      }
+    ],
+    "ewc-pres-fra-2027-04-11-jeamel": [
+      {
+        "t": 1798800647.4891362,
+        "ask": 0.08,
+        "bid": 0.07
+      }
+    ],
+    "ewc-pres-fra-2027-04-11-frahol": [
+      {
+        "t": 1798800647.4891362,
+        "ask": 0.06,
+        "bid": 0.05
+      }
+    ],
+    "ewc-pres-fra-2027-04-11-edophi": [
+      {
+        "t": 1798800647.4891362,
+        "ask": 0.02,
+        "bid": 0.01
+      }
+    ],
+    "ewc-pres-fra-2027-04-11-davlis": [
+      {
+        "t": 1798800647.4891362,
+        "ask": 0.29,
+        "bid": 0.28
+      }
+    ],
+    "ewc-pres-fra-2027-04-11-rapglu": [
+      {
+        "t": 1798800647.4891362,
+        "ask": 0.03,
+        "bid": 0.02
+      }
     ]
   },
   "v3_research_records": {
@@ -6489,9 +6759,9 @@
           "ask": 0.62
         }
       ],
-      "last_seen": 1798772238.8404603,
-      "last_bid": 0.61,
-      "last_ask": 0.62
+      "last_seen": 1798800647.4891362,
+      "last_bid": 0.67,
+      "last_ask": 0.68
     },
     "ipcc-openai-2026-12-31": {
       "first_seen": 1795112058.7720532,
@@ -11400,6 +11670,132 @@
       "last_seen": 1798755668.9434814,
       "last_bid": 0.03,
       "last_ask": 0.04
+    },
+    "ewc-pres-fra-2027-04-11-marlep": {
+      "first_seen": 1798800647.4891362,
+      "first_bid": 0.5,
+      "first_ask": 0.51,
+      "category": "politics",
+      "contract": "2027 French Presidential Election Winner \u2014 Marine Le Pen",
+      "end_date": "2027-04-26T03:00:00Z",
+      "daily": [
+        {
+          "day": 20819,
+          "bid": 0.5,
+          "ask": 0.51
+        }
+      ],
+      "last_seen": 1798800647.4891362,
+      "last_bid": 0.5,
+      "last_ask": 0.51
+    },
+    "ewc-pres-fra-2027-04-11-jorbar": {
+      "first_seen": 1798800647.4891362,
+      "first_bid": 0.01,
+      "first_ask": 0.02,
+      "category": "politics",
+      "contract": "2027 French Presidential Election Winner \u2014 Jordan Bardella",
+      "end_date": "2027-04-26T03:00:00Z",
+      "daily": [
+        {
+          "day": 20819,
+          "bid": 0.01,
+          "ask": 0.02
+        }
+      ],
+      "last_seen": 1798800647.4891362,
+      "last_bid": 0.01,
+      "last_ask": 0.02
+    },
+    "ewc-pres-fra-2027-04-11-jeamel": {
+      "first_seen": 1798800647.4891362,
+      "first_bid": 0.07,
+      "first_ask": 0.08,
+      "category": "politics",
+      "contract": "2027 French Presidential Election Winner \u2014 Jean-Luc Melenchon",
+      "end_date": "2027-04-26T03:00:00Z",
+      "daily": [
+        {
+          "day": 20819,
+          "bid": 0.07,
+          "ask": 0.08
+        }
+      ],
+      "last_seen": 1798800647.4891362,
+      "last_bid": 0.07,
+      "last_ask": 0.08
+    },
+    "ewc-pres-fra-2027-04-11-frahol": {
+      "first_seen": 1798800647.4891362,
+      "first_bid": 0.05,
+      "first_ask": 0.06,
+      "category": "politics",
+      "contract": "2027 French Presidential Election Winner \u2014 Francois Hollande",
+      "end_date": "2027-04-26T03:00:00Z",
+      "daily": [
+        {
+          "day": 20819,
+          "bid": 0.05,
+          "ask": 0.06
+        }
+      ],
+      "last_seen": 1798800647.4891362,
+      "last_bid": 0.05,
+      "last_ask": 0.06
+    },
+    "ewc-pres-fra-2027-04-11-edophi": {
+      "first_seen": 1798800647.4891362,
+      "first_bid": 0.01,
+      "first_ask": 0.02,
+      "category": "politics",
+      "contract": "2027 French Presidential Election Winner \u2014 Edouard Philippe",
+      "end_date": "2027-04-26T03:00:00Z",
+      "daily": [
+        {
+          "day": 20819,
+          "bid": 0.01,
+          "ask": 0.02
+        }
+      ],
+      "last_seen": 1798800647.4891362,
+      "last_bid": 0.01,
+      "last_ask": 0.02
+    },
+    "ewc-pres-fra-2027-04-11-davlis": {
+      "first_seen": 1798800647.4891362,
+      "first_bid": 0.28,
+      "first_ask": 0.29,
+      "category": "politics",
+      "contract": "2027 French Presidential Election Winner \u2014 David Lisnard",
+      "end_date": "2027-04-26T03:00:00Z",
+      "daily": [
+        {
+          "day": 20819,
+          "bid": 0.28,
+          "ask": 0.29
+        }
+      ],
+      "last_seen": 1798800647.4891362,
+      "last_bid": 0.28,
+      "last_ask": 0.29
+    },
+    "ewc-pres-fra-2027-04-11-rapglu": {
+      "first_seen": 1798800647.4891362,
+      "first_bid": 0.02,
+      "first_ask": 0.03,
+      "category": "politics",
+      "contract": "2027 French Presidential Election Winner \u2014 Raphael Glucksmann",
+      "end_date": "2027-04-26T03:00:00Z",
+      "daily": [
+        {
+          "day": 20819,
+          "bid": 0.02,
+          "ask": 0.03
+        }
+      ],
+      "last_seen": 1798800647.4891362,
+      "last_bid": 0.02,
+      "last_ask": 0.03
     }
   },
   "v31_archive": {
@@ -22020,117 +22416,79 @@
       "observation_method": "initial_window",
       "delay_days": 0.083,
       "listed_end_buffer_days": 8.917
+    },
+    "aec-nhl-ott-wpg-2025-12-15": {
+      "category": "sports",
+      "event": "q:ott senators vs. wpg jets:2025-12-17",
+      "p": 0.448,
+      "ask": 0.458,
+      "bid": 0.438,
+      "y": 1,
+      "t": 1765670400,
+      "end": 1765931400.0,
+      "source": "us_settlement_and_early_book_history",
+      "observation_method": "initial_window",
+      "delay_days": 1.083,
+      "listed_end_buffer_days": 3.021
+    },
+    "aec-nhl-ana-cbj-2025-12-16": {
+      "category": "sports",
+      "event": "q:ana ducks vs. cbj blue jackets:2025-12-18",
+      "p": 0.5,
+      "ask": 0.5,
+      "bid": 0.5,
+      "y": 0,
+      "t": 1765584000,
+      "end": 1766016000.0,
+      "source": "us_settlement_and_early_book_history",
+      "observation_method": "initial_window",
+      "delay_days": 0.083,
+      "listed_end_buffer_days": 5.0
+    },
+    "aec-nhl-van-nyr-2025-12-16": {
+      "category": "sports",
+      "event": "q:van canucks vs. nyr rangers:2025-12-18",
+      "p": 0.5,
+      "ask": 0.5,
+      "bid": 0.5,
+      "y": 1,
+      "t": 1765584000,
+      "end": 1766016000.0,
+      "source": "us_settlement_and_early_book_history",
+      "observation_method": "initial_window",
+      "delay_days": 0.083,
+      "listed_end_buffer_days": 5.0
+    },
+    "aec-nhl-edm-pit-2025-12-16": {
+      "category": "sports",
+      "event": "q:edm oilers vs. pit penguins:2025-12-18",
+      "p": 0.5,
+      "ask": 0.5,
+      "bid": 0.5,
+      "y": 1,
+      "t": 1765584000,
+      "end": 1766017800.0,
+      "source": "us_settlement_and_early_book_history",
+      "observation_method": "initial_window",
+      "delay_days": 0.083,
+      "listed_end_buffer_days": 5.021
+    },
+    "aec-nhl-was-min-2025-12-16": {
+      "category": "sports",
+      "event": "q:was capitals vs. min wild:2025-12-18",
+      "p": 0.5,
+      "ask": 0.5,
+      "bid": 0.5,
+      "y": 0,
+      "t": 1765584000,
+      "end": 1766019600.0,
+      "source": "us_settlement_and_early_book_history",
+      "observation_method": "initial_window",
+      "delay_days": 0.083,
+      "listed_end_buffer_days": 5.042
     }
   },
   "v31_queue": [
-    {
-      "slug": "aec-ufc-cesalm-cezole-2025-12-13",
-      "category": "sports",
-      "event": "q:cesar almeida vs. cezary oleksiejczuk:2025-12-14",
-      "startDate": "2025-12-12T22:00:00Z",
-      "endDate": "2025-12-14T19:00:00Z",
-      "question": "Cesar Almeida vs. Cezary Oleksiejczuk",
-      "attempts": 0
-    },
-    {
-      "slug": "aec-nhl-ott-wpg-2025-12-15",
-      "category": "sports",
-      "event": "q:ott senators vs. wpg jets:2025-12-17",
-      "startDate": "2025-12-12T22:00:01Z",
-      "endDate": "2025-12-17T00:30:00Z",
-      "question": "OTT Senators vs. WPG Jets",
-      "attempts": 0
-    },
-    {
-      "slug": "aec-ufc-joabri-isatho-2025-12-13",
-      "category": "sports",
-      "event": "q:joanderson brito vs. isaac thomson:2025-12-14",
-      "startDate": "2025-12-12T22:00:00Z",
-      "endDate": "2025-12-14T19:00:00Z",
-      "question": "Joanderson Brito vs. Isaac Thomson",
-      "attempts": 0
-    },
-    {
-      "slug": "aec-ufc-steasp-seasha-2025-12-13",
-      "category": "sports",
-      "event": "q:steven asplund vs. sean sharaf:2025-12-14",
-      "startDate": "2025-12-12T22:00:01Z",
-      "endDate": "2025-12-14T19:00:00Z",
-      "question": "Steven Asplund vs. Sean Sharaf",
-      "attempts": 0
-    },
-    {
-      "slug": "aec-nhl-ana-cbj-2025-12-16",
-      "category": "sports",
-      "event": "q:ana ducks vs. cbj blue jackets:2025-12-18",
-      "startDate": "2025-12-12T22:00:01Z",
-      "endDate": "2025-12-18T00:00:00Z",
-      "question": "ANA Ducks vs. CBJ Blue Jackets",
-      "attempts": 0
-    },
-    {
-      "slug": "aec-nhl-van-nyr-2025-12-16",
-      "category": "sports",
-      "event": "q:van canucks vs. nyr rangers:2025-12-18",
-      "startDate": "2025-12-12T22:00:01Z",
-      "endDate": "2025-12-18T00:00:00Z",
-      "question": "VAN Canucks vs. NYR Rangers",
-      "attempts": 0
-    },
-    {
-      "slug": "aec-ufc-morcha-melcos-2025-12-13",
-      "category": "sports",
-      "event": "q:morgan charri\u00e8re vs. melquizael costa:2025-12-14",
-      "startDate": "2025-12-12T22:00:00Z",
-      "endDate": "2025-12-14T19:00:00Z",
-      "question": "Morgan Charri\u00e8re vs. Melquizael Costa",
-      "attempts": 0
-    },
-    {
-      "slug": "aec-ufc-kingre-langib-2025-12-13",
-      "category": "sports",
-      "event": "q:king green vs. lance gibson jr.:2025-12-14",
-      "startDate": "2025-12-12T22:00:00Z",
-      "endDate": "2025-12-14T19:00:00Z",
-      "question": "King Green vs. Lance Gibson Jr.",
-      "attempts": 0
-    },
-    {
-      "slug": "aec-nhl-edm-pit-2025-12-16",
-      "category": "sports",
-      "event": "q:edm oilers vs. pit penguins:2025-12-18",
-      "startDate": "2025-12-12T22:00:01Z",
-      "endDate": "2025-12-18T00:30:00Z",
-      "question": "EDM Oilers vs. PIT Penguins",
-      "attempts": 0
-    },
-    {
-      "slug": "aec-ufc-jamhor-terble-2025-12-13",
-      "category": "sports",
-      "event": "q:jamey-lyn horth vs. tereza bleda:2025-12-14",
-      "startDate": "2025-12-12T22:00:01Z",
-      "endDate": "2025-12-14T19:00:00Z",
-      "question": "Jamey-Lyn Horth vs. Tereza Bleda",
-      "attempts": 0
-    },
-    {
-      "slug": "aec-ufc-melcro-luasan-2025-12-13",
-      "category": "sports",
-      "event": "q:melissa croden vs. luana santos:2025-12-14",
-      "startDate": "2025-12-12T22:00:01Z",
-      "endDate": "2025-12-14T19:00:00Z",
-      "question": "Melissa Croden vs. Luana Santos",
-      "attempts": 0
-    },
-    {
-      "slug": "aec-nhl-was-min-2025-12-16",
-      "category": "sports",
-      "event": "q:was capitals vs. min wild:2025-12-18",
-      "startDate": "2025-12-12T22:00:01Z",
-      "endDate": "2025-12-18T01:00:00Z",
-      "question": "WAS Capitals vs. MIN Wild",
-      "attempts": 0
-    },
     {
       "slug": "aec-nhl-col-sea-2025-12-16",
       "category": "sports",
@@ -25439,7 +25797,14 @@
     "aec-ufc-kennze-marbuc-2025-12-13": "not_binary_settled",
     "aec-ufc-gigchi-kevval-2025-12-13": "no_safe_early_quote:short_market_duration",
     "aec-ufc-mankap-braroy-2025-12-13": "no_safe_early_quote:short_market_duration",
-    "aec-ufc-neimag-yaramo-2025-12-13": "no_safe_early_quote:short_market_duration"
+    "aec-ufc-neimag-yaramo-2025-12-13": "no_safe_early_quote:short_market_duration",
+    "aec-ufc-cesalm-cezole-2025-12-13": "no_safe_early_quote:short_market_duration",
+    "aec-ufc-joabri-isatho-2025-12-13": "no_safe_early_quote:short_market_duration",
+    "aec-ufc-steasp-seasha-2025-12-13": "no_safe_early_quote:short_market_duration",
+    "aec-ufc-morcha-melcos-2025-12-13": "no_safe_early_quote:short_market_duration",
+    "aec-ufc-kingre-langib-2025-12-13": "no_safe_early_quote:short_market_duration",
+    "aec-ufc-jamhor-terble-2025-12-13": "no_safe_early_quote:short_market_duration",
+    "aec-ufc-melcro-luasan-2025-12-13": "no_safe_early_quote:short_market_duration"
   },
   "v31_offset": 800,
   "v31_last_list": 1798681977.470353,
