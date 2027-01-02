@@ -2,23 +2,9 @@
   "observations": {
     "ipcc-openai-2027-06-30": {
       "anchor": 0.68,
-      "last_seen": 1798848629.0574992,
+      "last_seen": 1798870368.6001086,
       "last_ask": 0.68,
       "last_bid": 0.67,
-      "stat_edge_active": false
-    },
-    "tec-nfl-mvp-2027-02-11-w-josall": {
-      "anchor": 0.07,
-      "last_seen": 1798245271.3622022,
-      "last_ask": 0.07,
-      "last_bid": 0.05,
-      "stat_edge_active": false
-    },
-    "tec-nfl-mvp-2027-02-11-w-joebur": {
-      "anchor": 0.02,
-      "last_seen": 1798245271.5928173,
-      "last_ask": 0.02,
-      "last_bid": 0.01,
       "stat_edge_active": false
     },
     "tec-nfl-mvp-2027-02-11-w-jaxsmi": {
@@ -121,28 +107,28 @@
     },
     "tec-nfl-coty-2027-02-11-w-kylsha": {
       "anchor": 0.71,
-      "last_seen": 1798848629.440055,
-      "last_ask": 0.71,
-      "last_bid": 0.7,
+      "last_seen": 1798870368.8166347,
+      "last_ask": 0.7,
+      "last_bid": 0.69,
       "stat_edge_active": false
     },
     "tec-nfl-coty-2027-02-11-w-klikub": {
       "anchor": 0.02,
-      "last_seen": 1798848629.4788072,
+      "last_seen": 1798870368.8797,
       "last_ask": 0.02,
       "last_bid": 0.01,
       "stat_edge_active": false
     },
     "tec-nfl-coty-2027-02-11-w-johhar": {
       "anchor": 0.05,
-      "last_seen": 1798544290.6859744,
-      "last_ask": 0.02,
-      "last_bid": 0.01,
+      "last_seen": 1798870369.2255168,
+      "last_ask": 0.07,
+      "last_bid": 0.06,
       "stat_edge_active": false
     },
     "tec-nfl-coty-2027-02-11-w-joebra": {
       "anchor": 0.02,
-      "last_seen": 1798544290.9551313,
+      "last_seen": 1798870369.3279026,
       "last_ask": 0.02,
       "last_bid": 0.01,
       "stat_edge_active": false
@@ -548,49 +534,49 @@
     },
     "ewc-pres-fra-2027-04-11-marlep": {
       "anchor": 0.51,
-      "last_seen": 1798848629.2218444,
+      "last_seen": 1798870369.17029,
       "last_ask": 0.51,
       "last_bid": 0.5,
       "stat_edge_active": false
     },
     "ewc-pres-fra-2027-04-11-jorbar": {
       "anchor": 0.02,
-      "last_seen": 1798848629.2555866,
+      "last_seen": 1798870369.2654884,
       "last_ask": 0.02,
       "last_bid": 0.01,
       "stat_edge_active": false
     },
     "ewc-pres-fra-2027-04-11-jeamel": {
       "anchor": 0.08,
-      "last_seen": 1798848629.2966967,
+      "last_seen": 1798870369.3714054,
       "last_ask": 0.08,
       "last_bid": 0.07,
       "stat_edge_active": false
     },
     "ewc-pres-fra-2027-04-11-frahol": {
       "anchor": 0.06,
-      "last_seen": 1798848629.379289,
+      "last_seen": 1798870369.5911224,
       "last_ask": 0.06,
       "last_bid": 0.05,
       "stat_edge_active": false
     },
     "ewc-pres-fra-2027-04-11-edophi": {
       "anchor": 0.02,
-      "last_seen": 1798848629.4226599,
+      "last_seen": 1798870368.660834,
       "last_ask": 0.02,
       "last_bid": 0.01,
       "stat_edge_active": false
     },
     "ewc-pres-fra-2027-04-11-davlis": {
       "anchor": 0.29,
-      "last_seen": 1798848629.0774965,
+      "last_seen": 1798870368.836483,
       "last_ask": 0.29,
       "last_bid": 0.28,
       "stat_edge_active": false
     },
     "ewc-pres-fra-2027-04-11-rapglu": {
       "anchor": 0.03,
-      "last_seen": 1798848629.1877367,
+      "last_seen": 1798870369.1286309,
       "last_ask": 0.03,
       "last_bid": 0.02,
       "stat_edge_active": false
@@ -598,6 +584,13 @@
     "tec-nfl-coty-2027-02-11-w-mikvra": {
       "anchor": 0.02,
       "last_seen": 1798848629.205436,
+      "last_ask": 0.02,
+      "last_bid": 0.01,
+      "stat_edge_active": false
+    },
+    "tec-nfl-coty-2027-02-11-w-davcan": {
+      "anchor": 0.02,
+      "last_seen": 1798870369.742181,
       "last_ask": 0.02,
       "last_bid": 0.01,
       "stat_edge_active": false
@@ -1313,6 +1306,7 @@
     "tec-nhl-westconf-2027-05-19-w-van",
     "tec-nhl-westconf-2027-05-19-w-veg",
     "tec-nhl-westconf-2027-05-19-w-wpg",
+    "tec-sea-title-2027-05-30-w-mil",
     "tec-sea-title-2027-05-30-w-mon",
     "tec-sea-title-2027-05-30-w-nap",
     "tec-sea-title-2027-05-30-w-par",
@@ -1351,7 +1345,7 @@
     "usgcc-aliens-12-31-2026"
   ],
   "initialized": true,
-  "last_digest": 1798828658.725724,
+  "last_digest": 1798870370.5640993,
   "training_samples": {
     "tec-mls-winner-2026-11-07-rsl": {
       "category": "sports",
@@ -3386,9 +3380,18 @@
       "result": null,
       "last_check": 0,
       "settled_at": 0
+    },
+    "tec-nfl-coty-2027-02-11-w-davcan": {
+      "category": "sports",
+      "p": 0.015,
+      "first_seen": 1798870369.7421706,
+      "end_ts": 1803614400.0,
+      "result": null,
+      "last_check": 0,
+      "settled_at": 0
     }
   },
-  "upgrade_cursor": 145,
+  "upgrade_cursor": 146,
   "upgrade_price_history": {
     "ipcc-2026ipos-stripe": [
       {
@@ -3662,11 +3665,6 @@
     ],
     "ipcc-openai-2027-06-30": [
       {
-        "t": 1798772238.8404603,
-        "ask": 0.62,
-        "bid": 0.61
-      },
-      {
         "t": 1798800647.4891362,
         "ask": 0.68,
         "bid": 0.67
@@ -3678,6 +3676,11 @@
       },
       {
         "t": 1798848629.0382082,
+        "ask": 0.68,
+        "bid": 0.67
+      },
+      {
+        "t": 1798870368.5501258,
         "ask": 0.68,
         "bid": 0.67
       }
@@ -4258,11 +4261,21 @@
         "t": 1798848629.0382082,
         "ask": 0.71,
         "bid": 0.7
+      },
+      {
+        "t": 1798870368.5501258,
+        "ask": 0.7,
+        "bid": 0.69
       }
     ],
     "tec-nfl-coty-2027-02-11-w-klikub": [
       {
         "t": 1798848629.0382082,
+        "ask": 0.02,
+        "bid": 0.01
+      },
+      {
+        "t": 1798870368.5501258,
         "ask": 0.02,
         "bid": 0.01
       }
@@ -4276,24 +4289,14 @@
     ],
     "tec-nfl-coty-2027-02-11-w-johhar": [
       {
-        "t": 1798515398.132351,
-        "ask": 0.05,
-        "bid": 0.04
-      },
-      {
-        "t": 1798544290.235633,
-        "ask": 0.02,
-        "bid": 0.01
+        "t": 1798870368.5501258,
+        "ask": 0.07,
+        "bid": 0.06
       }
     ],
     "tec-nfl-coty-2027-02-11-w-joebra": [
       {
-        "t": 1798515398.132351,
-        "ask": 0.02,
-        "bid": 0.01
-      },
-      {
-        "t": 1798544290.235633,
+        "t": 1798870368.5501258,
         "ask": 0.02,
         "bid": 0.01
       }
@@ -5217,6 +5220,11 @@
         "t": 1798848629.0382082,
         "ask": 0.51,
         "bid": 0.5
+      },
+      {
+        "t": 1798870368.5501258,
+        "ask": 0.51,
+        "bid": 0.5
       }
     ],
     "ewc-pres-fra-2027-04-11-jorbar": [
@@ -5232,6 +5240,11 @@
       },
       {
         "t": 1798848629.0382082,
+        "ask": 0.02,
+        "bid": 0.01
+      },
+      {
+        "t": 1798870368.5501258,
         "ask": 0.02,
         "bid": 0.01
       }
@@ -5251,6 +5264,11 @@
         "t": 1798848629.0382082,
         "ask": 0.08,
         "bid": 0.07
+      },
+      {
+        "t": 1798870368.5501258,
+        "ask": 0.08,
+        "bid": 0.07
       }
     ],
     "ewc-pres-fra-2027-04-11-frahol": [
@@ -5266,6 +5284,11 @@
       },
       {
         "t": 1798848629.0382082,
+        "ask": 0.06,
+        "bid": 0.05
+      },
+      {
+        "t": 1798870368.5501258,
         "ask": 0.06,
         "bid": 0.05
       }
@@ -5285,6 +5308,11 @@
         "t": 1798848629.0382082,
         "ask": 0.02,
         "bid": 0.01
+      },
+      {
+        "t": 1798870368.5501258,
+        "ask": 0.02,
+        "bid": 0.01
       }
     ],
     "ewc-pres-fra-2027-04-11-davlis": [
@@ -5300,6 +5328,11 @@
       },
       {
         "t": 1798848629.0382082,
+        "ask": 0.29,
+        "bid": 0.28
+      },
+      {
+        "t": 1798870368.5501258,
         "ask": 0.29,
         "bid": 0.28
       }
@@ -5319,6 +5352,11 @@
         "t": 1798848629.0382082,
         "ask": 0.03,
         "bid": 0.02
+      },
+      {
+        "t": 1798870368.5501258,
+        "ask": 0.03,
+        "bid": 0.02
       }
     ],
     "tec-nfl-coty-2027-02-11-w-mikvra": [
@@ -5329,6 +5367,13 @@
       },
       {
         "t": 1798848629.0382082,
+        "ask": 0.02,
+        "bid": 0.01
+      }
+    ],
+    "tec-nfl-coty-2027-02-11-w-davcan": [
+      {
+        "t": 1798870368.5501258,
         "ask": 0.02,
         "bid": 0.01
       }
@@ -6809,7 +6854,7 @@
           "ask": 0.68
         }
       ],
-      "last_seen": 1798848629.0382082,
+      "last_seen": 1798870368.5501258,
       "last_bid": 0.67,
       "last_ask": 0.68
     },
@@ -9158,9 +9203,9 @@
           "ask": 0.71
         }
       ],
-      "last_seen": 1798848629.0382082,
-      "last_bid": 0.7,
-      "last_ask": 0.71
+      "last_seen": 1798870368.5501258,
+      "last_bid": 0.69,
+      "last_ask": 0.7
     },
     "tec-nfl-coty-2027-02-11-w-klikub": {
       "first_seen": 1795704480.5712943,
@@ -9191,7 +9236,7 @@
           "ask": 0.02
         }
       ],
-      "last_seen": 1798848629.0382082,
+      "last_seen": 1798870368.5501258,
       "last_bid": 0.01,
       "last_ask": 0.02
     },
@@ -9235,11 +9280,16 @@
           "day": 20816,
           "bid": 0.04,
           "ask": 0.05
+        },
+        {
+          "day": 20820,
+          "bid": 0.06,
+          "ask": 0.07
         }
       ],
-      "last_seen": 1798544290.235633,
-      "last_bid": 0.01,
-      "last_ask": 0.02
+      "last_seen": 1798870368.5501258,
+      "last_bid": 0.06,
+      "last_ask": 0.07
     },
     "tec-nfl-coty-2027-02-11-w-joebra": {
       "first_seen": 1795735369.2529879,
@@ -9263,9 +9313,14 @@
           "day": 20816,
           "bid": 0.01,
           "ask": 0.02
+        },
+        {
+          "day": 20820,
+          "bid": 0.01,
+          "ask": 0.02
         }
       ],
-      "last_seen": 1798544290.235633,
+      "last_seen": 1798870368.5501258,
       "last_bid": 0.01,
       "last_ask": 0.02
     },
@@ -11766,7 +11821,7 @@
           "ask": 0.51
         }
       ],
-      "last_seen": 1798848629.0382082,
+      "last_seen": 1798870368.5501258,
       "last_bid": 0.5,
       "last_ask": 0.51
     },
@@ -11789,7 +11844,7 @@
           "ask": 0.02
         }
       ],
-      "last_seen": 1798848629.0382082,
+      "last_seen": 1798870368.5501258,
       "last_bid": 0.01,
       "last_ask": 0.02
     },
@@ -11812,7 +11867,7 @@
           "ask": 0.08
         }
       ],
-      "last_seen": 1798848629.0382082,
+      "last_seen": 1798870368.5501258,
       "last_bid": 0.07,
       "last_ask": 0.08
     },
@@ -11835,7 +11890,7 @@
           "ask": 0.06
         }
       ],
-      "last_seen": 1798848629.0382082,
+      "last_seen": 1798870368.5501258,
       "last_bid": 0.05,
       "last_ask": 0.06
     },
@@ -11858,7 +11913,7 @@
           "ask": 0.02
         }
       ],
-      "last_seen": 1798848629.0382082,
+      "last_seen": 1798870368.5501258,
       "last_bid": 0.01,
       "last_ask": 0.02
     },
@@ -11881,7 +11936,7 @@
           "ask": 0.29
         }
       ],
-      "last_seen": 1798848629.0382082,
+      "last_seen": 1798870368.5501258,
       "last_bid": 0.28,
       "last_ask": 0.29
     },
@@ -11904,7 +11959,7 @@
           "ask": 0.03
         }
       ],
-      "last_seen": 1798848629.0382082,
+      "last_seen": 1798870368.5501258,
       "last_bid": 0.02,
       "last_ask": 0.03
     },
@@ -11928,6 +11983,24 @@
         }
       ],
       "last_seen": 1798848629.0382082,
+      "last_bid": 0.01,
+      "last_ask": 0.02
+    },
+    "tec-nfl-coty-2027-02-11-w-davcan": {
+      "first_seen": 1798870368.5501258,
+      "first_bid": 0.01,
+      "first_ask": 0.02,
+      "category": "sports",
+      "contract": "Pro Football Coach of the Year \u2014 Dave Canales",
+      "end_date": "2027-02-26T04:00:00Z",
+      "daily": [
+        {
+          "day": 20820,
+          "bid": 0.01,
+          "ask": 0.02
+        }
+      ],
+      "last_seen": 1798870368.5501258,
       "last_bid": 0.01,
       "last_ask": 0.02
     }
@@ -22928,117 +23001,177 @@
       "observation_method": "initial_window",
       "delay_days": 0.083,
       "listed_end_buffer_days": 4.042
+    },
+    "aec-cbb-wyom-sdkst-2025-12-15": {
+      "category": "sports",
+      "event": "q:wyoming vs. south dakota state:2025-12-17",
+      "p": 0.5,
+      "ask": 0.5,
+      "bid": 0.5,
+      "y": 1,
+      "t": 1765584000,
+      "end": 1765933200.0,
+      "source": "us_settlement_and_early_book_history",
+      "observation_method": "initial_window",
+      "delay_days": 0.083,
+      "listed_end_buffer_days": 4.042
+    },
+    "aec-cbb-rider-del-2025-12-16": {
+      "category": "sports",
+      "event": "q:rider vs. delaware:2025-12-18",
+      "p": 0.5,
+      "ask": 0.5,
+      "bid": 0.5,
+      "y": 0,
+      "t": 1765584000,
+      "end": 1766016000.0,
+      "source": "us_settlement_and_early_book_history",
+      "observation_method": "initial_window",
+      "delay_days": 0.083,
+      "listed_end_buffer_days": 5.0
+    },
+    "aec-cbb-utrgv-lamar-2025-12-16": {
+      "category": "sports",
+      "event": "q:texas-rio grande valley vs. lamar:2025-12-18",
+      "p": 0.5,
+      "ask": 0.5,
+      "bid": 0.5,
+      "y": 1,
+      "t": 1765584000,
+      "end": 1766016000.0,
+      "source": "us_settlement_and_early_book_history",
+      "observation_method": "initial_window",
+      "delay_days": 0.083,
+      "listed_end_buffer_days": 5.0
+    },
+    "aec-cbb-chist-bowlgr-2025-12-16": {
+      "category": "sports",
+      "event": "q:chicago state vs. bowling green:2025-12-18",
+      "p": 0.5,
+      "ask": 0.5,
+      "bid": 0.5,
+      "y": 0,
+      "t": 1765584000,
+      "end": 1766016000.0,
+      "source": "us_settlement_and_early_book_history",
+      "observation_method": "initial_window",
+      "delay_days": 0.083,
+      "listed_end_buffer_days": 5.0
+    },
+    "aec-cbb-umkc-okl-2025-12-16": {
+      "category": "sports",
+      "event": "q:kansas city vs. oklahoma:2025-12-18",
+      "p": 0.5,
+      "ask": 0.5,
+      "bid": 0.5,
+      "y": 0,
+      "t": 1765584000,
+      "end": 1766016000.0,
+      "source": "us_settlement_and_early_book_history",
+      "observation_method": "initial_window",
+      "delay_days": 0.083,
+      "listed_end_buffer_days": 5.0
+    },
+    "aec-cbb-flint-mia-2025-12-16": {
+      "category": "sports",
+      "event": "q:florida international vs. miami:2025-12-18",
+      "p": 0.5,
+      "ask": 0.5,
+      "bid": 0.5,
+      "y": 0,
+      "t": 1765584000,
+      "end": 1766016000.0,
+      "source": "us_settlement_and_early_book_history",
+      "observation_method": "initial_window",
+      "delay_days": 0.083,
+      "listed_end_buffer_days": 5.0
+    },
+    "aec-cbb-flst-day-2025-12-16": {
+      "category": "sports",
+      "event": "q:florida state vs. dayton:2025-12-18",
+      "p": 0.5,
+      "ask": 0.5,
+      "bid": 0.5,
+      "y": 0,
+      "t": 1765584000,
+      "end": 1766016000.0,
+      "source": "us_settlement_and_early_book_history",
+      "observation_method": "initial_window",
+      "delay_days": 0.083,
+      "listed_end_buffer_days": 5.0
+    },
+    "aec-cbb-dart-holy-2025-12-16": {
+      "category": "sports",
+      "event": "q:dartmouth vs. holy cross:2025-12-17",
+      "p": 0.5,
+      "ask": 0.5,
+      "bid": 0.5,
+      "y": 1,
+      "t": 1765584000,
+      "end": 1766012400.0,
+      "source": "us_settlement_and_early_book_history",
+      "observation_method": "initial_window",
+      "delay_days": 0.083,
+      "listed_end_buffer_days": 4.958
+    },
+    "aec-cbb-sacred-maslow-2025-12-16": {
+      "category": "sports",
+      "event": "q:sacred heart vs. massachusetts-lowell:2025-12-17",
+      "p": 0.5,
+      "ask": 0.5,
+      "bid": 0.5,
+      "y": 0,
+      "t": 1765584000,
+      "end": 1766012400.0,
+      "source": "us_settlement_and_early_book_history",
+      "observation_method": "initial_window",
+      "delay_days": 0.083,
+      "listed_end_buffer_days": 4.958
+    },
+    "aec-cbb-scup-scarst-2025-12-16": {
+      "category": "sports",
+      "event": "q:usc upstate vs. south carolina state:2025-12-17",
+      "p": 0.5,
+      "ask": 0.5,
+      "bid": 0.5,
+      "y": 1,
+      "t": 1765584000,
+      "end": 1766012400.0,
+      "source": "us_settlement_and_early_book_history",
+      "observation_method": "initial_window",
+      "delay_days": 0.083,
+      "listed_end_buffer_days": 4.958
+    },
+    "aec-cbb-ncat-ncg-2025-12-16": {
+      "category": "sports",
+      "event": "q:north carolina a&t vs. uncg:2025-12-18",
+      "p": 0.5,
+      "ask": 0.5,
+      "bid": 0.5,
+      "y": 1,
+      "t": 1765584000,
+      "end": 1766016000.0,
+      "source": "us_settlement_and_early_book_history",
+      "observation_method": "initial_window",
+      "delay_days": 0.083,
+      "listed_end_buffer_days": 5.0
+    },
+    "aec-cbb-lipsc-duke-2025-12-16": {
+      "category": "sports",
+      "event": "q:lipscomb vs. duke:2025-12-17",
+      "p": 0.5,
+      "ask": 0.5,
+      "bid": 0.5,
+      "y": 0,
+      "t": 1765584000,
+      "end": 1766012400.0,
+      "source": "us_settlement_and_early_book_history",
+      "observation_method": "initial_window",
+      "delay_days": 0.083,
+      "listed_end_buffer_days": 4.958
     }
   },
   "v31_queue": [
-    {
-      "slug": "aec-cbb-wyom-sdkst-2025-12-15",
-      "category": "sports",
-      "event": "q:wyoming vs. south dakota state:2025-12-17",
-      "startDate": "2025-12-12T22:00:03Z",
-      "endDate": "2025-12-17T01:00:00Z",
-      "question": "Wyoming vs. South Dakota State",
-      "attempts": 0
-    },
-    {
-      "slug": "aec-cbb-rider-del-2025-12-16",
-      "category": "sports",
-      "event": "q:rider vs. delaware:2025-12-18",
-      "startDate": "2025-12-12T22:00:04Z",
-      "endDate": "2025-12-18T00:00:00Z",
-      "question": "Rider vs. Delaware",
-      "attempts": 0
-    },
-    {
-      "slug": "aec-cbb-utrgv-lamar-2025-12-16",
-      "category": "sports",
-      "event": "q:texas-rio grande valley vs. lamar:2025-12-18",
-      "startDate": "2025-12-12T22:00:04Z",
-      "endDate": "2025-12-18T00:00:00Z",
-      "question": "Texas-Rio Grande Valley vs. Lamar",
-      "attempts": 0
-    },
-    {
-      "slug": "aec-cbb-chist-bowlgr-2025-12-16",
-      "category": "sports",
-      "event": "q:chicago state vs. bowling green:2025-12-18",
-      "startDate": "2025-12-12T22:00:04Z",
-      "endDate": "2025-12-18T00:00:00Z",
-      "question": "Chicago State vs. Bowling Green",
-      "attempts": 0
-    },
-    {
-      "slug": "aec-cbb-umkc-okl-2025-12-16",
-      "category": "sports",
-      "event": "q:kansas city vs. oklahoma:2025-12-18",
-      "startDate": "2025-12-12T22:00:04Z",
-      "endDate": "2025-12-18T00:00:00Z",
-      "question": "Kansas City vs. Oklahoma",
-      "attempts": 0
-    },
-    {
-      "slug": "aec-cbb-flint-mia-2025-12-16",
-      "category": "sports",
-      "event": "q:florida international vs. miami:2025-12-18",
-      "startDate": "2025-12-12T22:00:04Z",
-      "endDate": "2025-12-18T00:00:00Z",
-      "question": "Florida International vs. Miami",
-      "attempts": 0
-    },
-    {
-      "slug": "aec-cbb-flst-day-2025-12-16",
-      "category": "sports",
-      "event": "q:florida state vs. dayton:2025-12-18",
-      "startDate": "2025-12-12T22:00:04Z",
-      "endDate": "2025-12-18T00:00:00Z",
-      "question": "Florida State vs. Dayton",
-      "attempts": 0
-    },
-    {
-      "slug": "aec-cbb-dart-holy-2025-12-16",
-      "category": "sports",
-      "event": "q:dartmouth vs. holy cross:2025-12-17",
-      "startDate": "2025-12-12T22:00:04Z",
-      "endDate": "2025-12-17T23:00:00Z",
-      "question": "Dartmouth vs. Holy Cross",
-      "attempts": 0
-    },
-    {
-      "slug": "aec-cbb-sacred-maslow-2025-12-16",
-      "category": "sports",
-      "event": "q:sacred heart vs. massachusetts-lowell:2025-12-17",
-      "startDate": "2025-12-12T22:00:04Z",
-      "endDate": "2025-12-17T23:00:00Z",
-      "question": "Sacred Heart vs. Massachusetts-Lowell",
-      "attempts": 0
-    },
-    {
-      "slug": "aec-cbb-scup-scarst-2025-12-16",
-      "category": "sports",
-      "event": "q:usc upstate vs. south carolina state:2025-12-17",
-      "startDate": "2025-12-12T22:00:04Z",
-      "endDate": "2025-12-17T23:00:00Z",
-      "question": "USC Upstate vs. South Carolina State",
-      "attempts": 0
-    },
-    {
-      "slug": "aec-cbb-ncat-ncg-2025-12-16",
-      "category": "sports",
-      "event": "q:north carolina a&t vs. uncg:2025-12-18",
-      "startDate": "2025-12-12T22:00:04Z",
-      "endDate": "2025-12-18T00:00:00Z",
-      "question": "North Carolina A&T vs. UNCG",
-      "attempts": 0
-    },
-    {
-      "slug": "aec-cbb-lipsc-duke-2025-12-16",
-      "category": "sports",
-      "event": "q:lipscomb vs. duke:2025-12-17",
-      "startDate": "2025-12-12T22:00:04Z",
-      "endDate": "2025-12-17T23:00:00Z",
-      "question": "Lipscomb vs. Duke",
-      "attempts": 0
-    },
     {
       "slug": "aec-cbb-sc-clmsn-2025-12-16",
       "category": "sports",
@@ -26034,14 +26167,14 @@
     "aec-nhl-la-dal-2025-12-15": "no_safe_early_quote:early_spread_above_10c",
     "aec-ufc-guipat-allfry-2025-12-13": "no_safe_early_quote:short_market_duration"
   },
-  "v31_offset": 800,
-  "v31_last_list": 1798681977.470353,
+  "v31_offset": 900,
+  "v31_last_list": 1798870365.6983182,
   "v321_legacy_recheck_done": true,
   "v322_diagnostic_recheck_done": true,
   "v33_recovery_recheck_done": true,
   "v33_discovery_lanes": [
     {
-      "offset": 800,
+      "offset": 900,
       "exhausted": false
     },
     {
@@ -26057,5 +26190,5 @@
       "exhausted": false
     }
   ],
-  "v33_next_lane": 0
+  "v33_next_lane": 1
 }
